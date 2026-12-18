@@ -1,0 +1,1 @@
+Own MIT-licensed Companion 1.0.6 change: exact-guarded SEMI tooltip profiler scope repair. Original third-party archives remain unchanged.

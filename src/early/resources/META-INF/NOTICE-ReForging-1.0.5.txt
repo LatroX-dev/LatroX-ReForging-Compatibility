@@ -1,0 +1,1 @@
+Own MIT-licensed Companion 1.0.5 changes: reviewed Ember's Questing 1.3.0 journal-wallet, JEI 29.53.0.115 filter-config and Fruitful Fun brewer-transfer compatibility. Original upstream archives are unchanged. Exact target class and instruction guards remain active.

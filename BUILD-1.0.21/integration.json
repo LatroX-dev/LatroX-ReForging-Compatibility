@@ -1,0 +1,14 @@
+{
+  "version": "1.0.21",
+  "baseVersion": "1.0.20",
+  "component": {
+    "modId": "reforging_defaults_sync",
+    "side": "CLIENT",
+    "earlyTransformersAdded": 0,
+    "mixinsAdded": 0,
+    "upstreamArchivesModified": false,
+    "manifestPath": "config/reforging-defaults-manifest.json",
+    "statePath": "config/reforging-defaults-state.json",
+    "backupDir": "config/reforging-defaults-backups"
+  }
+}

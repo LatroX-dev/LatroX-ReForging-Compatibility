@@ -1,0 +1,9 @@
+Independent ReForging compatibility source. Upstream mods remain separate required downloads. The included own-code MIT notice does not relicense third-party content.
+
+
+
+CurseForge hosting/non-CurseForge approval remains pending. This is a private review source package, not a published or approved mod.
+
+Own release1.0.1 updates declared compatibility to Occultism1.257.2 and JEI29.53.0.112. The own synchronization class bytes are unchanged and the updated upstream target classes were independently checked.
+
+Own release1.0.2 updates the required Occultism version to1.258.0. The existing synchronization implementation and its four protected original classes remain byte-identical. JEI compatibility remains29.53.0.112.

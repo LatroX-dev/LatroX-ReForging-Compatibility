@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.latrox.reforging.tutorial_emi.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["GuiBookAccessor"],
+  "injectors": {"defaultRequire": 1}
+}

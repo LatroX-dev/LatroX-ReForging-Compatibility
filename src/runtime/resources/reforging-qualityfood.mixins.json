@@ -1,0 +1,20 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.latrox.reforging.qualityfood.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "AbstractStoveBlockEntityMixin",
+    "CookingPotBlockEntityMixin",
+    "CuttingBoardBlockEntityMixin",
+    "FeastBlockMixin",
+    "PieBlockMixin",
+    "RiceBlockMixin",
+    "TomatoVineBlockMixin",
+    "WildCropBlockMixin",
+    "CookingPotPortionMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

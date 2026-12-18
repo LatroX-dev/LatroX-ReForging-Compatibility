@@ -1,0 +1,7 @@
+Independent ReForging compatibility source. Upstream mods remain separate required downloads. The included own-code MIT notice does not relicense third-party content.
+
+
+
+CurseForge hosting/non-CurseForge approval remains pending. This is a private review source package, not a published or approved mod.
+
+Own release1.2.0 additionally completes the existing Placer blockstate variants in memory under exact original-resource hash guards. Original mod archives and assets remain unchanged; no Placer source JSON or geometry is bundled.

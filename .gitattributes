@@ -1,0 +1,4 @@
+# Preserve archive bytes, including historical CRLF sources.
+* -text
+*.bin binary
+*.nbt binary

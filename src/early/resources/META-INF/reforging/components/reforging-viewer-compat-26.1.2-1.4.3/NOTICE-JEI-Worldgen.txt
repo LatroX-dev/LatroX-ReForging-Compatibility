@@ -1,0 +1,1 @@
+ReForging own compatibility addition: skip only explicitly constant-zero CountPlacement features in the ore-viewer dataset builder. Uses the public Minecraft codec. No world generation is changed and no upstream class or asset is redistributed. Existing copyright and license notices remain applicable. Runtime validation pending.

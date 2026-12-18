@@ -1,0 +1,8 @@
+ReForging Sushi Compatibility is a separate MIT compatibility mod.
+Selected machine/item/recipe method adaptations derive from Sushi Go Crafting by Buuz135.
+Upstream: https://github.com/Buuz135/SushiGoCrafting/tree/26.1
+License: LICENSE-SushiGoCrafting.txt (MIT; Copyright (c) 2018).
+Original CurseForge file: https://www.curseforge.com/minecraft/mc-mods/sushigocrafting/files/9342143
+The upstream JAR must be installed unchanged; no upstream class, texture, model, sound or other asset is bundled.
+All packaged classes use net.latrox.reforging.sushi. Mixin definitions apply selected compatibility behavior at runtime.
+This local prototype is not a CurseForge-hosted or approved release. Hosting/approval is required before public pack submission.

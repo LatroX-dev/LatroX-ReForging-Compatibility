@@ -1,0 +1,82 @@
+{
+  "component": "thaumaturge-occultism",
+  "baseCompanionVersion": "1.0.12",
+  "targetCompanionVersion": "1.0.13",
+  "replaceSources": [
+    {
+      "archivePath": "src/early/java/net/latrox/reforging/viewertransform/ViewerCompatProvider.java",
+      "expectedBaseSha256": "aa072258d5b4ffe4be6e34e4fef7a3f42a45bfdf6d39b60c4b2bfe17eb450f33",
+      "component": "viewer-compat",
+      "layer": "early",
+      "replaceClasses": [
+        "net/latrox/reforging/viewertransform/ViewerCompatProvider.class",
+        "net/latrox/reforging/viewertransform/ViewerCompatProvider$Processor.class"
+      ]
+    },
+    {
+      "archivePath": "src/runtime/java/net/latrox/reforging/encounters/CrimsonPortalMixinPlugin.java",
+      "expectedBaseSha256": "d0959db0e7a6e5aef210a5945d168ac3c990d371e9dbfad2103a1b7d74682478",
+      "component": "crimson-encounters",
+      "layer": "runtime",
+      "replaceClasses": [
+        "net/latrox/reforging/encounters/CrimsonPortalMixinPlugin.class"
+      ]
+    },
+    {
+      "archivePath": "src/runtime/java/net/latrox/reforging/encounters/mixin/LesserCrimsonPortalMixin.java",
+      "expectedBaseSha256": "2bc65c4aad101786cfc85c67ce2ebbce80169c955a74722b8faaa93af792a120",
+      "component": "crimson-encounters",
+      "layer": "runtime",
+      "replaceClasses": [
+        "net/latrox/reforging/encounters/mixin/LesserCrimsonPortalMixin.class"
+      ]
+    },
+    {
+      "archivePath": "src/runtime/java/net/latrox/reforging/thaumregistry/ThaumaturgeRegistryLifecycle.java",
+      "expectedBaseSha256": "54434e1624bc254c51f322e69e8b739f91c6d104e110779759d957f84c2b8f34",
+      "component": "thaumaturge-registry",
+      "layer": "runtime",
+      "replaceClasses": [
+        "net/latrox/reforging/thaumregistry/ThaumaturgeRegistryLifecycle.class"
+      ]
+    }
+  ],
+  "addSources": [
+    {
+      "archivePath": "src/early/java/net/latrox/reforging/thaumaddons/ThaumaturgeAddonProvider.java",
+      "component": "thaumaturge-addon-api",
+      "layer": "early",
+      "addClasses": [
+        "net/latrox/reforging/thaumaddons/ThaumaturgeAddonProvider.class",
+        "net/latrox/reforging/thaumaddons/ThaumaturgeAddonProvider$Processor.class",
+        "net/latrox/reforging/thaumaddons/ThaumaturgeAddonProvider$Call.class"
+      ]
+    }
+  ],
+  "appendService": {
+    "archivePath": "META-INF/services/net.neoforged.neoforgespi.transformation.ClassProcessorProvider",
+    "provider": "net.latrox.reforging.thaumaddons.ThaumaturgeAddonProvider"
+  },
+  "compile": {
+    "release": 25,
+    "annotationProcessing": false,
+    "debug": false,
+    "classpath": "Normal existing early/runtime classpaths; runtime compile also needs reviewed Thaumaturge1.1.0 and baseline runtime for unchanged RegistryOwnerChecks."
+  },
+  "metadataChanges": [
+    {
+      "dependency": "occultism",
+      "old": "[1.259.0,1.262)",
+      "new": "[1.259.0,1.263)",
+      "count": 1,
+      "reason": "All six independently guarded transport classes match."
+    },
+    {
+      "dependency": "thaumaturge",
+      "old": "[1.0.2]",
+      "new": "[1.1.0,1.2)",
+      "count": 2,
+      "reason": "Reviewed current APIs with independent exact class guards; native 1.1 portal method layout required."
+    }
+  ]
+}

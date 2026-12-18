@@ -1,0 +1,10 @@
+{
+  "version": "1.0.18",
+  "baseVersion": "1.0.17",
+  "baseBinarySha256": "06a98166025f8b728d7916162a384e64a9f987dd0620403bc1c07e596cfe8171",
+  "baseSourcesSha256": "cce7074e921cca2f12e9e4529314547a0fe43f7e9b5c9ed0fcd1dd35f96150ef",
+  "reviewedChanges": [
+    "Occultism 1.266.2 native Battlefield sync (skips per-player cache reload & guards exploration-map loot; Networking & MessageSyncBattlefieldRecipes unchanged)",
+    "Ember's Questing 1.10.0 QuestScreen RC wallet header review (mouseReleased update only; walletHeader target unchanged)"
+  ]
+}

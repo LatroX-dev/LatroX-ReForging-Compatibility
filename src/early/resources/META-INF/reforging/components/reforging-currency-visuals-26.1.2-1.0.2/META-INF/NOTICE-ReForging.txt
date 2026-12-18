@@ -1,0 +1,20 @@
+ReForging Currency Visuals 1.0.2 - own-code license scope
+
+The accompanying MIT License (Copyright (c) 2026 LatroX) applies only to the
+authored CurrencyVisualProvider.java, its two compiled classes, the authored
+CurrencyFontTemplate.java and its compiled method-template resource, authored SPI
+registration/manifest, and the authored build/test scripts and documentation.
+It does not license or relicense Minecraft, NeoForge/FML, ASM, Ember's Questing,
+their classes/assets, or the LX logo/trademarks. These remain separate rights.
+
+Compile/runtime ABI dependencies are provided by the user's separate Minecraft,
+NeoForge/FML, ASM and LDLib2 installations. The exact supported Ember's Questing version
+is 1.1.0; class hashes are checked before each transform. No upstream classes,
+libraries, original mod JARs or logo image are embedded in this helper JAR.
+The logo resources are a separate, byte-identical use of the user's supplied LX
+image and are not covered by this own-code MIT grant.
+
+This notice and LICENSE.txt accompany the binary externally to preserve its
+tested SHA-256. They must be included in the next companion source archive and
+distribution dossier. CurseForge hosting/non-CurseForge approval is pending.
+This private review does not grant publication or claim runtime acceptance.

@@ -1,0 +1,9 @@
+{
+  "version": "1.0.19",
+  "baseVersion": "1.0.18",
+  "baseBinarySha256": "ff431a591a9ad71550c657ba261193fb274b8734e876d4c55ac099318a328044",
+  "baseSourcesSha256": "dd4ae350c373053a08649f68dd0d227c703cdcae3250dcdb4994a40370f3ebeb",
+  "reviewedChanges": [
+    "Widens 9 component NeoForge version ranges in META-INF/neoforge.mods.toml and BakeriesReader.java from [26.1.2.124,26.1.2.127) to [26.1.2.124,26.2) for NeoForge 26.1.2.129+ compatibility while preserving all class/resource SHA-256 guards (verified minecraft-client-patched 26.1.2.126 -> 26.1.2.129 only changes Beardifier classes)."
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "version": "1.0.15",
+  "baseline": {
+    "version": "1.0.14",
+    "binarySha256": "ab8ede24d50e0737916854fc1f3bad5c322ad0df32b1ee10defc82120eb498e4",
+    "sourcesSha256": "10aa2e582bf93f221bf4696db7490dcbed85079346b2618153e355107910e9ee"
+  },
+  "updates": [
+    {
+      "mod": "FancyMenu",
+      "version": "3.10.0",
+      "class": "de/keksuccino/fancymenu/mixin/mixins/common/client/MixinOnlineServerEntry",
+      "sha256": "b4b82a625c4c46940c3b605d39d74756f53ea5c7369b8aaf39da735b1e605952",
+      "decision": "Exact class and native handler/annotation selectors verified; no rewrite."
+    },
+    {
+      "mod": "JAOPCA",
+      "version": "6.0.3.3",
+      "manifest": "kubejs.plugins.txt",
+      "sha256": "728f94da66299ec0e9c4ff4babd71454b1b46358562414988f7ca6cc92019050",
+      "decision": "Independently reviewed version with identical stale manifest and absent bridge class; preserve native bridge precedence."
+    },
+    {
+      "mod": "Infinity Nexus Machines",
+      "version": "7.1.0",
+      "class": "com.Infinity.Nexus.Mod.recipe.CrusherRecipes",
+      "sha256": "4a93619fb983079b5f170435382ffb070a6bcaa397fd263191a191bbd4cfcfd2",
+      "decision": "Reviewed native output decoder update; retain material grouping and fail-open ordinary recipe views."
+    },
+    {
+      "mod": "Occultism",
+      "version": "1.263.0",
+      "dependencyRange": "[1.259.0,1.264)",
+      "decision": "Six guarded native recipe synchronization classes remain byte-identical; keep independent guards unchanged."
+    },
+    {
+      "mod": "Applied Oritech / Oritech",
+      "version": "1.0.7 / 2.0.0-exp13",
+      "decision": "Retire two obsolete exact-hash mixin redirects and use the native public SplicerBehavior/SplicerOperation API at priority1. Preserve identity-scoped consumption flag, ME addon block returns, native contents/upgrades drops, immutable reverse consumption, energy and output. Independent original-class guards remain active.",
+      "scope": "Both distributions; native machine-addon operations containing Applied Oritech grid addons only.",
+      "timing": "Snapshot loot without spawning, then release through NeoForge block-drop hooks only for confirmed removed AIR positions. Partial native failure never returns untouched blocks; each return is at-most-once, cleanup continues and preserves primary exceptions. Native contents/upgrades still drop during removal. ME Docks remain consumed extenders."
+    },
+    {
+      "mod": "Replication AE2 Bridge / Applied Energistics 2",
+      "version": "3.2.0.2.1 / 26.1.13-beta",
+      "classes": [
+        {
+          "class": "net/unfamily/repae2bridge/client/ModClientSetup",
+          "sha256": "358d3cf2a7e09387eb12e2a7135af5e1f746eb1abec30cc0758fce0d95d00fe6"
+        },
+        {
+          "class": "appeng/api/client/StorageCellModels",
+          "sha256": "f8d45bd7f32d280002ea2f151dd069df4f4230e956081d91d5a1f549effb8a7e"
+        }
+      ],
+      "decision": "Retarget the one reviewed global cell-model registration call to supported atomic AE2 model/key lookups. Preserve complete identical mappings, reject conflicts/incomplete mappings, and keep every native reload-local standalone model event registration. No third-party archives or registries are rewritten."
+    }
+  ],
+  "testsRun": false,
+  "gameLaunched": false,
+  "profilesModified": false,
+  "runtimeAcceptance": "PENDING_CURRENT_BATCH_FINALIZATION"
+}

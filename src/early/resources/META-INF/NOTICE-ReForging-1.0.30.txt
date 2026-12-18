@@ -1,0 +1,6 @@
+ReForging Companion 1.0.30 changes over 1.0.29:
+1. Extends reforging_oritech_splicer dependency versionRange on oritech in META-INF/neoforge.mods.toml from [2.0.0-exp13,2.0.0-exp17) to [2.0.0-exp13,2.0.0-exp18) after verifying all 8 guarded Splicer API/behavior/block-entity classes remain byte-identical in oritech-2.0.0-exp17.jar.
+2. Adds optional runtime component reforging_pipez_compat (reforging_pipez.mixins.json) bridging Pipez 1.2.31+26.1.2 chemical pipes and filter UI to Mekanism Version-Locked 2.11 (10.8.0) via NeoForge's transfer API.
+3. Adds optional client-only JEMI 29.54 recipe-extras shims (reforging_jemi_extras.mixins.json) for PF-EMI 2.0 (IRecipeExtrasBuilder, IScrollGridWidget, ITextWidget) with native-implementation auto-skip.
+4. Adds optional runtime component reforging_resource_compat (reforging_resource_compat.mixins.json) covering FTBiC refining_material defaults/stack normalization, Botania shear repairs, Energized Power sawmill canonical sawdust output, HexTale Alembic JEI silver display, and Occultism Battlefield Amethyst Fish Fluxite + live ReSourceApi display canonicalization.
+Original third-party archives remain unchanged.

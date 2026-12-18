@@ -1,0 +1,1 @@
+ReForging Native Resource Conditions, Copyright (c) 2026 LatroX, MIT. Reads installed resources without redistributing third-party data. The original archives retain their own licenses.

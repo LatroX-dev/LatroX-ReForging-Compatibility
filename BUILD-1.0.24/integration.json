@@ -1,0 +1,19 @@
+{
+  "version": "1.0.24",
+  "baseVersion": "1.0.23",
+  "baseFileId": 9877681,
+  "baseSourcesFileId": 9877781,
+  "minecraftVersion": "26.1.2",
+  "neoforgeRange": "[26.1.2.124,26.2)",
+  "componentsUpdated": [
+    "reforging_defaults_sync",
+    "reforging_tb_compat"
+  ],
+  "changes": [
+    "Redesigned DefaultsSyncScreen into a scrollable 2-column Master-Detail Pack Settings Manager with per-entry Current -> Pack Default diffs, explicit opt-in override for custom binds/settings, in-screen verification banner, and one-click timestamped backup restore.",
+    "Added live in-memory KeyMapping and external config capture to DefaultsSyncClient + Pack Settings button on both OptionsScreen and KeyBindsScreen.",
+    "Added guarded live in-memory reloaders for Keybind Atlas (KeybindSets.saveSelected), OmniWheel (profileManager.reload), and Inventory Profiles Next (ConfigScreenSettings.saveLoadManager.load) alongside Xaero's Minimap and PF-EMI, plus post-write disk and memory verification.",
+    "Fixed cfg_merge applyWhenMissing support when target .cfg files do not yet exist on disk.",
+    "Fixed Traveler's Backpack Curios Shift+Right-Click pickup priority (EventPriority.HIGH) and 11.2.10+ getPlayersUsing() binary compatibility (fail-closed), routed Curios ground placement through NeoForge ItemStack.useOn / CommonHooks.onPlaceItemIntoWorld and pickup through CommonHooks.fireBlockBreak, and enforced Curios extractItem/insertItem vetoes with clean rollback on rejection."
+  ]
+}

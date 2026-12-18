@@ -1,0 +1,28 @@
+{
+  "version": "1.0.23",
+  "baseVersion": "1.0.22",
+  "baseFileId": 9862170,
+  "baseSourcesFileId": 9862204,
+  "minecraftVersion": "26.1.2",
+  "neoforgeRange": "[26.1.2.124,26.2)",
+  "componentsUpdated": [
+    "reforging_defaults_sync",
+    "immersiveoverlays_minimap_anchor",
+    "thaumaturge_dark_node_guard",
+    "embers_recipe_tooltip_fix",
+    "embers_daily_shop_rotation",
+    "emi_mod_sort",
+    "reforging_milestone_aliases"
+  ],
+  "changes": [
+    "Added surgical key=value cfg_merge and key: value; css_merge support to DefaultsSyncEngine with automatic backup and custom-value preservation.",
+    "Added guarded reflective live Xaero Minimap default-profile update and live PF-EMI index-source sync + reload in DefaultsSyncClient.",
+    "Made DefaultsSyncScreen row height adapt cleanly to smaller GUI heights for 6+ categories.",
+    "Added early ClassProcessor ImmersiveOverlaysMinimapAnchorProvider + ImmersiveOverlaysMinimapAnchorTemplate on OverlayHelpers.getPlacement so right-aligned Immersive Overlays badges anchor cleanly to the left of Xaero's Minimap whenever Xaero's Minimap occupies the top-right corner.",
+    "Added early ClassProcessor ThaumaturgeDarkNodeGuardProvider on NodeTypeBehavior.spawnGuard so Dark Nodes stop continuously spawning light-ignoring Angry Zombies in Eerie areas.",
+    "Added early ClassProcessor EmbersRecipeTooltipFixProvider + EmbersRecipeTooltipFixTemplate on LDLib2 ModularUIWidget.extractRenderState, UIElement.collectHoverTooltips (populating UIEvent.x/y mouse coordinates), and PF-EMI JemiRecipeSlot.getTooltip() so embedded quest recipes show full item hover tooltips.",
+    "Added early ClassProcessor DailyShopRotationProvider + DailyShopRotationTemplate on Embers Questing ShopView.rows and ShopEngine.attempt to rotate 6 balanced daily deals from the 24-entry shop_daily pool each UTC day.",
+    "Added early ClassProcessor EmiModSortProvider + EmiModSortTemplate on PF-EMI EmiStackList.reload() so index-source: registered groups items with Minecraft first and all other mods alphabetically A-Z.",
+    "Added common-side NeoForge component reforging_milestone_aliases (MilestoneAliasesMod) registering native Registry.addAlias migrations from legacy kubejs:reforging_*_matrix, kubejs:reforging_core, and kubejs:reforging_core_trophy IDs to kubejs:reforging_*_keystone, kubejs:reforging_apex, and kubejs:reforging_apex_trophy on RegisterEvent."
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "version": "1.0.28",
+  "baseVersion": "1.0.27",
+  "component": "supplementaries-shulker-shell-compat",
+  "earlyProvider": "net.latrox.reforging.supplementaries.ShulkerShellCompatProvider",
+  "targetClass": "net/mehvahdjukaar/supplementaries/common/items/ShulkerShellItem",
+  "runtimeChanges": [],
+  "questEditorLockChanged": false
+}

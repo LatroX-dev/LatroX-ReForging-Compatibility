@@ -1,0 +1,6 @@
+# Companion 1.0.25 (Development Build)
+
+- **Base:** Frozen `reforging-compatibility-26.1.2-1.0.24.jar` (`86b1ac567f3944253a2c7b8fc7341bb4ed4bb0b083fd6661ab7d0264627e989c`) and `reforging-compatibility-26.1.2-1.0.24-sources.zip` (`742a9a2ecade7ef7dccded18c927ef135261247dad4b86bd5eb8a102c0205312`).
+- **Scope:** Adds the independently reviewed `Ember's Questing 1.11.0` `QuestScreen.class` SHA-256 (`a7246ca1f1ba66d16b0e720284594021af91af6b821a56d906040a74a32a497f`) to `CurrencyVisualProvider.REVIEWED_UPDATES` after bytecode inspection confirmed the `updateHeader()` `balance` / `ILOAD 5` / `IFEQ` / `Money.enabled()` anchor is unchanged.
+- **Unchanged:** `MoneyReward`, `MoneyTask`, `Money`, and bundled LDLib2 `TextElement$TextElementRenderer` hashes remain byte-identical; `DailyShopRotationProvider`, `EmbersRecipeTooltipFixProvider`, `AcmLangGuardProvider` (passive on `Another Config Manager 1.1.0.0.1`), and all runtime modules (including `reforging_questlock`, `reforging_defaults_sync`, and `reforging_tb_compat`) require zero code changes.
+- **Validation:** Offline JDK 25 bytecode verification (`tests/CurrencyVisual125OfflineTest.java`) passed against `embersquesting-neoforge-26.1-1.11.0.jar`. Live gameplay QA deferred until release authorization.

@@ -1,0 +1,4 @@
+ReForging Companion 1.0.32 changes over 1.0.31:
+Adapts native conditions, the optional soul disk advancement and the Moobloom transformation.
+Reads forced chunk tickets on the server thread for Immersive Optimization.
+Original third-party archives remain unchanged.

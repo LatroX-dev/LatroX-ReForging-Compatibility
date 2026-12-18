@@ -1,0 +1,17 @@
+{
+  "version": "1.0.31",
+  "baseVersion": "1.0.30",
+  "minecraft": "26.1.2",
+  "neoforge": "26.1.2.130",
+  "changes": [
+    {
+      "component": "reforging_animal_compat",
+      "layer": "runtime",
+      "mixins": "reforging_animal_compat.mixins.json",
+      "verifiedUpstream": [
+        "animalweights-26.1.2-NeoForge-1.2.1.jar",
+        "smartfeedingtroughs-neoforge-26.1.2-1.2.0.jar"
+      ]
+    }
+  ]
+}

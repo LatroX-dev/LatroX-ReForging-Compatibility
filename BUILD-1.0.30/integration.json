@@ -1,0 +1,48 @@
+{
+  "version": "1.0.30",
+  "baseVersion": "1.0.29",
+  "minecraft": "26.1.2",
+  "neoforge": "26.1.2.130",
+  "changes": [
+    {
+      "component": "reforging_oritech_splicer",
+      "dependency": "oritech",
+      "fromRange": "[2.0.0-exp13,2.0.0-exp17)",
+      "toRange": "[2.0.0-exp13,2.0.0-exp18)",
+      "verifiedUpstream": "oritech-2.0.0-exp17.jar"
+    },
+    {
+      "component": "reforging_pipez_compat",
+      "layer": "runtime",
+      "mixins": "reforging_pipez.mixins.json",
+      "verifiedUpstream": [
+        "pipez-neoforge-1.2.31+26.1.2.jar",
+        "Mekanism-Version-Locked-26.1.2-2.11.jar"
+      ]
+    },
+    {
+      "component": "reforging_jemi_extras",
+      "layer": "runtime",
+      "side": "CLIENT",
+      "mixins": "reforging_jemi_extras.mixins.json",
+      "verifiedUpstream": [
+        "PF-EMI-26.1.2-NEOFORGE-v2.0.jar",
+        "jei-26.1.2-neoforge-29.54.0.123.jar"
+      ]
+    },
+    {
+      "component": "reforging_resource_compat",
+      "layer": "runtime",
+      "mixins": "reforging_resource_compat.mixins.json",
+      "verifiedUpstream": [
+        "energizedpower-3.0.10-26.1.x-neoforge.jar",
+        "occultism-26.1.2-neoforge-1.268.0.jar",
+        "oritechthings-0.1.9.jar",
+        "hextale-neoforge-26.1.2-1.10.1.jar",
+        "Botania-Revived-26.1.2-3.0.2-NeoForge.jar",
+        "ftb-industrial-contraptions-26.1.2.20.jar",
+        "resourceunified-0.9.0.jar"
+      ]
+    }
+  ]
+}

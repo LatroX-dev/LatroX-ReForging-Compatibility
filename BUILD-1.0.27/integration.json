@@ -1,0 +1,40 @@
+{
+  "version": "1.0.27",
+  "baseVersion": "1.0.26",
+  "targetPackLine": "0.76.0",
+  "platform": {
+    "minecraft": "26.1.2",
+    "neoforge": "26.1.2.130"
+  },
+  "reviewedTargets": {
+    "oritech": {
+      "version": "2.0.0-exp16",
+      "curseForgeFileId": 9954661,
+      "oritechJarSha256": "b24dd60b7fc6b5a5e563d25a6f0e9b2f6c0afa472a60790e1c9e2b4dff3a3c03",
+      "oritechRange": "[2.0.0-exp13,2.0.0-exp17)",
+      "guardedClassesUnchangedFromExp15": [
+        "rearth/oritech/api/splicer/SplicerBehavior.class",
+        "rearth/oritech/api/splicer/SplicerBehaviors.class",
+        "rearth/oritech/api/splicer/SplicerContext.class",
+        "rearth/oritech/api/splicer/SplicerOperation.class",
+        "rearth/oritech/block/behavior/MachineAddonSplicerBehavior.class",
+        "rearth/oritech/block/behavior/MachineAddonSplicerBehavior$AddonOperation.class",
+        "rearth/oritech/block/entity/interaction/AddonSplicerBlockEntity.class",
+        "rearth/oritech/block/blocks/arcane/SoulFlowersBlock.class"
+      ]
+    },
+    "applied_oritech": {
+      "version": "1.0.9",
+      "curseForgeFileId": 9950899,
+      "oritechVersion": "2.0.0-exp16",
+      "addonSplicerBlockEntityMixinSha256": "ccfcdef1d7aeb1a7cca590c2f44e18f9e42e3a1a06a40769efbedc27ed8abff6",
+      "machineAddonSplicerOperationMixinSha256": "d127e10b0e51cd7e313e63ebd4d6fd6d79c849c56633d15591afc1fbf2ae9091",
+      "aoGridAddonBlockEntitySha256": "3ac799f5d9f93d3196e346e5d20564d86087f1f2781eedee5274ec5cdf753038",
+      "meAddonBlockEntitySha256": "5b149528ea430ef68b3c29cd619a88929bdda10d05731b36713f21d367276"
+    }
+  },
+  "earlyChanged": false,
+  "runtimeCodeChanged": false,
+  "runtimeMetadataChanged": true,
+  "questEditorLockChanged": false
+}

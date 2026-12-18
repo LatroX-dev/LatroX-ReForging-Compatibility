@@ -1,0 +1,1 @@
+Own MIT-licensed compatibility update: independently reviewed Occultism 1.266.2 native Battlefield recipe synchronization (BattlefieldSync.NATIVE_SYNC_HASHES_12662) and Ember's Questing 1.10.0 QuestScreen RC wallet presentation hash (CurrencyVisualProvider.REVIEWED_UPDATES). Original third-party archives remain unchanged.

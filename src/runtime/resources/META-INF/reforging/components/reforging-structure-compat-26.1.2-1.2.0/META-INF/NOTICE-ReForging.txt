@@ -1,0 +1,5 @@
+Independent ReForging compatibility source. Upstream mods remain separate required downloads. The included own-code MIT notice does not relicense third-party content.
+
+One unchanged Stoneholm fountain NBT from MIT upstream commit74fa7a47364e505fa08bc83fd2b239bbe0bbc6b2; preserve META-INF/NOTICE-structure-repair.txt and META-INF/licenses/Stoneholm-MIT.txt.
+
+CurseForge hosting/non-CurseForge approval remains pending. This is a private review source package, not a published or approved mod.

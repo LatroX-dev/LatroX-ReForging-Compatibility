@@ -1,0 +1,3 @@
+Own MIT-licensed compatibility update:
+1. Adds early ClassProcessor (net.latrox.reforging.supplementaries.ShulkerShellCompatProvider) restoring vanilla default components on Supplementaries ShulkerShellItem in memory with structural fail-closed validation so minecraft:shulker_shell remains compatible with ReMatter synthesis across all existing and new worlds.
+Original third-party archives remain unchanged. Nested reforging-compatibility-runtime-1.0.27.jar and all prior classes remain unchanged.

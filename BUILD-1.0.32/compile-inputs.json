@@ -1,0 +1,20 @@
+{
+  "baseBinary": {
+    "name": "reforging-compatibility-26.1.2-1.0.31.jar",
+    "sha256": "ffcd7ff62368adbb0a2c82b1c6b71869250623e29c0282560566d1570fb0f6f4"
+  },
+  "baseSources": {
+    "name": "reforging-compatibility-26.1.2-1.0.31-sources.zip",
+    "sha256": "049200a1051eb3a5364ed39dd035848dad24eb75da25f4fbbaa82a60e4208569"
+  },
+  "classpathManifest": {
+    "name": "classpaths.json",
+    "sha256": "1e0a9eedd0c7f137e016abe6c1809b4d7aeaa152f8ac3f07b280ede180aea4de"
+  },
+  "compileMods": [
+    {
+      "name": "immersive_optimization-neoforge-26.1.2-0.3.0.jar",
+      "sha256": "31f624fc717d51c1bf6b26e684885480312f1810cfd4c205e5d1e93b84a9d18a"
+    }
+  ]
+}

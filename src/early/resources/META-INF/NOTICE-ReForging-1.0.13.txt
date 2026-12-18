@@ -1,0 +1,1 @@
+Own MIT-licensed Companion 1.0.13 changes for the ReForging modpack: reviewed Ember quest presentation, visible Hextale recipe discovery, updated Thaumaturge integrations and supported maintenance dependencies. Original upstream archives remain unchanged; scoped class and instruction guards remain active.

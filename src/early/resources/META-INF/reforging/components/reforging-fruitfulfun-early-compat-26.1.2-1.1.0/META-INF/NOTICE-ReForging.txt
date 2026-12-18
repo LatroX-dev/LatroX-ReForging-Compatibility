@@ -1,0 +1,6 @@
+Independent ReForging compatibility source. Upstream mods remain separate required downloads. The included own-code MIT notice does not relicense third-party content.
+Original Fruitful Fun is all-rights-reserved. This module contains only own runtime adapters, not the original cooking implementation or original recipe JSON. Original installed classes/recipes are read and adapted at runtime after exact hash validation.
+
+
+
+CurseForge hosting/non-CurseForge approval remains pending. This is a private review source package, not a published or approved mod.

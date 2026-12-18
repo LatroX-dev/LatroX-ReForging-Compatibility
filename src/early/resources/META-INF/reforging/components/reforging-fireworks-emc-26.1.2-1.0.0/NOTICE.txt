@@ -1,0 +1,18 @@
+ReForging Firework Component EMC Compatibility 1.0.0
+Own source: net.latrox.reforging.emcfireworks.FireworksEmcProvider
+License: LICENSE-own-code.txt (MIT).
+
+This independent compatibility helper does not include any Equivox, Minecraft,
+or NeoForge implementation class. It applies a narrow in-memory modification
+through NeoForge's public ClassProcessorProvider API only when the exact
+reviewed Equivox FireworkProcessor SHA-256 matches. The original JAR remains
+unchanged. Equivox and Minecraft remain the works of their respective authors.
+
+Scope: preserve the configured per-rocket base EMC and divide only the native
+additional gunpowder and explosion-star subtotal by the vanilla batch size of
+three rockets. Native early-zero and checked-arithmetic behavior remain in
+place. This helper does not set base EMC, change crafting recipes, or alter
+global rounding. A separately reviewed positive base EMC is required.
+
+Distribution: common client and dedicated server. Private review candidate;
+public hosting/platform approval and actual game acceptance are separate gates.

@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "compatibilityLevel": "JAVA_25",
+  "package": "net.latrox.reforging.encounters.mixin",
+  "plugin": "net.latrox.reforging.encounters.CrimsonPortalMixinPlugin",
+  "mixins": ["LesserCrimsonPortalMixin"],
+  "injectors": {"defaultRequire": 1}
+}

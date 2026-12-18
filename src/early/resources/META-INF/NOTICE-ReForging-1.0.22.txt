@@ -1,0 +1,6 @@
+Own MIT-licensed compatibility update:
+1. Adds early ClassProcessor guard (net.latrox.reforging.initsafety.KeyDownGuardProvider) on InputConstants.isKeyDown (valid GLFW keys 32..348) and libIPN KeyCodes.isKeyDown (valid GLFW keys 32..348 and libIPN mouse codes -100..-93 -> GLFW buttons 0..7) so unbound keybinds (-1) return false cleanly without GLFW 65539 invalid key/mouse button error spam.
+2. Adds early ClassProcessor stream repair (net.latrox.reforging.resources.AcmLangGuardProvider) on ClientLanguage.appendFrom to fix the exact double-comma syntax typo in another_config_manager 1.1.0.0.0 en_us.json/it_it.json in memory without bundling upstream JSON.
+3. Extends SpriteMipmapTemplate with the three 36x36 Drink Beer Refill kvass block sprites (4x nearest-neighbor expansion to 144x144 in memory) so the blocks atlas retains mipmap level 4.
+4. Adds early ClassProcessor OmniWheel hover info pill (net.latrox.reforging.clientedge.OmniWheelHoverPillProvider + OmniWheelHoverPillTemplate) on OmniWheelOverlay.render so hovered slices in root and submenus display their source mod name and full uncut action description in a sleek ReForging glass pill below the ring.
+Original third-party archives and embedded runtime JAR remain unchanged.

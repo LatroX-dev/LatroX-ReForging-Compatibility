@@ -1,0 +1,1 @@
+Own MIT-licensed ReForging compatibility processors for guarded zombie-villager construction, parallel renderer registration and client recipe lifecycle. Original dependency archives remain unchanged. Private test instrumentation is excluded.

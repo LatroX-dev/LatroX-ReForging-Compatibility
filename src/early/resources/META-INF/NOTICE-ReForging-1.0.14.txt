@@ -1,0 +1,1 @@
+Own MIT-licensed compatibility update for Hextale 1.10 recipe visibility native Applied Thaumaturge 1.1 APIs, and valid absent entity loot tables in JER. Original upstream archives remain unchanged. Exact class hashes and call-shape checks remain active.

@@ -1,0 +1,5 @@
+Manifest-Version: 1.0
+FMLModType: LIBRARY
+Automatic-Module-Name: reforging.compatibility.early
+Implementation-Version: 1.0.32
+

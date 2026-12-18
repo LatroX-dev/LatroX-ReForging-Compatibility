@@ -1,0 +1,5 @@
+Independent ReForging compatibility source. Upstream mods remain separate required downloads. The included own-code MIT notice does not relicense third-party content.
+
+Selected Sushi Go Crafting methods adapted under MIT; preserve LICENSE-SushiGoCrafting.txt and THIRD_PARTY_NOTICES.txt.
+
+CurseForge hosting/non-CurseForge approval remains pending. This is a private review source package, not a published or approved mod.

@@ -1,0 +1,1 @@
+Independently authored ReForging platform logging adapter, Copyright (c) 2026 LatroX, MIT. Uses public Forgified Fabric Loader logging APIs; no upstream implementation classes, assets or log filters are bundled. Upstream libraries retain their own licenses.

@@ -1,0 +1,24 @@
+{
+  "count": 19,
+  "classes": [
+    "net/latrox/reforging/amendments/CanvasSignCompatProcessor.class",
+    "net/latrox/reforging/amendments/ExplosionCompatProvider$ExplosionSelectorProcessor.class",
+    "net/latrox/reforging/clientedge/ClientEdgeProvider$Processor.class",
+    "net/latrox/reforging/currency/CurrencyVisualProvider$Processor.class",
+    "net/latrox/reforging/emcfireworks/FireworksEmcProvider$Processor.class",
+    "net/latrox/reforging/fancymenu/FancyMenuCompatProvider$ServerEntrySelectorProcessor.class",
+    "net/latrox/reforging/infinity/InfinityCompatProvider$AsgreonProcessor.class",
+    "net/latrox/reforging/iris/IrisPipelineProvider$Processor.class",
+    "net/latrox/reforging/jemilayout/JemiLayoutProvider$Processor.class",
+    "net/latrox/reforging/pluginmanifest/PluginManifestRepair.class",
+    "net/latrox/reforging/qualityfoodearly/QualityFoodProvider$Processor.class",
+    "net/latrox/reforging/regions/RegionsCompatProvider$BuffetSelectorProcessor.class",
+    "net/latrox/reforging/viewertransform/ViewerCompatProvider$Processor.class",
+    "net/latrox/reforging/wildcreatures/CrabSpawnProvider$Processor.class",
+    "net/latrox/reforging/zipindex/ZipIndexProvider$Processor.class",
+    "net/latrox/reforging/emisearch/processor/EmiSearchReloadProvider$Processor.class",
+    "net/latrox/reforging/bakeries/loader/BakeriesReader.class",
+    "net/latrox/reforging/fruitful/ModuleGatePlugin.class",
+    "net/latrox/reforging/structures/StructureRepair.class"
+  ]
+}

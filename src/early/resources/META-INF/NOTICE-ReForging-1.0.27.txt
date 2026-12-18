@@ -1,0 +1,4 @@
+Own MIT-licensed compatibility metadata update:
+1. Extends the reforging_oritech_splicer dependency versionRange on oritech in META-INF/neoforge.mods.toml from [2.0.0-exp13,2.0.0-exp16) to [2.0.0-exp13,2.0.0-exp17) after confirming all 8 guarded Splicer API and SoulFlowersBlock classes remain byte-identical between oritech-2.0.0-exp15.jar and oritech-2.0.0-exp16.jar.
+2. Carries zero Java class modifications compared to ReForging Companion 1.0.26.
+Original third-party archives remain unchanged.

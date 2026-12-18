@@ -1,0 +1,24 @@
+{
+  "baseBinary": {
+    "name": "reforging-compatibility-26.1.2-1.0.30.jar",
+    "sha256": "53a66af44a456653399d2bab139ec12ed5fc62b0a56cb36e37afc535c28222b4"
+  },
+  "baseSources": {
+    "name": "reforging-compatibility-26.1.2-1.0.30-sources.zip",
+    "sha256": "106a90cc8775f25bdc4b26f4f4b9832ed2cd9df05c922c364e664111f35700cd"
+  },
+  "classpathManifest": {
+    "name": "classpaths.json",
+    "sha256": "1e0a9eedd0c7f137e016abe6c1809b4d7aeaa152f8ac3f07b280ede180aea4de"
+  },
+  "compileMods": [
+    {
+      "name": "animalweights-26.1.2-NeoForge-1.2.1.jar",
+      "sha256": "b3427e92547f1de58a31d0e89fd008c20fb222cdde596b756eb69472651e823c"
+    },
+    {
+      "name": "smartfeedingtroughs-neoforge-26.1.2-1.2.0.jar",
+      "sha256": "33bf69dac4e93b2b44f9f5d9cfd4f6279fe4f33cbd29330f863c29f4eecf2164"
+    }
+  ]
+}

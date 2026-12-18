@@ -1,0 +1,20 @@
+[[mods]]
+modId="reforging_pet_conversion_guard"
+version="1.0.9"
+displayName="ReForging Temporary Wolf Compatibility"
+description="Keeps temporary summoned wolves from becoming permanent through conversion or capture."
+authors="LatroX"
+
+[[dependencies.reforging_pet_conversion_guard]]
+modId="arcadia_pets"
+type="optional"
+versionRange="[2.0.4,2.1)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.reforging_pet_conversion_guard]]
+modId="sophisticated_wolves"
+type="optional"
+versionRange="[4.1.11,4.2)"
+ordering="AFTER"
+side="BOTH"

@@ -1,0 +1,40 @@
+{
+  "baseBinary": {
+    "name": "reforging-compatibility-26.1.2-1.0.29.jar",
+    "sha256": "cd05aebc5d55d32d9867deb48d9b1dc1f34b338a934db62a2b87dc62c95181d6"
+  },
+  "baseSources": {
+    "name": "reforging-compatibility-26.1.2-1.0.29-sources.zip",
+    "sha256": "3f3f2ecbd0ac2ec85c50295091255dda65a03f6d638ae79adaa7a9c5021db552"
+  },
+  "classpathManifest": {
+    "name": "classpaths.json",
+    "sha256": "1e0a9eedd0c7f137e016abe6c1809b4d7aeaa152f8ac3f07b280ede180aea4de"
+  },
+  "compileMods": [
+    {
+      "name": "pipez-neoforge-1.2.31+26.1.2.jar",
+      "sha256": "f477c14c7fc5f7080aa3dee11899fc9fc52c3b00a28eaffb81023371df42324e"
+    },
+    {
+      "name": "Mekanism-Version-Locked-26.1.2-2.11.jar",
+      "sha256": "1cbde100532e555679509177992c77802379f74c5a8d97975c7b0212985835c0"
+    },
+    {
+      "name": "PF-EMI-26.1.2-NEOFORGE-v2.0.jar",
+      "sha256": "51a247848482658f9442ab036fc9e1ff91c4c5ac2dc360114dedde28cb1e9e0e"
+    },
+    {
+      "name": "jei-26.1.2-neoforge-29.54.0.123.jar",
+      "sha256": "dd62c0bfa92d50c74e437ae959d9f83ae146f0c160614887db454d90ac7a59f9"
+    },
+    {
+      "name": "energizedpower-3.0.10-26.1.x-neoforge.jar",
+      "sha256": "cac686f9946b0b2b263e74458dc4fa3b6004aab74d0349e3fba10ba9bb10f360"
+    },
+    {
+      "name": "occultism-26.1.2-neoforge-1.268.0.jar",
+      "sha256": "fbbae2420efe502d773e205e3e1c3dcce1dbe1dc89e7419dba20da7135c200d9"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Independent ReForging compatibility source. Upstream mods remain separate required downloads. The included own-code MIT notice does not relicense third-party content.
+
+SellingQualityCompat follows the upstream Selling Bin quality-price integration (MIT), with existing wdiscute/contributors attribution preserved.
+
+CurseForge hosting/non-CurseForge approval remains pending. This is a private review source package, not a published or approved mod.

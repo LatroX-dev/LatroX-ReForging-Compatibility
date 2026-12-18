@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.latrox.reforging.traderleave.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["MerchantMenuAccess", "WanderingTraderDrinkGoals"]
+}

@@ -1,0 +1,16 @@
+{
+  "jars": [
+    {
+      "identifier": {
+        "group": "net.latrox.reforging",
+        "artifact": "compatibility-runtime"
+      },
+      "version": {
+        "range": "[1.0.32]",
+        "artifactVersion": "1.0.32"
+      },
+      "path": "META-INF/jarjar/reforging-compatibility-runtime-1.0.32.jar",
+      "isObfuscated": false
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "version": "1.0.17",
+  "baseline": {
+    "version": "1.0.16",
+    "binarySha256": "529dd0f447ed1d931abdbc64cf355d0232569300b06afc1e7c0ab4d68ca76d71",
+    "sourcesSha256": "bda7ef811ccdef15b183a5ba48dda87cd2ceb96edc6ce2656143d2f23c1e4249"
+  },
+  "updates": [
+    {
+      "mod": "Just Enough Items (JEI)",
+      "version": "29.54.0.116",
+      "fileId": 9700391,
+      "classes": [
+        {
+          "class": "mezz/jei/gui/ingredients/IngredientFilter",
+          "sha256": "b65154a999421312149a4706a7d34ee6b199f0fd4d0966cbed46277aa9fa322a",
+          "provider": "ViewerCompatProvider",
+          "decision": "Un-shrunk bytecode retains IngredientFilter.config:Lmezz/jei/common/config/IIngredientFilterConfig;; add exact hash to REVIEWED_UPDATES."
+        },
+        {
+          "class": "mezz/jei/library/plugins/vanilla/anvil/AnvilRecipeCategory",
+          "sha256": "760ffa1f35d68ec61510120c82c21410bb95c6c02b874282548365657c9bbf2d",
+          "provider": "ViewerCompatProvider",
+          "decision": "JEI 29.54.0.116 removes R8 shrinking so <init>(IGuiHelper)V natively preserves slot 0 (this) without overwrite; verify structure and return NO_REWRITE while retaining legacy R8 rewrite."
+        },
+        {
+          "class": "mezz/jei/library/recipes/PluginManager",
+          "sha256": "d899709f6a820c62e2f8c92836805318e043454b9017723c53265587ba5a23de",
+          "provider": "CatalogReloadProvider",
+          "decision": "Un-shrunk getRecipes() retains the exact flatMap->distinct stream stage; add exact hash to REVIEWED_UPDATES."
+        },
+        {
+          "class": "mezz/jei/library/recipes/RecipeTransferManager",
+          "sha256": "950e349b2bc3aa6b215869980cc8ba7696ce51bf701a985c85868de0683966fc",
+          "provider": "FruitfulProvider",
+          "decision": "Un-shrunk bytecode retains private getHandler(AbstractContainerMenu, IRecipeType) and private static getMenuType(AbstractContainerMenu); add exact hash to JEI_CURRENT_HASHES."
+        }
+      ]
+    },
+    {
+      "mod": "Occultism / JEI / Oritech",
+      "version": "1.266.0 / 29.54.0.116 / 2.0.0-exp14",
+      "dependencyRanges": {
+        "occultism": "[1.259.0,1.270)",
+        "jei": "[29.53.0.112,29.55)",
+        "oritech": "[2.0.0-exp13,2.0.0-exp15)"
+      },
+      "decision": "All six guarded Occultism classes, all eight guarded Oritech Splicer classes, all five guarded Infinity Nexus Machines 7.1.2 files, and Replication AE2 Bridge 3.2.0.3.0 ModClientSetup are verified byte-identical. Widen compatible metadata ranges backed by code-level SHA-256 guards."
+    }
+  ],
+  "testsRun": false,
+  "gameLaunched": false,
+  "profilesModified": false,
+  "runtimeAcceptance": "PENDING_CURRENT_BATCH_FINALIZATION"
+}

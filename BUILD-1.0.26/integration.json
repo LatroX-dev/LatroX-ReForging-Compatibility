@@ -1,0 +1,32 @@
+{
+  "version": "1.0.26",
+  "baseVersion": "1.0.25",
+  "targetPackLine": "0.75.0",
+  "platform": {
+    "minecraft": "26.1.2",
+    "neoforge": "26.1.2.130"
+  },
+  "reviewedTargets": {
+    "forsaken_relics": {
+      "version": "1.0.1",
+      "harvestBandItemSha256": "464a538832c2795e4dead56ba30322202be1135cbaf4d371cc099b190da21d84",
+      "harvestBandModeSha256": "3c9c851403078050a09aba6a53acd7f10dc0e8a3adde8e90a947322a80de4dde",
+      "relicDropsSha256": "b7eb2c688816f6c62ac516435a1a30ef2d1f1480db889f19947bedf12d67901d",
+      "cropTraitsHookSha256": "136350e8270340a4123f6b4412bf9155bd56cf85d3ff413adf44d16615b3f0b6",
+      "structuralGuard": "HarvestBandMixinPlugin"
+    },
+    "applied_oritech": {
+      "version": "1.0.9",
+      "curseForgeFileId": 9950899,
+      "oritechVersion": "2.0.0-exp15",
+      "addonSplicerBlockEntityMixinSha256": "ccfcdef1d7aeb1a7cca590c2f44e18f9e42e3a1a06a40769efbedc27ed8abff6",
+      "machineAddonSplicerOperationMixinSha256": "d127e10b0e51cd7e313e63ebd4d6fd6d79c849c56633d15591afc1fbf2ae9091",
+      "aoGridAddonBlockEntitySha256": "3ac799f5d9f93d3196e346e5d20564d86087f1f2781eedee5274ec5cdf753038",
+      "meAddonBlockEntitySha256": "5b149528ea430ef68b3c29cd619a88929bdda10d05731b36713f21d367276"
+    }
+  },
+  "runtimeChanged": true,
+  "earlyChanged": true,
+  "questEditorLockChanged": false,
+  "defaultsSyncDynamicOmniWheelLabel": true
+}

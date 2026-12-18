@@ -1,0 +1,837 @@
+modLoader="javafml"
+loaderVersion="[11,12)"
+license="MIT"
+
+
+# Component: reforging-bakeries-compat-26.1.2-1.1.0
+[[mods]]
+modId="reforging_bakeries_compat"
+version="1.1.0"
+displayName="ReForging Bakeries Compatibility"
+description="Preserves food quality through Bakeries machines and placed foods without modifying the official JAR."
+
+[[dependencies.reforging_bakeries_compat]]
+modId="minecraft"
+type="required"
+versionRange="[26.1.2]"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.reforging_bakeries_compat]]
+modId="neoforge"
+type="required"
+versionRange="[26.1.2.124,26.2)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.reforging_bakeries_compat]]
+modId="bakeries"
+type="required"
+versionRange="[1.21.1-NeoForge-1.0.0]"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.reforging_bakeries_compat]]
+modId="quality_food"
+type="required"
+versionRange="[2.4.5],[2.4.7]"
+ordering="AFTER"
+side="BOTH"
+
+
+
+# Component: reforging-bgextra-compat-26.1.2-1.0.0
+[[mods]]
+modId = "reforging_bgextra_compat"
+version = "26.1.2-1.0.0"
+displayName = "ReForging Building Gadgets Extra Compatibility"
+description = "Building Gadgets Extra validates its native dependencies from version 0.0.9 onward."
+
+[[dependencies.reforging_bgextra_compat]]
+modId = "minecraft"
+type = "required"
+versionRange = "[26.1.2]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.reforging_bgextra_compat]]
+modId = "neoforge"
+type = "required"
+versionRange = "[26.1.2.124,26.2)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.reforging_bgextra_compat]]
+modId = "buildinggadgetsextra"
+type = "required"
+versionRange = "[0.0.9,)"
+ordering = "AFTER"
+side = "BOTH"
+
+
+
+# Component: reforging-fruitfulfun-fd-compat-26.1.2-1.2.0
+[[mods]]
+modId="reforging_fruitful_compat"
+version="1.2.0"
+displayName="ReForging Fruitful Fun Compatibility"
+authors="LatroX"
+description="Own dependency and module-setting guards. Original Fruitful Fun cooking mixin is adapted in memory by the separate early service; no upstream implementation is bundled."
+[[dependencies.reforging_fruitful_compat]]
+modId="neoforge"
+type="required"
+versionRange="[26.1.2.124,26.2)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.reforging_fruitful_compat]]
+modId="minecraft"
+type="required"
+versionRange="[26.1.2]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.reforging_fruitful_compat]]
+modId="fruitfulfun"
+type="required"
+versionRange="[1]"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.reforging_fruitful_compat]]
+modId="farmersdelight"
+type="required"
+versionRange="[1.3.3-fix8]"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.reforging_fruitful_compat]]
+modId="kiwi"
+type="required"
+versionRange="[26.0.21+neoforge,26.1)"
+ordering="AFTER"
+side="BOTH"
+
+
+
+# Component: reforging-kubejs-bridges-26.1.2-1.0.0
+[[mods]]
+modId="reforging_kjs_bridges"
+version="1.0.0"
+displayName="ReForging KubeJS Native Bridges"
+authors="LatroX"
+description="Restores Architectury fluid type conversion using current KubeJS and NeoForge APIs."
+
+[[dependencies.reforging_kjs_bridges]]
+modId="minecraft"
+type="required"
+versionRange="[26.1.2]"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.reforging_kjs_bridges]]
+modId="neoforge"
+type="required"
+versionRange="[26.1.2.124,26.2)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.reforging_kjs_bridges]]
+modId="kubejs"
+type="required"
+versionRange="[26.1.2-8.0.7,26.1.2-8.1)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.reforging_kjs_bridges]]
+modId="architectury"
+type="required"
+versionRange="[20.1.17,20.3)"
+ordering="AFTER"
+side="BOTH"
+
+
+
+# Component: reforging-occultism-sync-26.1.2-1.0.2
+[[mods]]
+modId="reforging_occultism_sync"
+version="1.0.4"
+displayName="ReForging Occultism Battlefield Sync"
+authors="LatroX"
+description="Hash-guarded Battlefield recipe compatibility: legacy transport or independently reviewed native synchronization."
+
+[[dependencies.reforging_occultism_sync]]
+modId="minecraft"
+type="required"
+versionRange="[26.1.2]"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.reforging_occultism_sync]]
+modId="neoforge"
+type="required"
+versionRange="[26.1.2.124,26.2)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.reforging_occultism_sync]]
+modId="occultism"
+type="required"
+versionRange="[1.259.0,1.270)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.reforging_occultism_sync]]
+modId="jei"
+type="required"
+versionRange="[29.53.0.112,29.55)"
+ordering="AFTER"
+side="BOTH"
+
+
+
+# Component: reforging-platform-logs-26.1.2-1.0.0
+[[mods]]
+modId="reforging_platform_logs"
+version="1.0.0"
+displayName="ReForging Platform Logging Bridge"
+description="Completes the verified Forgified Fabric Loader logging handoff to NeoForge before library shutdown."
+[[dependencies.reforging_platform_logs]]
+modId="minecraft"
+type="required"
+versionRange="[26.1.2]"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.reforging_platform_logs]]
+modId="neoforge"
+type="required"
+versionRange="[26.1.2.124,26.2)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.reforging_platform_logs]]
+modId="fabric_api"
+type="required"
+versionRange="[0.155.3+26.1.2+3.5.10]"
+ordering="AFTER"
+side="BOTH"
+
+
+
+# Component: reforging-qualityfood-fd-compat-26.1.2-1.0.0
+[[mods]]
+modId="reforging_qualityfood_compat"
+version="1.0.0"
+displayName="ReForging Quality Food Compatibility"
+authors="LatroX; upstream Quality Food integration by Cadentem"
+description="Separate quality-preserving Farmer's Delight integration for the ReForging pack."
+[[dependencies.reforging_qualityfood_compat]]
+modId="neoforge"
+type="required"
+versionRange="[26.1.2.124,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.reforging_qualityfood_compat]]
+modId="minecraft"
+type="required"
+versionRange="[26.1.2]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.reforging_qualityfood_compat]]
+modId="quality_food"
+type="required"
+versionRange="[2.4.5],[2.4.7]"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.reforging_qualityfood_compat]]
+modId="farmersdelight"
+type="required"
+versionRange="[1.3.3-fix8]"
+ordering="AFTER"
+side="BOTH"
+[[mixins]]
+config="reforging-qualityfood.mixins.json"
+
+
+
+# Component: reforging-selling-quality-26.1.2-1.1.0
+[[mods]]
+modId="reforging_selling_quality"
+version="1.1.0"
+displayName="ReForging Selling Bin Quality Compat"
+authors="Selling Bin by wdiscute and contributors; local26.1.2 integration for LatroX"
+description="Restores the original Quality Food sales multiplier omitted from the26.1 Selling Bin port."
+[[dependencies.reforging_selling_quality]]
+modId="minecraft"
+type="required"
+versionRange="[26.1.2]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.reforging_selling_quality]]
+modId="neoforge"
+type="required"
+versionRange="[26.1.2.124,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.reforging_selling_quality]]
+modId="selling_bin"
+type="required"
+versionRange="[1.6-NEOFORGE-26.1.2,2.1)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.reforging_selling_quality]]
+modId="quality_food"
+type="required"
+versionRange="[2.4.5],[2.4.7]"
+ordering="AFTER"
+side="BOTH"
+
+
+
+# Component: reforging-structure-compat-26.1.2-1.2.0
+[[mods]]
+modId="reforging_structure_compat"
+version="1.2.0"
+displayName="ReForging Structure Compatibility"
+description="Exact-resource-hash guarded structure data repairs, preserving original mod files."
+
+[[dependencies.reforging_structure_compat]]
+modId="minecraft"
+type="required"
+versionRange="[26.1.2]"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.reforging_structure_compat]]
+modId="neoforge"
+type="required"
+versionRange="[26.1.2.124,26.2)"
+ordering="AFTER"
+side="BOTH"
+
+
+
+# Component: reforging-sushi-compat-26.1.2-1.0.0
+[[mods]]
+modId="reforging_sushi_compat"
+version="1.0.0"
+displayName="ReForging Sushi Compatibility"
+authors="LatroX"
+description='''Separate runtime integration for official Sushi Go Crafting 0.6.7. Preserves quantities, food quality and server recipe sync.'''
+[[mixins]]
+config="reforging_sushi.mixins.json"
+
+[[dependencies.reforging_sushi_compat]]
+modId="minecraft"
+type="required"
+versionRange="[26.1.2]"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.reforging_sushi_compat]]
+modId="neoforge"
+type="required"
+versionRange="[26.1.2.124,26.2)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.reforging_sushi_compat]]
+modId="sushigocrafting"
+type="required"
+versionRange="[0.6.7]"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.reforging_sushi_compat]]
+modId="titanium"
+type="required"
+versionRange="[4.0.16,4.1)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.reforging_sushi_compat]]
+modId="quality_food"
+type="required"
+versionRange="[2.4.5,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.reforging_sushi_compat]]
+modId="jei"
+type="required"
+versionRange="[29,)"
+ordering="AFTER"
+side="CLIENT"
+
+
+
+# Component: reforging-thaumaturge-registry-26.1.2-1.0.0
+[[mods]]
+modId="reforging_thaum_registry"
+version="1.0.0"
+displayName="ReForging Thaumaturge Registry Lifecycle"
+authors="LatroX"
+description="Rebuilds the original full aspect index for the current server before login and retires previous-world client holders. Hash-guarded original classes; upstream JARs unchanged."
+
+[[dependencies.reforging_thaum_registry]]
+modId="minecraft"
+type="required"
+versionRange="[26.1.2]"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.reforging_thaum_registry]]
+modId="neoforge"
+type="required"
+versionRange="[26.1.2.124,26.2)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.reforging_thaum_registry]]
+modId="thaumaturge"
+type="required"
+versionRange="[1.1.0,1.2)"
+ordering="AFTER"
+side="BOTH"
+
+
+
+# Component: reforging-tutorial-emi-1.0.0
+[[mods]]
+modId="reforging_tutorial_emi"
+version="1.0.0"
+displayName="ReForging Tutorial EMI"
+authors="LatroX"
+description='''Connects item hovers in the ReForging tutorial to EMI recipe/use shortcuts. Client only.'''
+
+[[mixins]]
+config="reforging_tutorial_emi.mixins.json"
+
+[[dependencies.reforging_tutorial_emi]]
+modId="minecraft"
+type="required"
+versionRange="[26.1.2]"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.reforging_tutorial_emi]]
+modId="neoforge"
+type="required"
+versionRange="[26.1.2.124,26.2)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.reforging_tutorial_emi]]
+modId="patchouli"
+type="required"
+versionRange="[26.1-94]"
+ordering="AFTER"
+side="CLIENT"
+
+[[dependencies.reforging_tutorial_emi]]
+modId="emi"
+type="required"
+versionRange="[1.1.24,)"
+ordering="AFTER"
+side="CLIENT"
+
+
+
+# Component: reforging-viewer-runtime-26.1.2-1.2.0
+[[mods]]
+modId="reforging_viewer_runtime"
+version="1.2.0"
+displayName="ReForging Viewer Runtime Bridges"
+authors="LatroX"
+description="Own runtime bridges for unchanged original JER, SEMI, Mekanism and Thaumaturge. Separate transformation service remains a LIBRARY."
+
+[[dependencies.reforging_viewer_runtime]]
+modId="neoforge"
+type="required"
+versionRange="[26.1.2.124,26.2)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.reforging_viewer_runtime]]
+modId="minecraft"
+type="required"
+versionRange="[26.1.2]"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.reforging_viewer_runtime]]
+modId="jei"
+type="required"
+versionRange="[29.53.0.112,29.55)"
+ordering="AFTER"
+side="CLIENT"
+
+[[dependencies.reforging_viewer_runtime]]
+modId="jeresources"
+type="required"
+versionRange="[1.10.1.56,1.11)"
+ordering="AFTER"
+side="CLIENT"
+
+[[dependencies.reforging_viewer_runtime]]
+modId="emi"
+type="required"
+versionRange="[1.1.24,)"
+ordering="AFTER"
+side="CLIENT"
+
+[[dependencies.reforging_viewer_runtime]]
+modId="thaumaturge"
+type="required"
+versionRange="[1.1.0,1.2)"
+ordering="AFTER"
+side="CLIENT"
+
+[[dependencies.reforging_viewer_runtime]]
+modId="mekanism"
+type="required"
+versionRange="[10.8.0]"
+ordering="AFTER"
+side="CLIENT"
+
+[[mixins]]
+config="reforging_reload_minimap.mixins.json"
+
+[[mixins]]
+config="reforging_crimson_encounters.mixins.json"
+
+
+[[mods]]
+modId="reforging_pet_conversion_guard"
+version="1.0.9"
+displayName="ReForging Temporary Wolf Compatibility"
+description="Keeps temporary summoned wolves from becoming permanent through conversion or capture."
+authors="LatroX"
+
+[[dependencies.reforging_pet_conversion_guard]]
+modId="arcadia_pets"
+type="optional"
+versionRange="[2.0.4,2.1)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.reforging_pet_conversion_guard]]
+modId="sophisticated_wolves"
+type="optional"
+versionRange="[4.1.11,4.2)"
+ordering="AFTER"
+side="BOTH"
+
+
+[[mods]]
+modId="reforging_emi_lifecycle"
+version="1.0.10"
+displayName="ReForging EMI Lifecycle Compatibility"
+displayURL="https://www.curseforge.com/minecraft/modpacks/latroxs-xtreme-tech-reforging"
+description="Generation-scoped EMI reload cancellation intended only for the ReForging modpack."
+
+[[dependencies.reforging_emi_lifecycle]]
+modId="neoforge"
+type="required"
+versionRange="[26.1.2.124,26.2)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.reforging_emi_lifecycle]]
+modId="minecraft"
+type="required"
+versionRange="[26.1.2,26.2)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.reforging_emi_lifecycle]]
+modId="emi"
+type="required"
+versionRange="[1.1.24,)"
+ordering="AFTER"
+side="CLIENT"
+
+[[dependencies.reforging_emi_lifecycle]]
+modId="jei"
+type="required"
+versionRange="[29,)"
+ordering="AFTER"
+side="CLIENT"
+
+
+[[mixins]]
+config="reforging_emi_lifecycle.mixins.json"
+
+
+[[mixins]]
+config="reforging_material_emi.mixins.json"
+
+[[mixins]]
+config="reforging_trader_leave.mixins.json"
+
+[[mixins]]
+config="reforging_questlock.mixins.json"
+
+
+# Component: guarded Oritech exp13-exp16 public Splicer API integration
+[[mods]]
+modId="reforging_oritech_splicer"
+version="1.0.19"
+displayName="ReForging Applied Oritech Splicer API"
+description="Keeps native Heart splicing and Applied Oritech addon returns compatible through Oritech's public Splicer API."
+[[dependencies.reforging_oritech_splicer]]
+modId="minecraft"
+type="required"
+versionRange="[26.1.2]"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.reforging_oritech_splicer]]
+modId="oritech"
+type="required"
+versionRange="[2.0.0-exp13,2.0.0-exp18)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.reforging_oritech_splicer]]
+modId="applied_oritech"
+type="required"
+versionRange="[1.0.7,1.1)"
+ordering="AFTER"
+side="BOTH"
+
+
+# Component: guarded Traveler's Backpack 11.2.10 Curios & sleeping bag compatibility
+[[mods]]
+modId="reforging_tb_compat"
+version="1.0.24"
+displayName="ReForging Traveler's Backpack Compatibility"
+authors="LatroX"
+description="Restores Shift+Right-Click Curios placement/pickup and improves sleeping bag visibility and placement reliability for Traveler's Backpack without modifying upstream archives."
+[[dependencies.reforging_tb_compat]]
+modId="minecraft"
+type="required"
+versionRange="[26.1.2]"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.reforging_tb_compat]]
+modId="neoforge"
+type="required"
+versionRange="[26.1.2.124,26.2)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.reforging_tb_compat]]
+modId="travelersbackpack"
+type="optional"
+versionRange="[11.2.10,11.3)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.reforging_tb_compat]]
+modId="curios"
+type="optional"
+versionRange="[15.0.0,15.1)"
+ordering="AFTER"
+side="BOTH"
+
+
+# Component: optional non-destructive Pack Settings & OmniWheel Sync assistant
+[[mods]]
+modId="reforging_defaults_sync"
+version="1.0.24"
+displayName="ReForging Pack Settings Sync"
+authors="LatroX"
+description="Lets existing players selectively preview and apply new pack keybinds, conflict resolutions, and OmniWheel radial profiles with automatic backups while keeping personal settings intact."
+[[dependencies.reforging_defaults_sync]]
+modId="minecraft"
+type="required"
+versionRange="[26.1.2]"
+ordering="AFTER"
+side="CLIENT"
+[[dependencies.reforging_defaults_sync]]
+modId="neoforge"
+type="required"
+versionRange="[26.1.2.124,26.2)"
+ordering="AFTER"
+side="CLIENT"
+[[dependencies.reforging_defaults_sync]]
+modId="omniwheel"
+type="optional"
+versionRange="[2.1.0,2.2)"
+ordering="AFTER"
+side="CLIENT"
+
+# Component: lossless native NeoForge Registry aliases for milestone item/block migration
+[[mods]]
+modId="reforging_milestone_aliases"
+version="1.0.23"
+displayName="ReForging Milestone ID Aliases"
+authors="LatroX"
+description="Registers native NeoForge registry aliases migrating legacy Matrix and Core milestone IDs cleanly to Keystone and ApeX IDs on world load."
+[[dependencies.reforging_milestone_aliases]]
+modId="minecraft"
+type="required"
+versionRange="[26.1.2]"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.reforging_milestone_aliases]]
+modId="neoforge"
+type="required"
+versionRange="[26.1.2.124,26.2)"
+ordering="AFTER"
+side="BOTH"
+
+# Component: Harvest Goddess Band mod-crop and right-click-harvest compatibility
+[[mods]]
+modId="reforging_harvest_band"
+version="1.0.26"
+displayName="ReForging Harvest Goddess Band Compatibility"
+authors="LatroX"
+description="Extends Forsaken Relics' Harvest Goddess Band to cleanly support modded crops, right-click-harvestable plants, fruit leaves, trellises, vines, mushroom colonies, ore canes, and Verdant Growth without destroying plants or losing crop traits."
+[[dependencies.reforging_harvest_band]]
+modId="minecraft"
+type="required"
+versionRange="[26.1.2]"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.reforging_harvest_band]]
+modId="neoforge"
+type="required"
+versionRange="[26.1.2.124,26.2)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.reforging_harvest_band]]
+modId="forsaken_relics"
+type="optional"
+versionRange="[1.0.1,1.1)"
+ordering="AFTER"
+side="BOTH"
+
+[[mixins]]
+config="reforging_harvest_band.mixins.json"
+
+# Component: guarded Pipez 1.2.31+26.1.2 to Mekanism Version-Locked 2.11 chemical transfer bridge
+[[mods]]
+modId="reforging_pipez_compat"
+version="1.0.30"
+displayName="ReForging Pipez Chemical Compatibility"
+authors="LatroX"
+description="Bridges Pipez chemical pipes and filter UI to Mekanism's NeoForge transfer API without modifying upstream archives."
+[[dependencies.reforging_pipez_compat]]
+modId="minecraft"
+type="required"
+versionRange="[26.1.2]"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.reforging_pipez_compat]]
+modId="neoforge"
+type="required"
+versionRange="[26.1.2.124,26.2)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.reforging_pipez_compat]]
+modId="pipez"
+type="optional"
+versionRange="[1.2.31+26.1.2,1.3)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.reforging_pipez_compat]]
+modId="mekanism"
+type="optional"
+versionRange="[10.8.0,10.9)"
+ordering="AFTER"
+side="BOTH"
+
+[[mixins]]
+config="reforging_pipez.mixins.json"
+
+# Component: optional ReSource Unified and JEMI 29.54 compatibility bridges
+[[mods]]
+modId="reforging_resource_compat"
+version="1.0.30"
+displayName="ReForging ReSource & JEMI Compatibility"
+authors="LatroX"
+description="Provides optional guarded bridges for PF-EMI JEI 29.54 recipe-extras widgets, FTBiC refining components, Botania shear repairs, Energized Power sawdust output, HexTale Alembic silver display, and Occultism Battlefield drops."
+[[dependencies.reforging_resource_compat]]
+modId="minecraft"
+type="required"
+versionRange="[26.1.2]"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.reforging_resource_compat]]
+modId="neoforge"
+type="required"
+versionRange="[26.1.2.124,26.2)"
+ordering="AFTER"
+side="BOTH"
+
+[[mixins]]
+config="reforging_jemi_extras.mixins.json"
+
+[[mixins]]
+config="reforging_resource_compat.mixins.json"
+
+# Component: optional guarded Animal Weights <-> Smart Feeding Troughs grazing bridge
+[[mods]]
+modId="reforging_animal_compat"
+version="1.0.32"
+displayName="ReForging Animal Trough Compatibility"
+authors="LatroX"
+description="Bridges Animal Weights feeding-trough grazing checks and food consumption to Smart Feeding Troughs across all trough slots without modifying upstream archives."
+[[dependencies.reforging_animal_compat]]
+modId="minecraft"
+type="required"
+versionRange="[26.1.2]"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.reforging_animal_compat]]
+modId="neoforge"
+type="required"
+versionRange="[26.1.2.124,26.2)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.reforging_animal_compat]]
+modId="animalweights"
+type="optional"
+versionRange="[1.2.0,2.0)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.reforging_animal_compat]]
+modId="smartfeedingtroughs"
+type="optional"
+versionRange="[1.2.0,2.0)"
+ordering="AFTER"
+side="BOTH"
+
+[[mixins]]
+config="reforging_animal_compat.mixins.json"
+
+[[mods]]
+modId="reforging_native_conditions"
+version="1.0.32"
+displayName="ReForging Native Resource Conditions"
+authors="LatroX"
+description="Adapts installed Supplementaries, Refined Types and Just Enough Breeding data to native resource conditions and ingredient formats."
+[[dependencies.reforging_native_conditions]]
+modId="minecraft"
+type="required"
+versionRange="[26.1.2]"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.reforging_native_conditions]]
+modId="neoforge"
+type="required"
+versionRange="[26.1.2.124,26.2)"
+ordering="AFTER"
+side="BOTH"
+
+[[mods]]
+modId="reforging_chunk_snapshots"
+version="1.0.32"
+displayName="ReForging Chunk Snapshots"
+authors="LatroX"
+description="Reads forced chunk tickets on the server thread for the Immersive Optimization worker."
+[[dependencies.reforging_chunk_snapshots]]
+modId="minecraft"
+type="required"
+versionRange="[26.1.2]"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.reforging_chunk_snapshots]]
+modId="neoforge"
+type="required"
+versionRange="[26.1.2.124,26.2)"
+ordering="AFTER"
+side="BOTH"

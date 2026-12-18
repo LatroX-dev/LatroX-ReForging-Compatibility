@@ -1,0 +1,60 @@
+{
+  "version": "1.0.22",
+  "baseVersion": "1.0.21",
+  "baseBinarySha256": "3fa8b32029a82376496beddf5087b9f9e7ba218501eca4ad003a921701132f87",
+  "baseSourcesSha256": "3bce441471ec3e7e2dc48387bbe66b8c4a6a229aae1a81cf599a20b2744a6267",
+  "components": [
+    {
+      "earlyProcessor": "net.latrox.reforging.initsafety.KeyDownGuardProvider",
+      "processorName": "reforging:unknown_keydown_guard",
+      "targets": [
+        {
+          "class": "com/mojang/blaze3d/platform/InputConstants",
+          "method": "isKeyDown(Lcom/mojang/blaze3d/platform/Window;I)Z",
+          "validGlfwKeyRange": [32, 348]
+        },
+        {
+          "class": "org/anti_ad/mc/common/input/KeyCodes",
+          "method": "isKeyDown(I)Z",
+          "validGlfwKeyRange": [32, 348],
+          "validIpnMouseCodeRange": [-100, -93]
+        }
+      ],
+      "side": "CLIENT"
+    },
+    {
+      "earlyProcessor": "net.latrox.reforging.resources.AcmLangGuardProvider",
+      "processorName": "reforging:acm_lang_json_guard",
+      "targetClass": "net/minecraft/client/resources/language/ClientLanguage",
+      "targetMethod": "appendFrom(Ljava/lang/String;Ljava/util/List;Ljava/util/Map;Ljava/util/Map;)V",
+      "packId": "mod/another_config_manager",
+      "knownSha256": [
+        "6f3ae8a5b371998d35f84ec671b35ca16e225b5e8e5b3598e04d482459d2f6f7",
+        "bfbdbd0769578cf68afe6dc4178203d6a9a6d058a781d6ddbeeed5f15f421fad"
+      ],
+      "side": "CLIENT"
+    },
+    {
+      "updatedTemplate": "net/latrox/reforging/clientedge/SpriteMipmapTemplate",
+      "addedSprites": [
+        "drinkbeer:block/beer_mug_night_howl_kvass_paw",
+        "drinkbeer:block/beer_mug_night_howl_kvass_pow",
+        "drinkbeer:block/recipe_board_beer_mug_night_howl_kvass_paw"
+      ],
+      "expansionFactor": 4,
+      "side": "CLIENT"
+    },
+    {
+      "earlyProcessor": "net.latrox.reforging.clientedge.OmniWheelHoverPillProvider",
+      "template": "net/latrox/reforging/clientedge/OmniWheelHoverPillTemplate",
+      "processorName": "reforging:omniwheel_hover_pill",
+      "targetClass": "de/artemis/omniwheel/client/overlay/OmniWheelOverlay",
+      "targetMethod": "render(Lnet/minecraft/client/gui/GuiGraphicsExtractor;)V",
+      "side": "CLIENT"
+    }
+  ],
+  "earlyTransformersAdded": 3,
+  "mixinsAdded": 0,
+  "runtimeJarUnchanged": true,
+  "upstreamArchivesModified": false
+}

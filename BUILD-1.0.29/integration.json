@@ -1,0 +1,29 @@
+{
+  "version": "1.0.29",
+  "baseVersion": "1.0.28",
+  "minecraft": "26.1.2",
+  "neoforge": "26.1.2.130",
+  "changes": [
+    {
+      "component": "ae2-curios-item-handler-compat",
+      "layer": "early",
+      "provider": "net.latrox.reforging.ae2curios.Ae2CuriosCompatProvider",
+      "target": "appeng/integration/modules/curios/CuriosIntegration",
+      "verifiedUpstream": "appliedenergistics2-26.1.15-beta.jar"
+    },
+    {
+      "component": "reforging_fruitful_compat",
+      "dependency": "kiwi",
+      "fromRange": "[26.0.21+neoforge]",
+      "toRange": "[26.0.21+neoforge,26.1)",
+      "verifiedUpstream": "Kiwi-mc26.1.2-NeoForge-26.0.22.jar"
+    },
+    {
+      "component": "reforging_selling_quality",
+      "dependency": "selling_bin",
+      "fromRange": "[1.6-NEOFORGE-26.1.2]",
+      "toRange": "[1.6-NEOFORGE-26.1.2,2.1)",
+      "verifiedUpstream": "selling_bin-2.0-neoforge-26.1.2.jar"
+    }
+  ]
+}

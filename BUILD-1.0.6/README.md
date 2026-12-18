@@ -1,0 +1,9 @@
+# Companion 1.0.6
+
+This separate maintenance overlay fixes the existing SEMI 1.1.24 tooltip profiling imbalance. In the reviewed `EmiScreenManager.renderCurrentTooltip` method, `swap("hover")` removed the caller's profiler scope before the method's own normal/finally `pop`. Opening an inventory while collecting diagnostics therefore misplaced render timing and logged two profiler underflows per frame. The replacement is only `push("hover")`, retaining every render operation and both original cleanup paths.
+
+The new early processor runs only on the client before Mixin. It requires the exact original class SHA-256, method descriptor/access and three specific scope calls. Unknown updates and duplicate application fail closed. The existing viewer dependency now permits the SEMI 1.1 maintenance line; independent exact-class guards still reject unreviewed changed code. The original mod archive is never edited. Every pre-existing Companion production class remains identical to published 1.0.5.
+
+Build with Java 25 and Python 3.11+, using `build_companion106.py --base-dir <verified-1.0.5-build-directory> --output <fresh-.local-build-directory>`. Required original binary/source hashes are embedded in the builder. The base directory supplies its compile classpath inventory. Run `validate_companion106.py --candidate <output> --mods <original-mod-directory> --discovery-log <native-log>` for targeted original-byte transformation, native profiler execution, FML client/server discovery, current dependency, source coverage and privacy checks. Build twice into fresh directories to verify both archive hashes. Native client startup and the affected inventory/profiling action are separate acceptance steps.
+
+All 110 production Java files and prior build recipes are retained in the source archive. This overlay's source, builder, validator and tests are under `BUILD-1.0.6/`; original external dependencies are reference inputs and are not redistributed.

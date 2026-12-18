@@ -1,0 +1,8 @@
+{
+  "com/klikli_dev/occultism/integration/jei/impl/JeiPlugin.class": "846b2f15f72aaddce9f01e6793e8d6ed60d0876ac4678889031a03630cf86d12",
+  "com/klikli_dev/occultism/integration/jei/impl/JeiPlugin$ClientRecipeSync.class": "c1666fd4fa05e6a5c149a8325ff1968445c68796515a52911397a57857cd9d77",
+  "com/klikli_dev/occultism/integration/jei/impl/JeiPlugin$ServerRecipeSync.class": "9c22241babfef8bb941edd792becffc673c99e9c39a1024c4903d89c25b7629b",
+  "com/klikli_dev/occultism/integration/jei/impl/recipes/BattlefieldRecipeJEI.class": "d2bbc3245494705f491a6c960c31b33d90441a6115c3e08cfd2b2eba2da1b409",
+  "com/klikli_dev/occultism/network/Networking.class": "472ec724bc4b53c1d6188ad4905444908cdb1b56aacb0900c472de5b7f3747b9",
+  "com/klikli_dev/occultism/network/messages/MessageSyncBattlefieldRecipes.class": "c4b1869c213c5bc7a750e6c843277aa5202718819caa06445a94eca6e17f68cd"
+}

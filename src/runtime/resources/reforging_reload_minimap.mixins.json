@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "compatibilityLevel": "JAVA_25",
+  "package": "net.latrox.reforging.reload.client.mixin",
+  "plugin": "net.latrox.reforging.reload.client.AlexReloadMixinPlugin",
+  "client": ["AlexOctopusColorReloadMixin"],
+  "injectors": {"defaultRequire": 1}
+}

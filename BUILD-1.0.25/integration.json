@@ -1,0 +1,25 @@
+{
+  "version": "1.0.25",
+  "baseVersion": "1.0.24",
+  "targetPackLine": "0.74.0-dev",
+  "platform": {
+    "minecraft": "26.1.2",
+    "neoforge": "26.1.2.130"
+  },
+  "reviewedTargets": {
+    "embersquesting": {
+      "version": "1.11.0",
+      "curseForgeFileId": 9918057,
+      "questScreenSha256": "a7246ca1f1ba66d16b0e720284594021af91af6b821a56d906040a74a32a497f",
+      "moneyRewardUnchanged": true,
+      "moneyTaskUnchanged": true,
+      "moneyUnchanged": true,
+      "ldlibTextElementRendererUnchanged": true,
+      "dailyShopRotationVerified": true,
+      "recipeTooltipFixVerified": true,
+      "questLockMixinsVerified": true
+    }
+  },
+  "runtimeChanged": false,
+  "questEditorLockChanged": false
+}

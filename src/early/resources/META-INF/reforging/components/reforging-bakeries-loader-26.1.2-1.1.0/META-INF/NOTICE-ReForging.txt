@@ -1,0 +1,6 @@
+Independent ReForging compatibility source. Upstream mods remain separate required downloads. The included own-code MIT notice does not relicense third-party content.
+Upstream Bakeries metadata and its project page declare different licenses. This source package includes own API hooks and bytecode-site adapters, no upstream Bakeries implementation classes or assets; it does not grant rights over Bakeries.
+
+
+
+CurseForge hosting/non-CurseForge approval remains pending. This is a private review source package, not a published or approved mod.

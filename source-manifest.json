@@ -1,0 +1,3698 @@
+{
+  "version": "1.0.32",
+  "sourceCount": 224,
+  "components": 64,
+  "sources": [
+    {
+      "component": "currency-visuals",
+      "layer": "early",
+      "archivePath": "src/early/java/CurrencyFontTemplate.java",
+      "sha256": "7e6b760822a97c3f0af1fcdf092c7a815744e672fe7983f1d542ebd1f6a0bc25"
+    },
+    {
+      "component": "ae2-curios-item-handler-compat",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/ae2curios/Ae2CuriosCompatProvider.java",
+      "sha256": "e4dca39b1e28f1eca8d74621bb070da743218671bfe2a5b8d713fbb5d4bd693b"
+    },
+    {
+      "component": "amendments-compat",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/amendments/CanvasSignCompatProcessor.java",
+      "sha256": "17353267e119b0c93c41de3b7b31f11b309eafdba5c35e23f6c6c9bf9c805ef2"
+    },
+    {
+      "component": "amendments-compat",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/amendments/ExplosionCompatProvider.java",
+      "sha256": "1a3a2bbd2d645958d8c1930e3ff76b526761a9aa57836764024a430e165ccd45"
+    },
+    {
+      "component": "bakeries-loader",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/bakeries/loader/BakeriesReader.java",
+      "sha256": "26bbd071dccf57acd120c7174333f071f67809aac01225d93f98c524841050aa"
+    },
+    {
+      "component": "bakeries-loader",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/bakeries/processor/BakeriesCompatProvider.java",
+      "sha256": "76012502c24ba585d76109191031f3088d0b1abbde4252ebb48c34c52b3935b1"
+    },
+    {
+      "component": "bakeries-loader",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/bakeries/processor/BlockEdits.java",
+      "sha256": "5cdf4d666b8dc3a148b7bc993e3a96c4ae7843a41c9e8cd6861c9a3f184febfa"
+    },
+    {
+      "component": "bakeries-loader",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/bakeries/processor/MachineEdits.java",
+      "sha256": "c5d5e26f09c4319b8223ecb07a7c3265f0b480d305dcb53d241f99af866487cb"
+    },
+    {
+      "component": "bakeries-loader",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/bakeries/processor/OriginalHashes.java",
+      "sha256": "78f4c1c4127c3a08525f2f9b1b41c877cb372967de783f7132344a99530b67c7"
+    },
+    {
+      "component": "catalog-reload",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/catalogreload/processor/CatalogReloadProvider.java",
+      "sha256": "8c3170420b0594e11c4f4f6ef99cc6c2c5fa72cca0067d333001e4ef8c0e6de1"
+    },
+    {
+      "component": "replication-cell-model-reload",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/cellmodelreload/CellModelReloadProvider.java",
+      "sha256": "8ef3d4c12275840125c83669e76c0c8aa310fd0d6a17a465eba2e0661fdcf04b"
+    },
+    {
+      "component": "client-edges",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/clientedge/AdaptiveScalePatch.java",
+      "sha256": "691059a35163a0e85ab65a3a29b17c45cad1b7c050e29e42d001fcd73c6de389"
+    },
+    {
+      "component": "client-edges",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/clientedge/AdaptiveScaleTemplate.java",
+      "sha256": "39c205f844a58aa81df1b1fb98bc1baf923f962ac3b0f1822d182c2d7ea2226c"
+    },
+    {
+      "component": "client-edges",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/clientedge/AtlasScopePatch.java",
+      "sha256": "e0a6783c7a6bc1a5bf1285c1abbb91fc955dbee685c193a0e92bde2a47445c7b"
+    },
+    {
+      "component": "client-edges",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/clientedge/AtlasScopeTemplate.java",
+      "sha256": "70a514b36a301345c6b52fd957d5e43cf3105f1c6247f582707ead98369bf0cc"
+    },
+    {
+      "component": "client-edges",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/clientedge/ChefTexturePatch.java",
+      "sha256": "dc82ad17029ab63842310193075fde80c9b3e7f64a544dc28c3810896772bebd"
+    },
+    {
+      "component": "client-edges",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/clientedge/ClientEdgeProvider.java",
+      "sha256": "4d893cf253b483c7cb37cc0db805fef38fdeb776684609bd44a6d33544e3c9ef"
+    },
+    {
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/clientedge/DailyShopRotationProvider.java",
+      "sha256": "b50a711bafa4d1a3259ac2e98995c54c065d6558bb2bf53132c53b459682da59"
+    },
+    {
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/clientedge/DailyShopRotationTemplate.java",
+      "sha256": "21f5e860e352a7b3981a8cd4c14c9ce4df6c4cec1bdbd0cd7998d22428cd070c"
+    },
+    {
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/clientedge/EmbersRecipeTooltipFixProvider.java",
+      "sha256": "8204eef69f8aad89cf849848c11e5f88b83b24f369ce6c88e9c17c0c40050b12"
+    },
+    {
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/clientedge/EmbersRecipeTooltipFixTemplate.java",
+      "sha256": "bae1472d56ef8ca7a7f0b5bb6a9fa174f8e302b4b1110530921ce5b9696016dd"
+    },
+    {
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/clientedge/EmiModSortProvider.java",
+      "sha256": "f1793065362b817ef905929532ea06bfc1b7b04c5fb72d6ad9efd6de2f493f3b"
+    },
+    {
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/clientedge/EmiModSortTemplate.java",
+      "sha256": "fe89852a227eb2e7129700ddffb270dcf718c7b51ac81a1cc472f2e80e999ab1"
+    },
+    {
+      "component": "client-edges",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/clientedge/HudLayoutPatch.java",
+      "sha256": "3a2c65a27190e84453a6b9818f6e9fd8ec4800f12f943fceb28f28df62c82965"
+    },
+    {
+      "component": "client-edges",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/clientedge/HudLayoutTemplate.java",
+      "sha256": "27824784997013dbb9a336e4a950696b0e1f5e76a458f11ebcaf6dfe31529fa9"
+    },
+    {
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/clientedge/ImmersiveOverlaysMinimapAnchorProvider.java",
+      "sha256": "49c6be819f4c9b029e8e37ffb9fe0285387c43bd3a9e87d4ecd227db89cc8540"
+    },
+    {
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/clientedge/ImmersiveOverlaysMinimapAnchorTemplate.java",
+      "sha256": "8b12af4455e3f04af52b3b3bb1df22a48da9a4fe59d948292fd450571fa8d8cc"
+    },
+    {
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/clientedge/OmniWheelHoverPillProvider.java",
+      "sha256": "53d1ab1131dcaf460182581e8bc1c6b0f3a21b067f2d285b5a2fe5ebb7b482d6"
+    },
+    {
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/clientedge/OmniWheelHoverPillTemplate.java",
+      "sha256": "1888e332f78a236f5723dd969163e606365a440ee7e05157f91cb7602685d953"
+    },
+    {
+      "component": "client-edges",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/clientedge/SpriteMipmapPatch.java",
+      "sha256": "2b4d46f101950c1316178cc5624c303856afaac5c19f820c47d38af455ab91da"
+    },
+    {
+      "component": "client-edges",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/clientedge/SpriteMipmapTemplate.java",
+      "sha256": "542a252a0e7e0071eb63d6a084ab0b73ba8a949e4137d9315dbb13a60c0eac18"
+    },
+    {
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/clientedge/ThaumaturgeDarkNodeGuardProvider.java",
+      "sha256": "d977e051e7031b8e23ef056f87b72c05dc9a50caa7d00991f6b699eebc3e3077"
+    },
+    {
+      "component": "currency-visuals",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/currency/CurrencyVisualProvider.java",
+      "sha256": "1a33f94c89af16dcb88d369aac3b76a23dc5e6e7c5c5c664f0148079c3394987"
+    },
+    {
+      "component": "fireworks-emc",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/emcfireworks/FireworksEmcProvider.java",
+      "sha256": "4af2f3f4297fe5407da1086a3590765a67447b9e87f286826e2e37b00b9d5de0"
+    },
+    {
+      "component": "emi-lifecycle",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/emilifecycle/processor/EmiLifecycleProvider.java",
+      "sha256": "93985bb4114713bfcfe33e8f1933592c94b6818ecd6dabcff61c21b1ace1ac89"
+    },
+    {
+      "component": "emi-tooltip-profiler",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/emiprofiler/EmiProfilerProvider.java",
+      "sha256": "b8239d06a74204a61919071267e98ce4bf8016c362c806c2dcaa0a47a04b90fc"
+    },
+    {
+      "archivePath": "src/early/java/net/latrox/reforging/emisearch/processor/EmiSearchReloadProvider.java",
+      "sha256": "d9210d8f94a593025fb0c5ee3755b89afcb7cf493740eaa1df183b883764edfc",
+      "component": "emi-search-reload",
+      "layer": "early"
+    },
+    {
+      "component": "fancymenu-server-list-compat",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/fancymenu/FancyMenuCompatProvider.java",
+      "sha256": "be788e606ccae14c321f6bfae90b97c6f321b85d218838ac431c456d7d3eaf19"
+    },
+    {
+      "component": "regions-farmland-protection",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/farmland/FarmlandProtectionProvider.java",
+      "sha256": "03a902022ead1f561a66c8b45be0bd5ac535d462e9e7f5e6a14a9701d2ec3dd6"
+    },
+    {
+      "component": "fruitfulfun-early-compat",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/fruitfulearly/FruitfulProvider.java",
+      "sha256": "bfcc9dc1de20cbe860dc2ce15c4a7e6c744b62be10f68beafaf732622339c5de"
+    },
+    {
+      "component": "ftb-waypoint-persistence",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/ftbwaypoints/WaypointPersistenceProvider.java",
+      "sha256": "71b74ad828c61e1c862d1c9b7ef67038053dfe4f66fe5b59eddfb4b12b1ea112"
+    },
+    {
+      "component": "mekanism-heat-fraction",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/heat/HeatEnergyRemainderProvider.java",
+      "sha256": "8e9aed3a6d6c7ebb7f6be6a11b52d222b688e3003982da27cd79f4b0e162e26e"
+    },
+    {
+      "archivePath": "src/early/java/net/latrox/reforging/hextalerecipes/HextaleRecipeVisibilityProvider.java",
+      "component": "hextale-recipe-visibility",
+      "layer": "early",
+      "sha256": "ef69cee642c09bfb4f0142536a4db7f834e9beb1f739c1536ad652db2cab0335"
+    },
+    {
+      "component": "infinity-compat",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/infinity/InfinityCompatProvider.java",
+      "sha256": "b4eb1531083d7ecdce0b92abba3d62b6cf45875e6bdfa71e78afb4c2d9a2e6ed"
+    },
+    {
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/initsafety/KeyDownGuardProvider.java",
+      "sha256": "bab486b265047c94c88f8084a3884fcd7843a1cd14714a8851d01deb2976f1f4"
+    },
+    {
+      "component": "client-initialization-safety",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/initsafety/KeyboardInitProvider.java",
+      "sha256": "254cfabc075871856cad64077f2eec7486b23b82aac200e0bd7b59ec3ee5c761"
+    },
+    {
+      "component": "client-initialization-safety",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/initsafety/SodiumPromptProvider.java",
+      "sha256": "bf801f5f5725da81b0a5c45ab5c5fd1ce1a15296121d2905164154b1604319d0"
+    },
+    {
+      "component": "iris-bridge",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/iris/IrisBridgeTemplate.java",
+      "sha256": "94293b9084aba43b05cdf9dceeb65b96866a6663037cbe9d5d959230e2c86c28"
+    },
+    {
+      "component": "iris-bridge",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/iris/IrisPipelineProvider.java",
+      "sha256": "cbef610dd3a3c59252a908ca39171e36c1b5c8aab59abc265789b76fa265df87"
+    },
+    {
+      "archivePath": "src/early/java/net/latrox/reforging/jemilayout/JemiLayoutProvider.java",
+      "sha256": "e9ce5b57404a959625d749a87f0aca0a9350edec773386131a34a8f2342af9bf",
+      "component": "jemi-layout-compat",
+      "layer": "early"
+    },
+    {
+      "component": "kubejs-itemstack-self",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/kjscomponents/ItemStackSelfProvider.java",
+      "sha256": "f39a0e89a7f3305287b048a3bc22c6a2716953c9613ba0cab6c1e533ebb08490"
+    },
+    {
+      "component": "lan-map-identity",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/lanmap/loader/LanMapProvider.java",
+      "sha256": "22c73526a68072b59501800ab8efd1bbd7811125034a77bba1d5633bf5c53475"
+    },
+    {
+      "component": "nexus-machine-output",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/nexusoutput/loader/NexusOutputProvider.java",
+      "sha256": "86996ad3aa67214a8500a77282978881c0b36fcb80901620cd5e670b89a3e0b0"
+    },
+    {
+      "component": "applied-oritech-splicer-api",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/oritechsplicer/AppliedOritechSplicerProvider.java",
+      "sha256": "38284321f1d753d2eb5467750ccd382fc70c392c50c50e314fc92a0104f849cb"
+    },
+    {
+      "component": "paxi-scope-compat",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/paxiaudit/PaxiScopeProvider.java",
+      "sha256": "f87c5abb47bf0ba476e894b33c8b8e96a6cd6ae67cfb6c534b369a4785749c85"
+    },
+    {
+      "component": "kubejs-manifests",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/pluginmanifest/PluginManifestProvider.java",
+      "sha256": "9d1ab83fad8c0a31ccf46006781323a96b057c18b66b749638caac3ff60deade"
+    },
+    {
+      "component": "kubejs-manifests",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/pluginmanifest/PluginManifestRepair.java",
+      "sha256": "d1cbb7d4bf3da1f0bad655b264425d33d8b73a67f0a100b1db49ddfaa4c4bc8a"
+    },
+    {
+      "component": "qualityfood-early-compat",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/qualityfoodearly/QualityFoodProvider.java",
+      "sha256": "4184c73f4890a4c6976627695557f2a34e09acb43ac0c44f2e70e437456c7099"
+    },
+    {
+      "component": "regions-buffet-compat",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/regions/RegionsCompatProvider.java",
+      "sha256": "85010eefc1687871e07c8f1aa1d1b024299f57a393f84a2a856f9680de433f4c"
+    },
+    {
+      "component": "renderer-startup",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/rendererstartup/RendererStartupProvider.java",
+      "sha256": "3783564c7a5fb5132fbc203b78152dacd852ae2227922837a19b89629a892324"
+    },
+    {
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/resources/AcmLangGuardProvider.java",
+      "sha256": "c4c44f5a1089d3b4edb035120f35098af788ec5b52048466a560f77500eb8764"
+    },
+    {
+      "component": "resource-data-compat",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/resources/BakeriesResourceAdapter.java",
+      "sha256": "e1bc59c7e1c37fc7c6dfc73db161b4dc6b0e518cadf7cfa22adb96bf77c14663"
+    },
+    {
+      "component": "resource-data-compat",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/resources/PlacerResourceAdapter.java",
+      "sha256": "5645b4bc6f41e42796c31acedc97991709bfd42445602a35e74e216867051bc9"
+    },
+    {
+      "component": "resource-data-compat",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/resources/ResourceDataAdapter.java",
+      "sha256": "2e7d61bf851a92851acbf700fd242c63c0dc351ae81e47f79a75bf5b6506378c"
+    },
+    {
+      "component": "resource-data-compat",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/resources/ResourceProvider.java",
+      "sha256": "32b1d70995c341b2a2e465d6ee91c2351fc73dc95bed4706f50434510752bdef"
+    },
+    {
+      "component": "resource-data-compat",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/resources/SessionResourceAdapter.java",
+      "sha256": "683f73c0f412c962546a880c841f5baf3d1ebd8b01ff54688fd49ae891dbbc8d"
+    },
+    {
+      "component": "structure-early",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/structuretransform/StructureProvider.java",
+      "sha256": "e9b31c95c9e115df706c1ccee3ed34600e3087ad061915f053c28591b30f10fb"
+    },
+    {
+      "component": "supplementaries-shulker-shell-compat",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/supplementaries/ShulkerShellCompatProvider.java",
+      "sha256": "adc0071d0f72a42d01bf0e9323379cfcdf0efe42be708ef2842ee5fc400ac3df"
+    },
+    {
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/tbcompat/loader/TravelersBackpackCompatProvider.java",
+      "sha256": "b892e295d3422f42323cf751879979892c1c90fa146990b0dc77c0a30de26f2f"
+    },
+    {
+      "archivePath": "src/early/java/net/latrox/reforging/thaumaddons/ThaumaturgeAddonProvider.java",
+      "component": "thaumaturge-addon-api",
+      "layer": "early",
+      "sha256": "56b2e196d90c8517d80c76799c14bcf495f89f1307faaf7f10272855725475ea"
+    },
+    {
+      "component": "trader-leave",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/traderleave/loader/TraderLeaveProvider.java",
+      "sha256": "ea205799f9e22bf1cee405c2a46653ce7bda10d974302fd591e073992043a79a"
+    },
+    {
+      "component": "viewer-compat",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/viewertransform/DisabledPlacementTemplate.java",
+      "sha256": "375626bb28a51064a745ff20ad80e3044ae038124c96c7df056e11b5e0454f41"
+    },
+    {
+      "component": "viewer-compat",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/viewertransform/ViewerCompatProvider.java",
+      "sha256": "87c55382d8b676c4fbdc084c6480b30be4a43e1654eea641c353fd5d03d59c9f"
+    },
+    {
+      "component": "wildcreatures-compat",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/wildcreatures/CrabSpawnProvider.java",
+      "sha256": "bef9fc25148697418ea82b5bbd6ae0ac80b8fed65a833e100d92c1667b36b0ec"
+    },
+    {
+      "component": "workbench-shift-range",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/workbench/WorkbenchShiftProvider.java",
+      "sha256": "a3ba7970c4e88e525f31b8f1c079e739149add221cf1b09b81fe5b9e367bf257"
+    },
+    {
+      "component": "zombie-villager-constructor",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/worldgenfreeze/ZombieVillagerConstructorProvider.java",
+      "sha256": "a5cee5a465bbb986c924dcda2babd48eafdbb2be63a379b075a4f0f90d71e73b"
+    },
+    {
+      "component": "zip-resource-index",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/zipindex/CacheDonor.java",
+      "sha256": "452d90d53852e5d1c1f3ca046430ceb9d377531bfa71223467ee4f0c82893e90"
+    },
+    {
+      "component": "zip-resource-index",
+      "layer": "early",
+      "archivePath": "src/early/java/net/latrox/reforging/zipindex/ZipIndexProvider.java",
+      "sha256": "81ac806ce2b2c8b36ebeb8cc2b5a1ec4a3e0060a06463c70ad51782787dc804a"
+    },
+    {
+      "component": "mekanism-heat-fraction",
+      "layer": "early",
+      "archivePath": "src/templates/java/reforging/templates/HeatEnergyTemplate.java",
+      "sha256": "205997833953c4bb04811f192e67be2b1c37317367f89b81d764d31bdff81c64"
+    },
+    {
+      "component": "reforging-animal-compat-26.1.2-1.0.31",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/animalcompat/AnimalTroughCompat.java",
+      "sha256": "273d2751323c6bd6682abee2faf83bd19505c5685e31a943421a58cbe7390a20"
+    },
+    {
+      "component": "reforging-animal-compat-26.1.2-1.0.31",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/animalcompat/mixin/AnimalTroughMixinPlugin.java",
+      "sha256": "1369c2a91a155130e4c5ee5f73b3edc0a117c41f68da200e0e15f5be75740942"
+    },
+    {
+      "component": "reforging-animal-compat-26.1.2-1.0.31",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/animalcompat/mixin/HabitatScannerTroughMixin.java",
+      "sha256": "6453d488377463771a6d98ef87444a01df84d96705e28653aa93988a6618983d"
+    },
+    {
+      "component": "bakeries-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/bakeries/BakeriesCompat.java",
+      "sha256": "ad868cb0cf80758b44b875284e74e9c481a00343418cdc6006fffabf594a3a28"
+    },
+    {
+      "component": "bakeries-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/bakeries/BlockQualityCompat.java",
+      "sha256": "76a5bf3ad1fb0058aa47a74f3a33a24743fb9bc219ae02389154d85b79b73a6b"
+    },
+    {
+      "component": "bakeries-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/bakeries/MachineQualityCompat.java",
+      "sha256": "735723f63b3c5c05968436b6729608539aee26e87eccdfa3c5e3c7b6ba24f3cf"
+    },
+    {
+      "component": "bgextra-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/bgextra/BuildingGadgetsGuard.java",
+      "sha256": "317000ef85d1ebea810d2cfcc7c753d41db745e8524f811984cfa338c429c4aa"
+    },
+    {
+      "component": "catalog-reload",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/catalogreload/CatalogReloadCompat.java",
+      "sha256": "d058d111a5ca5caacb88261047304933ec5405ceb6f74e5f1dc2e88d23bdb69b"
+    },
+    {
+      "component": "replication-cell-model-reload",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/cellmodelreload/CellModelReloadCompat.java",
+      "sha256": "903b721e433540e993eb2d9256db0a4758f9ef4647ef5db29f790a3c38cf4c97"
+    },
+    {
+      "component": "reforging-native-conditions-26.1.2-1.0.32",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/conditions/NativeConditions.java",
+      "sha256": "b870badfecb6b2f32e00bdfe529713bf7cbe3a95a22a94dad2aa8e120aea5023"
+    },
+    {
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/defaultssync/DefaultsSyncClient.java",
+      "sha256": "bc65cdfd07ae8cebb24a8a028432b7f7f56960716c0bd04623abe84cb2b04393"
+    },
+    {
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/defaultssync/DefaultsSyncEngine.java",
+      "sha256": "f40afbd1a18fa65a52319a2722af5f991635c2f91af390ab76d015ab5bae8d98"
+    },
+    {
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/defaultssync/DefaultsSyncScreen.java",
+      "sha256": "91631a37cdda3a39e5e28132f4e1d9823cdd3715306d3fc750f526e5ed9e4e88"
+    },
+    {
+      "component": "emi-lifecycle",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/emilifecycle/EmiLifecycleCompat.java",
+      "sha256": "90c7c7fe0c5dc5f948d73c667a1e576ce70aa6cd7d4cfc5efc845b27d94c6230"
+    },
+    {
+      "component": "emi-lifecycle",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/emilifecycle/EmiLifecycleCoordinator.java",
+      "sha256": "c32ce65ffad727f57143ec71b52334996395d11961a81b86ef624f10ca017a4f"
+    },
+    {
+      "component": "emi-lifecycle",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/emilifecycle/mixin/ReloadManagerAccess.java",
+      "sha256": "cc6d4f381d78df9b7607b31dc753ddd0e5d6957f82037da283baaa195be84c21"
+    },
+    {
+      "archivePath": "src/runtime/java/net/latrox/reforging/emisearch/EmiSearchReloadCompat.java",
+      "sha256": "7a1f350f08c4692881e7c1c54495a1c6360a8b88a0136de0985050c0b60affe8",
+      "component": "emi-search-reload",
+      "layer": "runtime"
+    },
+    {
+      "archivePath": "src/runtime/java/net/latrox/reforging/emisearch/ReloadUiGate.java",
+      "sha256": "5e1831607846bb41ec0c758d09e625651eacf3d9eee50c8ac4c508dac546105a",
+      "component": "emi-search-reload",
+      "layer": "runtime"
+    },
+    {
+      "component": "crimson-encounters",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/encounters/CrimsonPortalMixinPlugin.java",
+      "sha256": "ad8d9c0a55cc84285e4d0cc670dcfaac79cd8dad4f52adacd16e9d6f8e03b471"
+    },
+    {
+      "component": "crimson-encounters",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/encounters/mixin/LesserCrimsonPortalMixin.java",
+      "sha256": "d69f52e557fcbd1aea465e4fcb8d12555f482e6b2f1d68efc2f736e05de03215"
+    },
+    {
+      "component": "fruitfulfun-fd-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/fruitful/ModuleGatePlugin.java",
+      "sha256": "fffabeee2249923d5eb1fbf99ffe2352bf7e57f2bbfd4c69e55e67a872052e41"
+    },
+    {
+      "component": "fruitfulfun-fd-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/fruitful/ReForgingFruitfulFun.java",
+      "sha256": "d3198f26e310b9b490ef893072acfb922cdd351369fa71c753703e25cc7028d8"
+    },
+    {
+      "component": "fruitfulfun-fd-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/fruitful/RecipeCodecAdapter.java",
+      "sha256": "e04c90e5cc0ae73222dc95f8c4c9c480bbfadeb03d7a2ba4b22efba1cb6bc6a3"
+    },
+    {
+      "component": "harvest-band-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/harvestband/HarvestBandCompat.java",
+      "sha256": "01480e2a9c44658d38609e641f995bb0ec87113797d2f09f6d5d3ca2a2a10958"
+    },
+    {
+      "component": "harvest-band-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/harvestband/HarvestBandCompatMod.java",
+      "sha256": "9accd365576d92d09ebafd7bb9032c31ba41ce8ca312bebb6bbf808186a1fb17"
+    },
+    {
+      "component": "harvest-band-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/harvestband/HarvestBandMixinPlugin.java",
+      "sha256": "566ec7f47bba620649f91c1561ffce3ff86bb22d5b889e00da81f9543969251f"
+    },
+    {
+      "component": "harvest-band-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/harvestband/PlantClassifier.java",
+      "sha256": "7a1a37797eb088784d2bc35eccc6254c301e9e25a8c45d5db1ecad36f6155773"
+    },
+    {
+      "component": "harvest-band-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/harvestband/mixin/HarvestBandItemMixin.java",
+      "sha256": "078db7575316f07fd53ef381a99a1874fb6b9c372564307c556ca4b119b8c42d"
+    },
+    {
+      "component": "reforging-resource-compat-26.1.2-1.0.30",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/jemiextras/JemiExtrasSupport.java",
+      "sha256": "1b3f900289121298d2c079bdea897b7bf0e031c80c3bc5bbba26a7deeb2ad833"
+    },
+    {
+      "component": "reforging-resource-compat-26.1.2-1.0.30",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/jemiextras/mixin/JemiExtrasCompat.java",
+      "sha256": "398ea4c7139cb47bdcc65331360297a94bbb35a3970debb6b05d7cb010964071"
+    },
+    {
+      "component": "reforging-resource-compat-26.1.2-1.0.30",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/jemiextras/mixin/JemiExtrasMixinPlugin.java",
+      "sha256": "ee925f15c878a98334e620db64da307a82c312cbcf3049ac37cb886195f492ef"
+    },
+    {
+      "component": "reforging-resource-compat-26.1.2-1.0.30",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/jemiextras/mixin/JemiScrollGridCompat.java",
+      "sha256": "4313c204fe0de5281babb495a699035c2b8d3d099c926aa438902f2b032e564a"
+    },
+    {
+      "component": "reforging-resource-compat-26.1.2-1.0.30",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/jemiextras/mixin/JemiTextCompat.java",
+      "sha256": "77123212d257faddd91eed9441649b79d11564d6ddcb4a31cf0e16f20b52cbc5"
+    },
+    {
+      "component": "lan-map-identity",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/lanmap/LanMapClientRoots.java",
+      "sha256": "8a9019e498a207bb895026a4ec43c55f6f82069d4fe4a95dae32cfe6bc9a251e"
+    },
+    {
+      "component": "lan-map-identity",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/lanmap/LanMapIdentity.java",
+      "sha256": "6c787a96c9f9608acc17432c51471ab77c662fb736fff28940f6584f294fbad5"
+    },
+    {
+      "component": "lan-map-identity",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/lanmap/LanMapRoots.java",
+      "sha256": "7c2194b98084dee5fc25b283aab0b86db36b08e0aa55d50e494a0dbd2e827c3a"
+    },
+    {
+      "component": "material-emi-links",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/materialemi/CookingRecipeSignature.java",
+      "sha256": "de6a12b96588901144eecff3713267030547ea7ff72ccef2325d01655d42ec6c"
+    },
+    {
+      "component": "material-emi-links",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/materialemi/CookingRecipeViews.java",
+      "sha256": "400fce38701dfadab7913c031500115181f7aabcaa726765ce29b06e821bce87"
+    },
+    {
+      "component": "material-emi-links",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/materialemi/CraftingRecipeSignature.java",
+      "sha256": "22e8a29a0f086874988e218124f3119513508d65de7cb5f79f8e94f61fa670fc"
+    },
+    {
+      "component": "material-emi-links",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/materialemi/CraftingRecipeViews.java",
+      "sha256": "676f05b0de54b0607157cfb7b513e67e1f655de94ab3bcdf2b52d7a4c06e85cc"
+    },
+    {
+      "component": "material-emi-links",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/materialemi/MachineRecipePolicy.java",
+      "sha256": "45af448c7ede9f6c308c0895a6d50f281eebb7bbd236d5d642385c2018b371e4"
+    },
+    {
+      "component": "material-emi-links",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/materialemi/MachineRecipeSignature.java",
+      "sha256": "1fea93eee2b92aaa72edb706fa7846c6657837ac3f90374ecd634f1d07b7abe5"
+    },
+    {
+      "component": "material-emi-links",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/materialemi/MachineRecipeViews.java",
+      "sha256": "092fbde4a4df4b0d7b9e6aa54a92eeaa08eca79c58ffbe4d480e6d3f082cc24d"
+    },
+    {
+      "component": "material-emi-links",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/materialemi/MaterialEmiPlugin.java",
+      "sha256": "b0ed13b36054e763db1a4885b62602cc0e87330deb96bbf6ac4325d3525d3288"
+    },
+    {
+      "component": "material-emi-links",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/materialemi/MaterialGroupPolicy.java",
+      "sha256": "a2afe0d7a9536a7db118298fa5c48cca2e140d8b6a71ade73eb6ef3f925d69a8"
+    },
+    {
+      "component": "material-emi-links",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/materialemi/MaterialRecipeLookup.java",
+      "sha256": "6a6c473139325e6b3869d29c716d85ef001a178aec298c00881e593f140330cd"
+    },
+    {
+      "component": "material-emi-links",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/materialemi/NativeRecipeClassGuard.java",
+      "sha256": "f392c032a58f8a092162f962708e76cb623d45e8c068cbdc632f593e6118fdb2"
+    },
+    {
+      "component": "material-emi-links",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/materialemi/RecipeDisplayViews.java",
+      "sha256": "b14a6f8ea142a927a09b63ac0b76fb08121d5957e899dcb39b292e6813d8284d"
+    },
+    {
+      "component": "material-emi-links",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/materialemi/RecipeLookupUnion.java",
+      "sha256": "fd84963967704bd1bd42370633c2a56fa714c3479e97a0dfe5e17f3a7cd1afae"
+    },
+    {
+      "component": "material-emi-links",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/materialemi/RecipeViewDedup.java",
+      "sha256": "71b7b74be651c7d40f662fe85cdb3ef67bc27d8c6bc4b42a4d5b3357a7cb5b8d"
+    },
+    {
+      "component": "material-emi-links",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/materialemi/mixin/CookingRecipeAccessor.java",
+      "sha256": "e596bdda16005ac44497d055b5bc5cfab04221fb0dc29169adc16bea62f9057a"
+    },
+    {
+      "component": "material-emi-links",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/materialemi/mixin/MaterialMixinPlugin.java",
+      "sha256": "5768cca15f0239aac52b984181d8f8d879fecd64cc9736283c972214f4ae962e"
+    },
+    {
+      "component": "material-emi-links",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/materialemi/mixin/MaterialRecipeApiMixin.java",
+      "sha256": "b58596e4296984ebea73c3fe3024bd74f69ceac24fee3fe46ef70c38c421d456"
+    },
+    {
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/milestonealiases/MilestoneAliasesMod.java",
+      "sha256": "245ef11994764fe7b24a7329c971e6f98606ee38c738031fb68c42e898f77ddf"
+    },
+    {
+      "component": "nexus-machine-output",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/nexusoutput/NexusOutput.java",
+      "sha256": "9bdb2078cfc081ee0bf46bcb33720c6c3d7350a5f313cd174a28bf1e00e89bae"
+    },
+    {
+      "component": "occultism-sync",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/occultismsync/BattlefieldSync.java",
+      "sha256": "0ab853d61ae22086764a4206298f888c33cc4258c142bcafee7a5809b7c9bac5"
+    },
+    {
+      "component": "occultism-sync",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/occultismsync/BattlefieldSyncClient.java",
+      "sha256": "7382db087689912c4e8dca4f66d143182bf025fe35415d371008aafcc418943c"
+    },
+    {
+      "component": "occultism-sync",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/occultismsync/SnapshotAssembly.java",
+      "sha256": "fe00f4ac37e6d163fc612a489da354f02587cb6a2444740130f6ed4b49fd3539"
+    },
+    {
+      "component": "applied-oritech-splicer-api",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/oritechsplicer/AppliedOritechSplicerCompat.java",
+      "sha256": "9884e37b31460840453a28d39dcf3edaf953cae64d79d23d325b0de2e90dbb11"
+    },
+    {
+      "component": "pet-conversion-guard",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/pets/TemporaryWolfConversionGuard.java",
+      "sha256": "1b7f88b15677c218574641a56ecc68e8500258062be412979241c1ccfbdcd8df"
+    },
+    {
+      "component": "reforging-pipez-compat-26.1.2-1.0.30",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/pipez/ChemicalBridge.java",
+      "sha256": "9024702ed9b09be46ebcd56ef6d101d0c74be3cb00389db056ddd3eb4bd6fd63"
+    },
+    {
+      "component": "reforging-pipez-compat-26.1.2-1.0.30",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/pipez/ChemicalTargets.java",
+      "sha256": "b03b0993be4e926592cc5ff7da46a86c457e967b5ccdc2852aec28bf3f567de5"
+    },
+    {
+      "component": "reforging-pipez-compat-26.1.2-1.0.30",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/pipez/ChemicalView.java",
+      "sha256": "3e371721a1082c2e0ab6f63b58aac0fed7280714759300f77824fed5995adbd2"
+    },
+    {
+      "component": "reforging-pipez-compat-26.1.2-1.0.30",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/pipez/PipeCompat.java",
+      "sha256": "e1fb072ee6e2365f65513ff8bfd164220c58fccdebe64ab32bfa2467596c5f75"
+    },
+    {
+      "component": "reforging-pipez-compat-26.1.2-1.0.30",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/pipez/mixin/ChemicalDistribution.java",
+      "sha256": "b7d578f1bc9a9da01f44fc2731279e289a291ccdb067cd99c5a2785ff1dd5813"
+    },
+    {
+      "component": "reforging-pipez-compat-26.1.2-1.0.30",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/pipez/mixin/ChemicalFilterScreen.java",
+      "sha256": "c91436dbef12de4e6be1cebf9460c21a3608bbca7d363318f2577e880d0477ab"
+    },
+    {
+      "component": "reforging-pipez-compat-26.1.2-1.0.30",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/pipez/mixin/ChemicalFilterStack.java",
+      "sha256": "4673dcf62aae6b3f3baf42d34c80faec9acea6a9bbe7d4a7ef16a7d7cda05b38"
+    },
+    {
+      "component": "reforging-pipez-compat-26.1.2-1.0.30",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/pipez/mixin/ChemicalFilterTag.java",
+      "sha256": "bd471d1531d75960d0f5a53ea93d45ab2aaa52a50a0079d0761949e766c42169"
+    },
+    {
+      "component": "reforging-pipez-compat-26.1.2-1.0.30",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/pipez/mixin/ChemicalPipeConnection.java",
+      "sha256": "cc42cf0cd1e5ae90c5d46c9b71a35a557ff2c502ada31a3634db94102e5e720d"
+    },
+    {
+      "component": "reforging-pipez-compat-26.1.2-1.0.30",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/pipez/mixin/PipeCapabilityIds.java",
+      "sha256": "7fee220986aead75a6b2a12f5735f502618c57fb01453edeee42c49d25d7750c"
+    },
+    {
+      "component": "reforging-pipez-compat-26.1.2-1.0.30",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/pipez/mixin/PipeMixinPlugin.java",
+      "sha256": "b0a7952a64dbe4f07ff5dcbbdc4edc1ec429cfa515c4b684a4be672c5727fa0d"
+    },
+    {
+      "component": "reforging-pipez-compat-26.1.2-1.0.30",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/pipez/mixin/StoredChemicalFilters.java",
+      "sha256": "bbf992231b3199a1000d647422f9207853ed3f86e30b2110c2cc972bb368ca8b"
+    },
+    {
+      "component": "reforging-pipez-compat-26.1.2-1.0.30",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/pipez/mixin/StoredTargetFields.java",
+      "sha256": "3c356da69ec3a883484f076939c5a8cbf13ef2369b1a3c05f1bcef81d5563b85"
+    },
+    {
+      "component": "platform-logs",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/platformlog/FabricLogBridge.java",
+      "sha256": "f02f1f793adbf667e7223068afac6515621f63e21329cd9f87a34e884da768ef"
+    },
+    {
+      "component": "platform-logs",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/platformlog/PlatformLogBridge.java",
+      "sha256": "5bd6023ccc9916fb1c89bd0f5e40fe0e73d5e9897b487575f1c88eb210193e20"
+    },
+    {
+      "component": "kubejs-bridges",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/pluginbridge/ArchitecturyFluidsPlugin.java",
+      "sha256": "533723b15f7c9ca2a3a68215509ea1d60e56d77c69a18dc34e8e8afb1912c339"
+    },
+    {
+      "component": "kubejs-bridges",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/pluginbridge/PluginBridges.java",
+      "sha256": "cfc0914e928049b73f2b8f38343be6f287be2ad75913db5124bd7a4a37fe7567"
+    },
+    {
+      "component": "qualityfood-fd-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/qualityfood/ReForgingQualityFood.java",
+      "sha256": "1558478b49d21f3c9049236bc3870357e851e648971457031bbf27e807907da9"
+    },
+    {
+      "component": "qualityfood-fd-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/qualityfood/mixin/AbstractStoveBlockEntityMixin.java",
+      "sha256": "73ccabc870ca3df2ea56c2274c5052c727d66151de98d4daf904715b0fd810de"
+    },
+    {
+      "component": "qualityfood-fd-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/qualityfood/mixin/CookingPotBlockEntityMixin.java",
+      "sha256": "4df9c54ffaca199617a347d0840cde9b1871862cc20534bd4fea47d622776369"
+    },
+    {
+      "component": "qualityfood-fd-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/qualityfood/mixin/CookingPotPortionMixin.java",
+      "sha256": "609519816429f31df682afd76654f734f1e91e739e698a2051fedef5b472f1bb"
+    },
+    {
+      "component": "qualityfood-fd-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/qualityfood/mixin/CuttingBoardBlockEntityMixin.java",
+      "sha256": "7c8f63a958944fab8d50e8bdf9380fbf8e23c597e8061e72eb27e73529289ef0"
+    },
+    {
+      "component": "qualityfood-fd-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/qualityfood/mixin/FeastBlockMixin.java",
+      "sha256": "a29dbefd219e3c53e8858b682376f293899b221bea3570638b2e1c5989680d9d"
+    },
+    {
+      "component": "qualityfood-fd-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/qualityfood/mixin/PieBlockMixin.java",
+      "sha256": "af97da824edad6263bb0996a4632325d5fc235d6f502a0b7bc19795d1728eec7"
+    },
+    {
+      "component": "qualityfood-fd-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/qualityfood/mixin/RiceBlockMixin.java",
+      "sha256": "83b8cf3898cb29d01b21ba78a96d4924d171c5f93a46ab31a6e3db22806df3ef"
+    },
+    {
+      "component": "qualityfood-fd-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/qualityfood/mixin/TomatoVineBlockMixin.java",
+      "sha256": "cb3b73013d07e9d1e179986444f5665ca4b397ffe9cecc6e5392e2ab2ae06d43"
+    },
+    {
+      "component": "qualityfood-fd-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/qualityfood/mixin/WildCropBlockMixin.java",
+      "sha256": "651e1d2b3ce5eb415f1fa8f14cbb0384ce5eff6668063a6b06f927c1791a6fcf"
+    },
+    {
+      "component": "quest-editor-lock",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/questlock/QuestAuthoring.java",
+      "sha256": "061257416a82c7453bd1bc2f20e40351951f090247b95e3052c5928f957f5435"
+    },
+    {
+      "component": "quest-editor-lock",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/questlock/mixin/ClientEditorMixin.java",
+      "sha256": "19ecc5c9f3a2a451f8c96b4deb5b7d2372bce4ca6d275824960daebb2522762e"
+    },
+    {
+      "component": "quest-editor-lock",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/questlock/mixin/EditorSessionMixin.java",
+      "sha256": "eb080712d714818c2fc2758012c7d576427b585940e1bc8f5ff5e1606a855039"
+    },
+    {
+      "component": "quest-editor-lock",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/questlock/mixin/QuestEditorModeMixin.java",
+      "sha256": "90d378cd696c216b1f4b9bc2cf54592e94c3d0db2c887a2ac2bc196fe95c9318"
+    },
+    {
+      "archivePath": "src/runtime/java/net/latrox/reforging/reload/client/AlexReloadMixinPlugin.java",
+      "sha256": "ba98ec0aca5d032bf5620823a805f313f95aca31db7b6eca14586487680f7997",
+      "component": "alexmobs-reload",
+      "layer": "runtime"
+    },
+    {
+      "archivePath": "src/runtime/java/net/latrox/reforging/reload/client/LiveSpriteLookup.java",
+      "sha256": "fdbfd50c2d06b23905b1081c9547e1566611c8e54c6f161dff0c74d72de66246",
+      "component": "alexmobs-reload",
+      "layer": "runtime"
+    },
+    {
+      "archivePath": "src/runtime/java/net/latrox/reforging/reload/client/ModelGenerationColorCache.java",
+      "sha256": "e6688b39fcc3e5cdcbcdc8c0590c3b008371df879ca38a4ad442ed87c03dc4e3",
+      "component": "alexmobs-reload",
+      "layer": "runtime"
+    },
+    {
+      "archivePath": "src/runtime/java/net/latrox/reforging/reload/client/mixin/AlexOctopusColorReloadMixin.java",
+      "sha256": "12b7b3fa8916c63ba56d6127cadeee387f5d26e869681212ee1e04cae4392aaa",
+      "component": "alexmobs-reload",
+      "layer": "runtime"
+    },
+    {
+      "component": "reforging-resource-compat-26.1.2-1.0.30",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/resourcecompat/BattlefieldDisplayDrops.java",
+      "sha256": "42ace50c24d553c5cf92e7d28b257a6fa313e2f752200bde675d9e570557b836"
+    },
+    {
+      "component": "reforging-resource-compat-26.1.2-1.0.30",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/resourcecompat/FtbicRefiningCompat.java",
+      "sha256": "afe4bc368d2883fc5fb22d7137a3dd2ab5bebe0004dd132387d6cf9df5ed2770"
+    },
+    {
+      "component": "reforging-resource-compat-26.1.2-1.0.30",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/resourcecompat/ReSourceCanonicalBridge.java",
+      "sha256": "bfd3f7982f38b76dd816f00b80e7e08817a9016239717ac733c6726c8e27bba5"
+    },
+    {
+      "component": "reforging-resource-compat-26.1.2-1.0.30",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/resourcecompat/ReforgingResourceCompat.java",
+      "sha256": "57bdc4b6472b0698aa910dabc9637ff5c458d3a874c60677abc9824f837935e8"
+    },
+    {
+      "component": "reforging-resource-compat-26.1.2-1.0.30",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/resourcecompat/ShearRepairs.java",
+      "sha256": "e0ca1c968cb0d971493514c1a9dd40c78b6fe05c0a0ff04d6c96ebb0d290d602"
+    },
+    {
+      "component": "reforging-resource-compat-26.1.2-1.0.30",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/resourcecompat/mixin/BattlefieldLootDrops.java",
+      "sha256": "a509319408c9b07d5ef461b8a7e8b5c9dd4705343ac9945c2aacb3b0af6d0bcb"
+    },
+    {
+      "component": "reforging-resource-compat-26.1.2-1.0.30",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/resourcecompat/mixin/JeiAlembicSilver.java",
+      "sha256": "e433d86e166b0af528e54489de6ed82a23a91e217f7a9355cb956fe7d28446cc"
+    },
+    {
+      "component": "reforging-resource-compat-26.1.2-1.0.30",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/resourcecompat/mixin/RefiningPickupMixin.java",
+      "sha256": "3d5abd1e23103313f84b68d34e4d356596b83d9b73fdb0e18b704d16322c01d9"
+    },
+    {
+      "component": "reforging-resource-compat-26.1.2-1.0.30",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/resourcecompat/mixin/ResourceCompatMixinPlugin.java",
+      "sha256": "693b217dfed6be0af5136c40a28c1017097383e98e3acb1274c1fb93ec9aa459"
+    },
+    {
+      "component": "reforging-resource-compat-26.1.2-1.0.30",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/resourcecompat/mixin/SawmillSawdustOutput.java",
+      "sha256": "3caf6dc9fc575c7a3e61113cb756bbcbce41b46bf7585dfa44444f21410ec3a2"
+    },
+    {
+      "component": "selling-quality",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/selling_quality/QualityFoodsProcessor.java",
+      "sha256": "1e8147f23fd4edb70cb2eb8a42b9d668c17d2ea6bab114857cfaaebdfbcd9f8e"
+    },
+    {
+      "component": "selling-quality",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/selling_quality/SellingQualityCompat.java",
+      "sha256": "0866413c8b4dcc62581f42702a54a1adba9144e42940725a4f6ad555c187c767"
+    },
+    {
+      "component": "reforging-chunk-snapshots-26.1.2-1.0.32",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/snapshots/ChunkSnapshots.java",
+      "sha256": "0f6852dd43d0af1fb283e6e5f9f7bfc84326efd5d4c5067bb9defddb05e9d217"
+    },
+    {
+      "component": "reforging-chunk-snapshots-26.1.2-1.0.32",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/snapshots/TicketSnapshot.java",
+      "sha256": "03fa333df01735d670a72639974c7b5eeebe34f288cb0fd667af3631137e18b3"
+    },
+    {
+      "component": "structure-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/structures/SessionStructureRepair.java",
+      "sha256": "c3d3bffc027d115d71a3a8982a64d1a64688f196e4cea72a1372896052c988a9"
+    },
+    {
+      "component": "structure-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/structures/StructureCompat.java",
+      "sha256": "a8ec05f08314a2df076bb104c620f0b69248c7593fe008efc14ca8e0d18138d7"
+    },
+    {
+      "component": "structure-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/structures/StructureHashes.java",
+      "sha256": "9c84ca279fe4dd21261c4a09d6857e0c8be676227c6fbdd17893c76e3dd1a4e1"
+    },
+    {
+      "component": "structure-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/structures/StructureRepair.java",
+      "sha256": "e7229fd36c4f39d77093f12fe1d3fdb5250e5c71a0be2a9864f45d24cadad320"
+    },
+    {
+      "component": "sushi-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/sushi/ClientRecipes.java",
+      "sha256": "49f5ff8a39b412047c32886568c340829c81a863fef90ad6ad54bffbf124e795"
+    },
+    {
+      "component": "sushi-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/sushi/FoodCompat.java",
+      "sha256": "05151583dcc1ef7faa3b69af172d82a420b105796422d853582858810ec7932d"
+    },
+    {
+      "component": "sushi-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/sushi/ReForgingSushi.java",
+      "sha256": "30d18dc210427255a981d4f9e57e97480433932ca803f16414ca8ebd1e03575e"
+    },
+    {
+      "component": "sushi-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/sushi/mixin/AmountItemMixin.java",
+      "sha256": "5a80bf00515c7dab2c8e3697908c1dcf0bef7764fdd87a8a52b17f418e5a5f0e"
+    },
+    {
+      "component": "sushi-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/sushi/mixin/CombineRecipeMixin.java",
+      "sha256": "84fe02629c95bddedf0945f904c588dadedaeab10d7488adeebd764761ab926f"
+    },
+    {
+      "component": "sushi-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/sushi/mixin/CuttingBoardMixin.java",
+      "sha256": "c4c50640215552ca18096dc687a48e28b0c2781f64db776e5248ac1a22bf3cc1"
+    },
+    {
+      "component": "sushi-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/sushi/mixin/FermentationMixin.java",
+      "sha256": "4847d3a295686f506e10321fd0f776a464534d453a17c580a0421d957a3e6dd7"
+    },
+    {
+      "component": "sushi-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/sushi/mixin/FoodItemMixin.java",
+      "sha256": "fdd62e2d0d53e4fc678b7cb4356874eea79359161ed11ea3cead50d878fa4afe"
+    },
+    {
+      "component": "sushi-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/sushi/mixin/JeiRecipeMixin.java",
+      "sha256": "3fc70cf44e77264eb4c1ea9a3b13e51404ccd84a7446bca9d6c73e23caac6243"
+    },
+    {
+      "component": "sushi-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/sushi/mixin/PistonMixin.java",
+      "sha256": "27782d0ad9d745681ad41c1f5e06ccdcb7f3088077cce6f14de3f7ccd79f13e1"
+    },
+    {
+      "component": "sushi-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/sushi/mixin/RiceCookerMixin.java",
+      "sha256": "1b22dc0b0053bd2f53535296d4c04b9685849a0eabdd614a84e1be61792fa9e6"
+    },
+    {
+      "component": "sushi-compat",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/sushi/mixin/RollerMixin.java",
+      "sha256": "bf6d28d99b0e5dc30c7addda86379f2e6e1471d5f130a12a27ed4ac46df108de"
+    },
+    {
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/tbcompat/TravelersBackpackClientCompat.java",
+      "sha256": "3c02162b0ba4098a7847b9ed55b09efc8426e150c32285cb8bee598278c0e1d9"
+    },
+    {
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/tbcompat/TravelersBackpackCompat.java",
+      "sha256": "37dde31d755118ee468add38091759aff02614b718ca4ffad2cff9fb9c9ced0e"
+    },
+    {
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/tbcompat/TravelersBackpackCuriosHandler.java",
+      "sha256": "424a4e4c68160213b30c5f7635afcd818194b1e90175271f91b68a6aa97d6691"
+    },
+    {
+      "component": "thaumaturge-registry",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/thaumregistry/RegistryOwnerChecks.java",
+      "sha256": "e57dfb147fecfdd45a83a9315ea4e5a8115727d0cbd69ee7b75281863a7c06c2"
+    },
+    {
+      "component": "thaumaturge-registry",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/thaumregistry/ThaumaturgeRegistryClient.java",
+      "sha256": "e3e60a42c446f84ba27a064c3dd1291a9f86eb9b662dcd4a778f56a81431007d"
+    },
+    {
+      "component": "thaumaturge-registry",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/thaumregistry/ThaumaturgeRegistryLifecycle.java",
+      "sha256": "ad625e66bae01ed95d72c6424f937218df856faae8f20e1d5afddfbb5e8eeece"
+    },
+    {
+      "component": "trader-leave",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/traderleave/TraderLeaveClient.java",
+      "sha256": "b8f198896e3f8aeee1e96c3b32c03fd7ae81eb3e3f8abb76fe8839bdf0319c6a"
+    },
+    {
+      "component": "trader-leave",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/traderleave/TraderLeaveGuard.java",
+      "sha256": "1b235fb47c61e3a159d35699766b48753804210a7ed816e8778e5aa3254a081e"
+    },
+    {
+      "component": "trader-leave",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/traderleave/mixin/MerchantMenuAccess.java",
+      "sha256": "abfb980e42c738fb40df6973a5e870277a5651f39cd0154916f44edcecdfae1e"
+    },
+    {
+      "component": "trader-leave",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/traderleave/mixin/WanderingTraderDrinkGoals.java",
+      "sha256": "6141384f3cfad5993bc5a55b93fb1267f73c6bd5f04857c22394558bb7a6db5a"
+    },
+    {
+      "component": "tutorial-emi",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/tutorial_emi/TutorialEmiCompat.java",
+      "sha256": "936165276bf8dd38786ab5e7516583082bcd0797de07eac629ece5d0ddbf6b42"
+    },
+    {
+      "component": "tutorial-emi",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/tutorial_emi/TutorialEmiPlugin.java",
+      "sha256": "ee7d2aed61727e8f4953e1d661e55cb2dcd8b6d94a0cadcc1726e85936f8f304"
+    },
+    {
+      "component": "tutorial-emi",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/tutorial_emi/mixin/GuiBookAccessor.java",
+      "sha256": "466d998cc0dcb4d6849461bb069d7a644ae8c35436502e56af2c1135a037ff8f"
+    },
+    {
+      "component": "viewer-runtime",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/viewer/EmiAspectSearch.java",
+      "sha256": "cbd370ea802a77b814b50b91c00c9e56b133ab2978c621ece74e4f2ae7173bda"
+    },
+    {
+      "component": "viewer-runtime",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/viewer/IngredientFilterConfigAccess.java",
+      "sha256": "31d88eafba44c55c0e520622fe4f4f6132c530825f47ee00fd4c624352b88f7c"
+    },
+    {
+      "archivePath": "src/runtime/java/net/latrox/reforging/viewer/JemiLayoutCompat.java",
+      "sha256": "f45da6df0377db432c76d7853fff9e589ab36c8d32d32af3e5a5035854454287",
+      "component": "jemi-layout-compat",
+      "layer": "runtime"
+    },
+    {
+      "archivePath": "src/runtime/java/net/latrox/reforging/viewer/RenderThreadGate.java",
+      "sha256": "feaf106a33609771742dd106d11bb4802fa4395d29a3b0f9ec3e02c8b03e090b",
+      "component": "jemi-layout-compat",
+      "layer": "runtime"
+    },
+    {
+      "component": "viewer-runtime",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/viewer/TradeLootContext.java",
+      "sha256": "d1c1969251349f282f02ffe1b257153174f35524430e891f6b566059ac7c5573"
+    },
+    {
+      "component": "viewer-runtime",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/viewer/TradeRegistryAccess.java",
+      "sha256": "940eaaff8b25b5cf86cdce15799ab032f71e9c1617cf264f59e7cccb265a388d"
+    },
+    {
+      "component": "viewer-runtime",
+      "layer": "runtime",
+      "archivePath": "src/runtime/java/net/latrox/reforging/viewer/ViewerRuntime.java",
+      "sha256": "1d948a1e1e9b9a79e688dd9e7f0f57d33a42dcb0535189535b86300598f314d9"
+    }
+  ],
+  "licenses": [
+    {
+      "layer": "early",
+      "path": "META-INF/NOTICE-ReForging-Bundle.txt",
+      "sha256": "2413a452e9acad9d7e3828a1d468a8d30e9c9b3ce902398792be62bc167827d0"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-amendments-compat-26.1.2-1.1.0/META-INF/NOTICE-ReForging.txt",
+      "sha256": "4ab5ada10acd6083690deb7bcbd7c4bf4362a8a2cc42bcb138f7025326960af8"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-amendments-compat-26.1.2-1.1.0/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-bakeries-loader-26.1.2-1.1.0/META-INF/NOTICE-ReForging.txt",
+      "sha256": "dfc214eb4efc7b2fcdbb913235f63df0a190ebcc77f17b71ebfe66d2f6f7ddc9"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-bakeries-loader-26.1.2-1.1.0/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-client-edges-26.1.2-1.1.0/META-INF/NOTICE-ReForging.txt",
+      "sha256": "4ab5ada10acd6083690deb7bcbd7c4bf4362a8a2cc42bcb138f7025326960af8"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-client-edges-26.1.2-1.1.0/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-currency-visuals-26.1.2-1.0.2/META-INF/NOTICE-ReForging.txt",
+      "sha256": "1d1e7a7b4e6e127e9ed71c9efbb4c265fc8c7b3d296de8c5f378384d86cddb69"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-currency-visuals-26.1.2-1.0.2/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-fancymenu-server-list-compat-26.1.2-1.0.0/META-INF/NOTICE-ReForging.txt",
+      "sha256": "4ab5ada10acd6083690deb7bcbd7c4bf4362a8a2cc42bcb138f7025326960af8"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-fancymenu-server-list-compat-26.1.2-1.0.0/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-fireworks-emc-26.1.2-1.0.0/LICENSE-own-code.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-fireworks-emc-26.1.2-1.0.0/NOTICE.txt",
+      "sha256": "7723c2f9c9d44885928c61e47833388022f8d319f1eb2333661b8d1481172601"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-fruitfulfun-early-compat-26.1.2-1.1.0/LICENSE.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-fruitfulfun-early-compat-26.1.2-1.1.0/META-INF/NOTICE-ReForging.txt",
+      "sha256": "4ead9ec3a29c04e431a30ff7e4636b1e033642661994f7416099731fd0ae291b"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-fruitfulfun-early-compat-26.1.2-1.1.0/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-fruitfulfun-early-compat-26.1.2-1.1.0/NOTICE.txt",
+      "sha256": "99d501c0b8ad52aeee721aab7c930c4157be3837e6a890e1fc2c7fe589d2b22b"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-infinity-compat-26.1.2-1.0.0/LICENSE.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-infinity-compat-26.1.2-1.0.0/META-INF/NOTICE-ReForging.txt",
+      "sha256": "4ab5ada10acd6083690deb7bcbd7c4bf4362a8a2cc42bcb138f7025326960af8"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-infinity-compat-26.1.2-1.0.0/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-iris-bridge-26.1.2-1.0.1/META-INF/NOTICE-ReForging.txt",
+      "sha256": "a72b26f66e230a81f730ac2082f7b13c0b119b2eb52c6923e6e1601758f3311d"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-iris-bridge-26.1.2-1.0.1/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-kubejs-manifests-26.1.2-1.0.1/META-INF/NOTICE-ReForging.txt",
+      "sha256": "4ab5ada10acd6083690deb7bcbd7c4bf4362a8a2cc42bcb138f7025326960af8"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-kubejs-manifests-26.1.2-1.0.1/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-paxi-scope-compat-26.1.2-1.0.0/META-INF/NOTICE-ReForging.txt",
+      "sha256": "4ab5ada10acd6083690deb7bcbd7c4bf4362a8a2cc42bcb138f7025326960af8"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-paxi-scope-compat-26.1.2-1.0.0/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-qualityfood-early-compat-26.1.2-1.0.0/META-INF/NOTICE-ReForging.txt",
+      "sha256": "a4ed9c91c4cc30f92708739ebf5cd1b7649f6e8cb016b188456e1ff481a5de7f"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-qualityfood-early-compat-26.1.2-1.0.0/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-regions-buffet-compat-26.1.2-1.0.0/META-INF/NOTICE-ReForging.txt",
+      "sha256": "4ab5ada10acd6083690deb7bcbd7c4bf4362a8a2cc42bcb138f7025326960af8"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-regions-buffet-compat-26.1.2-1.0.0/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-resource-data-compat-26.1.2-1.2.0/META-INF/NOTICE-ReForging.txt",
+      "sha256": "7dc51177ee843d04ba7e04a46a353917f204186f899adf50b9151837c8d866e8"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-resource-data-compat-26.1.2-1.2.0/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-structure-early-26.1.2-1.1.0/META-INF/NOTICE-ReForging.txt",
+      "sha256": "4ab5ada10acd6083690deb7bcbd7c4bf4362a8a2cc42bcb138f7025326960af8"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-structure-early-26.1.2-1.1.0/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-viewer-compat-26.1.2-1.4.3/LICENSE.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-viewer-compat-26.1.2-1.4.3/META-INF/NOTICE-ReForging.txt",
+      "sha256": "4ab5ada10acd6083690deb7bcbd7c4bf4362a8a2cc42bcb138f7025326960af8"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-viewer-compat-26.1.2-1.4.3/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-viewer-compat-26.1.2-1.4.3/NOTICE-Distribution-Scope.txt",
+      "sha256": "2f794c535d97e42460dc32e91185da7a7a2d959a3ebc9b31e6b07be1d9ed4420"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-viewer-compat-26.1.2-1.4.3/NOTICE-JEI-Worldgen.txt",
+      "sha256": "e0b8e5593546c5934deab3bb8e8ca6c205be5a6aa028a48e0d47e96ef7865325"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-viewer-compat-26.1.2-1.4.3/NOTICE.txt",
+      "sha256": "b6260c61f414d8f105f30cd7f311a56a6131fb73c1dd0d7fd571cd2f5b43047c"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-wildcreatures-compat-26.1.2-1.0.0/META-INF/NOTICE-ReForging.txt",
+      "sha256": "4ab5ada10acd6083690deb7bcbd7c4bf4362a8a2cc42bcb138f7025326960af8"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-wildcreatures-compat-26.1.2-1.0.0/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-zip-resource-index-26.1.2-1.0.1/META-INF/NOTICE-ReForging.txt",
+      "sha256": "b258faa86071352700351ead14c0a7d15a57235454a498836ef63e1973e1bfdb"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/reforging/components/reforging-zip-resource-index-26.1.2-1.0.1/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-bakeries-compat-26.1.2-1.1.0/META-INF/NOTICE-ReForging.txt",
+      "sha256": "dfc214eb4efc7b2fcdbb913235f63df0a190ebcc77f17b71ebfe66d2f6f7ddc9"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-bakeries-compat-26.1.2-1.1.0/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-bgextra-compat-26.1.2-1.0.0/LICENSE.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-bgextra-compat-26.1.2-1.0.0/META-INF/NOTICE-ReForging.txt",
+      "sha256": "4ab5ada10acd6083690deb7bcbd7c4bf4362a8a2cc42bcb138f7025326960af8"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-bgextra-compat-26.1.2-1.0.0/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-fruitfulfun-fd-compat-26.1.2-1.2.0/LICENSE.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-fruitfulfun-fd-compat-26.1.2-1.2.0/META-INF/NOTICE-ReForging.txt",
+      "sha256": "4ead9ec3a29c04e431a30ff7e4636b1e033642661994f7416099731fd0ae291b"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-fruitfulfun-fd-compat-26.1.2-1.2.0/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-fruitfulfun-fd-compat-26.1.2-1.2.0/NOTICE.txt",
+      "sha256": "99d501c0b8ad52aeee721aab7c930c4157be3837e6a890e1fc2c7fe589d2b22b"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-kubejs-bridges-26.1.2-1.0.0/META-INF/NOTICE-ReForging.txt",
+      "sha256": "4ab5ada10acd6083690deb7bcbd7c4bf4362a8a2cc42bcb138f7025326960af8"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-kubejs-bridges-26.1.2-1.0.0/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-occultism-sync-26.1.2-1.0.2/META-INF/NOTICE-ReForging.txt",
+      "sha256": "56b8ee7a8a27e5d7350cb70af7e4babaf4d1f5ca05deb2c1ae9aca0b027ba9f9"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-occultism-sync-26.1.2-1.0.2/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-platform-logs-26.1.2-1.0.0/META-INF/NOTICE-ReForging.txt",
+      "sha256": "d7b65e6f01669ec76c6b7a5eb259c663260002529af764e4ced8eaa719cf368a"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-platform-logs-26.1.2-1.0.0/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-qualityfood-fd-compat-26.1.2-1.0.0/LICENSE-quality-food.txt",
+      "sha256": "aa7e51b6dbf74bc28778d5cdcb54c2cf927d38ccab85d76bf8f0a1c6b79be3ed"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-qualityfood-fd-compat-26.1.2-1.0.0/META-INF/NOTICE-ReForging.txt",
+      "sha256": "a4ed9c91c4cc30f92708739ebf5cd1b7649f6e8cb016b188456e1ff481a5de7f"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-qualityfood-fd-compat-26.1.2-1.0.0/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-selling-quality-26.1.2-1.1.0/LICENSE.txt",
+      "sha256": "e381dae69760f2dc0f207b5678f35551e3ed54da3c3fe7dd5c42e0e70e87fa97"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-selling-quality-26.1.2-1.1.0/META-INF/NOTICE-ReForging.txt",
+      "sha256": "db373c47d0d3d2efbb5731b40ce4e9af5d02cc9149d855ee622802c005d2f981"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-selling-quality-26.1.2-1.1.0/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-structure-compat-26.1.2-1.2.0/META-INF/NOTICE-ReForging.txt",
+      "sha256": "842e2a056723c1e9e4946ba3cc4a99d5761d6ffea2b0aa9619bca7cbfd3a2731"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-structure-compat-26.1.2-1.2.0/META-INF/NOTICE-structure-repair.txt",
+      "sha256": "001d52ed5c99cd5434ca98ff107e34ff2d30876faf03b0e44fe7624f4c4efda4"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-structure-compat-26.1.2-1.2.0/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-structure-compat-26.1.2-1.2.0/META-INF/licenses/Stoneholm-MIT.txt",
+      "sha256": "1a8e328b33fcf0419ccc28e3e81eac2db6043d8d43cb7c2a529b1d926366eb50"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-sushi-compat-26.1.2-1.0.0/LICENSE",
+      "sha256": "1c26c013a5cdd1498a9bfc0dbd9d3d479cc8522820c2424053ddd889abf921c2"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-sushi-compat-26.1.2-1.0.0/LICENSE-SushiGoCrafting.txt",
+      "sha256": "a6f0a5c425947bdb31ef8368e8225209ceb44f895d8be6dbe93f3982b32adb6e"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-sushi-compat-26.1.2-1.0.0/META-INF/NOTICE-ReForging.txt",
+      "sha256": "cccc81e2be1dfa022f810100ff03f4c40e10f732ea951fd1af864fbab76c49f1"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-sushi-compat-26.1.2-1.0.0/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-sushi-compat-26.1.2-1.0.0/THIRD_PARTY_NOTICES.txt",
+      "sha256": "69d130b680ef412c7f4cfd020441ade264cd7a59dee0658f02e86215878578bd"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-thaumaturge-registry-26.1.2-1.0.0/META-INF/NOTICE-ReForging.txt",
+      "sha256": "4ab5ada10acd6083690deb7bcbd7c4bf4362a8a2cc42bcb138f7025326960af8"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-thaumaturge-registry-26.1.2-1.0.0/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-tutorial-emi-1.0.0/META-INF/NOTICE-ReForging.txt",
+      "sha256": "4ab5ada10acd6083690deb7bcbd7c4bf4362a8a2cc42bcb138f7025326960af8"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-tutorial-emi-1.0.0/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-viewer-runtime-26.1.2-1.2.0/META-INF/NOTICE-ReForging.txt",
+      "sha256": "4ab5ada10acd6083690deb7bcbd7c4bf4362a8a2cc42bcb138f7025326960af8"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-viewer-runtime-26.1.2-1.2.0/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/NOTICE-ReForging-1.0.4.txt",
+      "sha256": "6135ad06f5e70c58a1081373f1aa17b940a7e846af470d5db52b268fd197ba75"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/NOTICE-ReForging-1.0.4-Waypoint-Persistence.txt",
+      "sha256": "0f84c3c96689b39d4919964f998cf7a06cbda37eda095f951e1f20f8f3734b33"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/NOTICE-ReForging-1.0.4-Final.txt",
+      "sha256": "a1d17151a47d228d51f479e55773235351d9392f8374e95bc35b1fbc29ed7b56"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/NOTICE-ReForging-1.0.5.txt",
+      "sha256": "97ade207382282e85aafc2b60dac2a0f28baecf8071c6e5a8b1c6bd9808977eb"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/NOTICE-ReForging-1.0.6.txt",
+      "sha256": "5ccb7123353bdd022f6414b9e0cb035a2b3b28b394694d4091a4932e4372bf95"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/NOTICE-ReForging-1.0.7.txt",
+      "sha256": "f0904bb43548b15f2e4a9bbf7adba33d63684df1429805e71d1738304c5b3f2e"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/NOTICE-ReForging-1.0.8.txt",
+      "sha256": "fbe169de2794152ec13c9e79498ee86ec1b38fbb4ca51b82f5bec543f81b01b0"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/NOTICE-ReForging-1.0.9.txt",
+      "sha256": "04610741ef2e65bf3cdc4b34d01bb172c1150d344f8769597906a9842d062f1d"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/NOTICE-ReForging-1.0.10.txt",
+      "sha256": "2df46b855662e2eeb15a62994239e166dc2fd030f20ffd9d8ae2f7250d20b261"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/NOTICE-ReForging-Stability-1.0.10.txt",
+      "sha256": "2640a2ef01d74a08e991bf321fe0bdacd85410756b5711c59f009fc51db311bc"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/NOTICE-ReForging-1.0.13.txt",
+      "sha256": "90d5d532318274ea00035fd1ea0055c8d7b92025c7fb656993331aa13f4e431c"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/NOTICE-ReForging-1.0.14.txt",
+      "sha256": "16e74f29ad55ec6a50e3ba9e78594f9f5f445e43cbe9fc8df6c7361c526ebbdf"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/NOTICE-ReForging-1.0.15.txt",
+      "sha256": "485939d087a3bc854174d2c08c8ca8ea9d93073b11f3ea67256e0e3a5213f4ab"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/NOTICE-ReForging-1.0.16.txt",
+      "sha256": "c5e6417deb763312ca0bf313153717f911bf4b9351c4818472e6efbf18818205"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/NOTICE-ReForging-1.0.17.txt",
+      "sha256": "78c42de26cd51259991b4a2d3de0188c4eff6ed3d383e152fe645dea241f3cc5"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/NOTICE-ReForging-1.0.18.txt",
+      "sha256": "f9aa92357f89f16d7c7c5cbf656e02ec0d5fb62e65af2d6a6e6902563de939c5"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/NOTICE-ReForging-1.0.19.txt",
+      "sha256": "f36fe7e6a0078f7a93d7f68a9002512663b63984078b0329640dec4756785b46"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/NOTICE-ReForging-1.0.20.txt",
+      "sha256": "97202f64d86ebf3bc258fddd2f8261a664e5ef2055a59ca89e88babb41ee313f"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/NOTICE-ReForging-1.0.21.txt",
+      "sha256": "d3284a3327c99bb17e40eb314bc8a28eeea64d87b4ae6045a95517956b36f41a"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/NOTICE-ReForging-1.0.22.txt",
+      "sha256": "e542307e1e0871b83abff3ad661b3dd42a54f680c280122597a416a92a351347"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/NOTICE-ReForging-1.0.23.txt",
+      "sha256": "c6c72e69ce4b72c68450b3ecca8f4d3dd8370910a9e6247e34307a07e96b189a"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/NOTICE-ReForging-1.0.24.txt",
+      "sha256": "9faa8eae2d905afc35831f921e0beb1f521b4da5ae48f3a9f45fa04331dc5203"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/NOTICE-ReForging-1.0.25.txt",
+      "sha256": "a303f85a075c7f3dbdcc2c76cce1a0e08575ad015ebb8bdb37b611e78b276261"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/NOTICE-ReForging-1.0.26.txt",
+      "sha256": "2f6ae2a9ffd027b4b8f636e1a763540f21caf32ad2220ea7328dc5ffd89392e1"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-harvest-band-26.1.2-1.0.26/META-INF/NOTICE-ReForging.txt",
+      "sha256": "970a56c160912590a4b11010d1066fbfd429c992a8a0dd527e649a3f0836c7a8"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-harvest-band-26.1.2-1.0.26/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/NOTICE-ReForging-1.0.27.txt",
+      "sha256": "52f43129b069790332dff7c2b8cee82d071fb9aaaacbe6c846e469af465987be"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/NOTICE-ReForging-1.0.28.txt",
+      "sha256": "b8efc13568f3d9e8d606e126091855dcdf5ebca1725229958de7b01f573bc3f1"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/NOTICE-ReForging-1.0.29.txt",
+      "sha256": "724e9bfaf8091d00eefdc08682729a51b96c0630a0965b61b7386e910e445a29"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/NOTICE-ReForging-1.0.30.txt",
+      "sha256": "381f40bbc95b7ee4e1bf1922696af33e3594ccf743e64d7c13ae7bf612fd5478"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-pipez-compat-26.1.2-1.0.30/META-INF/NOTICE-ReForging.txt",
+      "sha256": "e3f00867ab58b00c309fe0365451a496df622c61a22d58b2ac2eb2533a75690d"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-pipez-compat-26.1.2-1.0.30/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-resource-compat-26.1.2-1.0.30/META-INF/NOTICE-ReForging.txt",
+      "sha256": "892c7bf2fdada6c2db9118710934c0b311122cfeb2148f4b7b02ba33d862af29"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-resource-compat-26.1.2-1.0.30/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/NOTICE-ReForging-1.0.31.txt",
+      "sha256": "c972d8d91913ea36a75ddcc6d05cab8a6cc331040c3a4087f488cf22a1b43975"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-animal-compat-26.1.2-1.0.31/META-INF/NOTICE-ReForging.txt",
+      "sha256": "938fed370b19daaaac1f828d02c074bcb1a3d50857c54dd01853532b13402bac"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-animal-compat-26.1.2-1.0.31/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "early",
+      "path": "META-INF/NOTICE-ReForging-1.0.32.txt",
+      "sha256": "6872593ced03478313c487cc707f176454a9405626ea134d208c0f9c1c26063e"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-chunk-snapshots-26.1.2-1.0.32/META-INF/NOTICE-ReForging.txt",
+      "sha256": "ddf1e621ac226c91ca1abc0442a1d8ef8188d1c2093c1759fe975a1a902be3aa"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-chunk-snapshots-26.1.2-1.0.32/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-native-conditions-26.1.2-1.0.32/META-INF/NOTICE-ReForging.txt",
+      "sha256": "ec80e3e84da6677c1d162609a5259740ebc769b2d634e253c3cf5a697a942a40"
+    },
+    {
+      "layer": "runtime",
+      "path": "META-INF/reforging/components/reforging-native-conditions-26.1.2-1.0.32/META-INF/licenses/LatroX-MIT.txt",
+      "sha256": "1bdd64f4a973c5fe493ecc0930a314eba14977637e27cb429ea0c0087ed82bc5"
+    }
+  ],
+  "originalModArchivesIncluded": false,
+  "sourceScope": "Complete own implementation sources for the preserved early providers, 15 runtime mod components, material EMI and stability integrations. Original dependency archives and the external pack mapping are not included. Includes LAN map identity, wandering traders and reviewed mod update compatibility. Includes the ReForging quest editor lock. Includes reviewed Ember 1.6, Hextale recipe visibility and Thaumaturge 1.1 compatibility.",
+  "buildContract": {
+    "java": 25,
+    "compilerFlags": [
+      "--release",
+      "25",
+      "-proc:none",
+      "-g:none"
+    ],
+    "earlyApi": "NeoForge FML11.0.15/ASM",
+    "gameApi": "Minecraft26.1.2 /NeoForge26.1.2.124 and exact required original mods. Use separate early/runtime source sets; never flatten game classes into the early layer."
+  },
+  "metadataRevision": {
+    "dependencyChanges": [
+      {
+        "owner": "reforging_bgextra_compat",
+        "modId": "buildinggadgets2",
+        "before": "[26.1.2.1]",
+        "after": "[26.1.2.1],[26.1.2.3]"
+      },
+      {
+        "owner": "reforging_occultism_sync",
+        "modId": "jei",
+        "before": "[29.53.0.112]",
+        "after": "[29.53.0.112],[29.53.0.114]"
+      },
+      {
+        "owner": "reforging_viewer_runtime",
+        "modId": "jei",
+        "before": "[29.53.0.112]",
+        "after": "[29.53.0.112],[29.53.0.114]"
+      }
+    ],
+    "javaSourcesChanged": true,
+    "allImplementationClassfilesUnchanged": false
+  },
+  "spriteMipmapRevision": {
+    "target": "net/minecraft/client/renderer/texture/atlas/SpriteResourceLoader",
+    "targetSha256": "35328a5b5ac74dacc6bf240df7368933306f5db4bd80c9d9b1fea314402a6438",
+    "spriteRules": [
+      {
+        "id": "advanced_ae:part/throughput_monitor_down",
+        "image": [
+          5,
+          5
+        ],
+        "frame": [
+          5,
+          5
+        ],
+        "animatedMetadata": null,
+        "integerScaleForMip4": 16,
+        "scaledImage": [
+          80,
+          80
+        ]
+      },
+      {
+        "id": "advanced_ae:part/throughput_monitor_up",
+        "image": [
+          5,
+          5
+        ],
+        "frame": [
+          5,
+          5
+        ],
+        "animatedMetadata": null,
+        "integerScaleForMip4": 16,
+        "scaledImage": [
+          80,
+          80
+        ]
+      },
+      {
+        "id": "bakeries:block/meat_paste_pizza",
+        "image": [
+          20,
+          20
+        ],
+        "frame": [
+          20,
+          20
+        ],
+        "animatedMetadata": null,
+        "integerScaleForMip4": 4,
+        "scaledImage": [
+          80,
+          80
+        ]
+      },
+      {
+        "id": "bakeries:block/pizza",
+        "image": [
+          20,
+          20
+        ],
+        "frame": [
+          20,
+          20
+        ],
+        "animatedMetadata": null,
+        "integerScaleForMip4": 4,
+        "scaledImage": [
+          80,
+          80
+        ]
+      },
+      {
+        "id": "bakeries:block/sausage_pizza",
+        "image": [
+          20,
+          20
+        ],
+        "frame": [
+          20,
+          20
+        ],
+        "animatedMetadata": null,
+        "integerScaleForMip4": 4,
+        "scaledImage": [
+          80,
+          80
+        ]
+      },
+      {
+        "id": "colossal_reactors:block/reactor/controller/button",
+        "image": [
+          2,
+          2
+        ],
+        "frame": [
+          2,
+          2
+        ],
+        "animatedMetadata": null,
+        "integerScaleForMip4": 8,
+        "scaledImage": [
+          16,
+          16
+        ]
+      },
+      {
+        "id": "colossal_reactors:block/turbine/controller/button",
+        "image": [
+          2,
+          2
+        ],
+        "frame": [
+          2,
+          2
+        ],
+        "animatedMetadata": null,
+        "integerScaleForMip4": 8,
+        "scaledImage": [
+          16,
+          16
+        ]
+      },
+      {
+        "id": "enderio:block/item_conduit_in",
+        "image": [
+          24,
+          24
+        ],
+        "frame": [
+          24,
+          24
+        ],
+        "animatedMetadata": null,
+        "integerScaleForMip4": 2,
+        "scaledImage": [
+          48,
+          48
+        ]
+      },
+      {
+        "id": "enderio:block/item_conduit_in_out_in",
+        "image": [
+          24,
+          24
+        ],
+        "frame": [
+          24,
+          24
+        ],
+        "animatedMetadata": null,
+        "integerScaleForMip4": 2,
+        "scaledImage": [
+          48,
+          48
+        ]
+      },
+      {
+        "id": "enderio:block/item_conduit_in_out_out",
+        "image": [
+          24,
+          24
+        ],
+        "frame": [
+          24,
+          24
+        ],
+        "animatedMetadata": null,
+        "integerScaleForMip4": 2,
+        "scaledImage": [
+          48,
+          48
+        ]
+      },
+      {
+        "id": "enderio:block/item_conduit_out",
+        "image": [
+          24,
+          24
+        ],
+        "frame": [
+          24,
+          24
+        ],
+        "animatedMetadata": null,
+        "integerScaleForMip4": 2,
+        "scaledImage": [
+          48,
+          48
+        ]
+      },
+      {
+        "id": "mekanism:block/overlay/energy_overlay",
+        "image": [
+          72,
+          72
+        ],
+        "frame": [
+          72,
+          72
+        ],
+        "animatedMetadata": null,
+        "integerScaleForMip4": 2,
+        "scaledImage": [
+          144,
+          144
+        ]
+      },
+      {
+        "id": "mekanism:block/overlay/fluids_overlay",
+        "image": [
+          72,
+          72
+        ],
+        "frame": [
+          72,
+          72
+        ],
+        "animatedMetadata": null,
+        "integerScaleForMip4": 2,
+        "scaledImage": [
+          144,
+          144
+        ]
+      },
+      {
+        "id": "mekanism:block/overlay/heat_overlay",
+        "image": [
+          72,
+          72
+        ],
+        "frame": [
+          72,
+          72
+        ],
+        "animatedMetadata": null,
+        "integerScaleForMip4": 2,
+        "scaledImage": [
+          144,
+          144
+        ]
+      },
+      {
+        "id": "mekanism:block/overlay/infuse_types_overlay",
+        "image": [
+          72,
+          72
+        ],
+        "frame": [
+          72,
+          72
+        ],
+        "animatedMetadata": null,
+        "integerScaleForMip4": 2,
+        "scaledImage": [
+          144,
+          144
+        ]
+      },
+      {
+        "id": "mekanism:block/overlay/items_overlay",
+        "image": [
+          72,
+          72
+        ],
+        "frame": [
+          72,
+          72
+        ],
+        "animatedMetadata": null,
+        "integerScaleForMip4": 2,
+        "scaledImage": [
+          144,
+          144
+        ]
+      },
+      {
+        "id": "mekanism:block/overlay/pigments_overlay",
+        "image": [
+          72,
+          72
+        ],
+        "frame": [
+          72,
+          72
+        ],
+        "animatedMetadata": null,
+        "integerScaleForMip4": 2,
+        "scaledImage": [
+          144,
+          144
+        ]
+      },
+      {
+        "id": "mekanism:block/overlay/slurries_overlay",
+        "image": [
+          72,
+          72
+        ],
+        "frame": [
+          72,
+          72
+        ],
+        "animatedMetadata": null,
+        "integerScaleForMip4": 2,
+        "scaledImage": [
+          144,
+          144
+        ]
+      },
+      {
+        "id": "mobflowutilities:block/fan_powered",
+        "image": [
+          12,
+          144
+        ],
+        "frame": [
+          12,
+          12
+        ],
+        "animatedMetadata": {
+          "frametime": 2
+        },
+        "integerScaleForMip4": 4,
+        "scaledImage": [
+          48,
+          576
+        ]
+      },
+      {
+        "id": "productivefarming:block/crops/arugula/stage_0",
+        "image": [
+          16,
+          17
+        ],
+        "frame": [
+          16,
+          17
+        ],
+        "animatedMetadata": null,
+        "integerScaleForMip4": 16,
+        "scaledImage": [
+          256,
+          272
+        ]
+      },
+      {
+        "id": "productivefarming:block/crops/arugula/stage_1",
+        "image": [
+          16,
+          17
+        ],
+        "frame": [
+          16,
+          17
+        ],
+        "animatedMetadata": null,
+        "integerScaleForMip4": 16,
+        "scaledImage": [
+          256,
+          272
+        ]
+      },
+      {
+        "id": "productivefarming:block/crops/arugula/stage_2",
+        "image": [
+          16,
+          17
+        ],
+        "frame": [
+          16,
+          17
+        ],
+        "animatedMetadata": null,
+        "integerScaleForMip4": 16,
+        "scaledImage": [
+          256,
+          272
+        ]
+      },
+      {
+        "id": "productivefarming:block/crops/arugula/stage_3",
+        "image": [
+          16,
+          17
+        ],
+        "frame": [
+          16,
+          17
+        ],
+        "animatedMetadata": null,
+        "integerScaleForMip4": 16,
+        "scaledImage": [
+          256,
+          272
+        ]
+      },
+      {
+        "id": "productivefarming:block/crops/arugula/stage_4",
+        "image": [
+          16,
+          17
+        ],
+        "frame": [
+          16,
+          17
+        ],
+        "animatedMetadata": null,
+        "integerScaleForMip4": 16,
+        "scaledImage": [
+          256,
+          272
+        ]
+      },
+      {
+        "id": "productivefarming:block/crops/arugula/stage_5",
+        "image": [
+          16,
+          17
+        ],
+        "frame": [
+          16,
+          17
+        ],
+        "animatedMetadata": null,
+        "integerScaleForMip4": 16,
+        "scaledImage": [
+          256,
+          272
+        ]
+      },
+      {
+        "id": "productivefarming:block/crops/arugula/stage_6",
+        "image": [
+          16,
+          17
+        ],
+        "frame": [
+          16,
+          17
+        ],
+        "animatedMetadata": null,
+        "integerScaleForMip4": 16,
+        "scaledImage": [
+          256,
+          272
+        ]
+      },
+      {
+        "id": "productivefarming:block/herbs/spearmint/stage_0",
+        "image": [
+          19,
+          19
+        ],
+        "frame": [
+          19,
+          19
+        ],
+        "animatedMetadata": null,
+        "integerScaleForMip4": 16,
+        "scaledImage": [
+          304,
+          304
+        ]
+      },
+      {
+        "id": "productivefarming:block/herbs/spearmint/stage_1",
+        "image": [
+          19,
+          19
+        ],
+        "frame": [
+          19,
+          19
+        ],
+        "animatedMetadata": null,
+        "integerScaleForMip4": 16,
+        "scaledImage": [
+          304,
+          304
+        ]
+      },
+      {
+        "id": "productivefarming:block/herbs/spearmint/stage_2",
+        "image": [
+          19,
+          19
+        ],
+        "frame": [
+          19,
+          19
+        ],
+        "animatedMetadata": null,
+        "integerScaleForMip4": 16,
+        "scaledImage": [
+          304,
+          304
+        ]
+      },
+      {
+        "id": "productivefarming:block/herbs/spearmint/stage_3",
+        "image": [
+          19,
+          19
+        ],
+        "frame": [
+          19,
+          19
+        ],
+        "animatedMetadata": null,
+        "integerScaleForMip4": 16,
+        "scaledImage": [
+          304,
+          304
+        ]
+      },
+      {
+        "id": "productivefarming:block/herbs/spearmint/stage_4",
+        "image": [
+          19,
+          19
+        ],
+        "frame": [
+          19,
+          19
+        ],
+        "animatedMetadata": null,
+        "integerScaleForMip4": 16,
+        "scaledImage": [
+          304,
+          304
+        ]
+      }
+    ],
+    "staticRules": 30,
+    "knownAnimationRules": 1,
+    "unknownAnimationsUnchanged": true,
+    "originalAssetsIncluded": false,
+    "existingGuardsUnchanged": true
+  },
+  "atlasScopeRevision": {
+    "target": "net/minecraft/client/renderer/texture/atlas/SpriteSourceList",
+    "targetSha256": "8256e5a3abe5ec4c044ae90d48f355fed705551ffa6b0de97a68d9910332ef7c",
+    "sourcePack": "mod/nautec",
+    "atlas": "minecraft:blocks",
+    "canonicalJsonSha256": "2d0409e4cb8cbdef63a782ba0e74d21a8945f7fe6ddbbd89d6e0691c9f776560",
+    "change": "Only known Nautec entity directory becomes native namespaced_directory restricted to nautec. Other seven source entries unchanged."
+  },
+  "compatibilityRevision102": {
+    "emberVersions": [
+      "1.1.0",
+      "1.2.0"
+    ],
+    "emberNewOriginalSha256": "956b5adf0c38f733e0332bffea2b69d0f05518dd89bccb79a9bd16367a9e0251",
+    "qualityFoodVersions": [
+      "2.4.5",
+      "2.4.7"
+    ],
+    "qualityFoodCollector": "Equivalent six-slot loop using the unchanged public validator; removed overload no longer referenced.",
+    "jemiTargetSha256": "352e15820c41f2b251f9da74748ac9c0ffc51e88e12eaa8f2246496660c48d20",
+    "jemiCategories": [
+      "com.yanny.ali.jei.compatibility.jei.JeiTradeLoot",
+      "com.klikli_dev.occultism.integration.jei.impl.recipes.RitualRecipeCategory"
+    ],
+    "scope": "Only two additional exact Ember class hashes; all previous exact guards retained. Original mod JARs unchanged."
+  },
+  "compatibilityRevision103": {
+    "baselineBinarySha256": "35beb07be58368f85817eec43cb7fb719fc700d0c7f7d6071ac9dabf3aac0faa",
+    "baselineSourcesSha256": "87db9d1e52ad6570c3072b40c55266f8c6e0894acd57519550816d10232d8da0",
+    "newEarlyProvider": "net.latrox.reforging.emisearch.processor.EmiSearchReloadProvider",
+    "newClientMixin": "reforging_reload_minimap.mixins.json",
+    "scope": "Ordered EMI reload search update and live-atlas Alexs Mobs color sampling. Earlier fix behavior remains; exactly nineteen own INFO-bearing classes use SLF4J, and all other prior classfiles are preserved.",
+    "loggingRevision": {
+      "sites": 19,
+      "scope": "Only successful own INFO calls use SLF4J instead of JDK System.Logger. Same text, categories, levels, conditions and failures. No log suppression."
+    },
+    "metadataRevision": {
+      "evidenceSha256": "6f52a34fe9c60ce3b28bec35a5bec5bcbca90397845621898ff51d3f6631f844"
+    },
+    "jerMetadataRevision": {
+      "oldRange": "[1.10.1.56]",
+      "newRange": "[1.10.1.56,1.11)",
+      "reason": "Permit JER 1.10 maintenance versions from the proven minimum; existing exact original class SHA guards remain unchanged."
+    }
+  },
+  "compatibilityRevision104": {
+    "baselineBinarySha256": "79ee4f503a132c17f134b23eb5b084086a7b1193bb88cff24a54e05a1fc0e55f",
+    "baselineSourcesSha256": "4a9819ff40b7d3dd0c61027efc0ae08f7dbe90354233c16fed46576a5bc2fde3",
+    "irisOverlayHashes": {
+      "early/java/net/latrox/reforging/iris/IrisBridgeTemplate.java": "94293b9084aba43b05cdf9dceeb65b96866a6663037cbe9d5d959230e2c86c28",
+      "early/java/net/latrox/reforging/iris/IrisPipelineProvider.java": "cbef610dd3a3c59252a908ca39171e36c1b5c8aab59abc265789b76fa265df87",
+      "early/resources/reforging-iris-template.bin": "8683dbb68064c6d032d71b5c521bee521bfd8ececf03f30f99f75fe919f22a96"
+    },
+    "newCommonMixin": "reforging_crimson_encounters.mixins.json",
+    "lesserPortalOriginalClassSha256": "3da8aec49587b5d231b11670e7ef5386b225b64c095c325e334c99dee4d63ef5",
+    "lesserPortalSettings": {
+      "playerRadius": 12,
+      "difficultyCaps": [
+        1,
+        2,
+        3
+      ],
+      "summonDelayTicks": [
+        200,
+        399
+      ]
+    },
+    "originalThirdPartyArchivesModified": false,
+    "priorRuntimeIdsVersionsDependenciesPreserved": true,
+    "waypointPersistenceRevision": {
+      "baseBinarySha256": "1bbbc9406b7e14a8ee9ce66055e282470adcfcf6b34889f0ea5a9bb1197c9cf2",
+      "baseSourcesSha256": "74406c322d32e40066699dd6266d08001d022d428ec211c4cba9b1474bf5503a",
+      "provider": "net.latrox.reforging.ftbwaypoints.WaypointPersistenceProvider",
+      "guardPolicy": "Exact native shutdown lifecycle API/instruction pattern, optional absent target ignored, unexpected changed control flow rejected atomically, already-safe upstream order and repeated application accepted unchanged. No patch-version pin added.",
+      "reviewedInputFiles": [
+        {
+          "path": "src/early/java/net/latrox/reforging/ftbwaypoints/WaypointPersistenceProvider.java",
+          "sha256": "71b74ad828c61e1c862d1c9b7ef67038053dfe4f66fe5b59eddfb4b12b1ea112"
+        },
+        {
+          "path": "tests/NativeWaypointTests.java",
+          "sha256": "4de567270b8f1398f5efac3c6163132f481baa3d4c3b74d99b7ec18c801cd1ae"
+        },
+        {
+          "path": "targeted-build.json",
+          "sha256": "29e1f7036e307f98b0de4f0a0e8df47a7af0be3fc9a8ca1b251e6fc7985151c4"
+        },
+        {
+          "path": "native-regression.json",
+          "sha256": "92d5dbbf0bc8483c53bb7b034111b836282e19b9bc4abec13c58fd9f875fb8a3"
+        },
+        {
+          "path": "build_targeted.py",
+          "sha256": "ca4d5b68d189e72019e4168a03478ae140a6b2743679b6fb55e87493afa9772b"
+        }
+      ],
+      "versionUnchanged": "Unpublished candidate revision within1.0.4; independent runtime component versions preserved."
+    }
+  },
+  "final104": {
+    "baseBinarySha256": "56f35caec990fb515cf2b8a68ad32c77ccba74f26878c2ba0ad158b8c9db5911",
+    "baseSourcesSha256": "87329474e1075faf118b70ce1ee5eadc6218ed6e08950eb7fdeb0d49f71f21d6",
+    "newProviders": [
+      "net.latrox.reforging.initsafety.KeyboardInitProvider",
+      "net.latrox.reforging.initsafety.SodiumPromptProvider"
+    ],
+    "runtimeOverlays": {
+      "net/latrox/reforging/reload/client/AlexReloadMixinPlugin.class": "b5c1fa8bf59d125a8ab287c7004738ab1b62923bc8e64b5391139bc54d76fdf7",
+      "net/latrox/reforging/reload/client/mixin/AlexOctopusColorReloadMixin.class": "9c9226f05a17ea4533d4b92ac51ca54f99f46be37d45ce1a3842c09cb215ef66"
+    },
+    "upstreamArchivesModified": false
+  },
+  "compatibilityRevision105": {
+    "baseBinarySha256": "ad72c670a55d5d4884e34a82725cc43a7a649fdbd3091fd4b110f4e09c0c19f9",
+    "baseSourcesSha256": "0399d79e228f3a395873e26b7db80930978c42713ba3a5a05a754a99a37a5289",
+    "upstreamArchivesModified": false,
+    "compiledClasses": {
+      "net/latrox/reforging/viewertransform/ViewerCompatProvider$Processor.class": "7b5e8e3cc26241583b8744d7185d63f3e45198e6d019e316d8651a0c348116d6",
+      "net/latrox/reforging/viewertransform/ViewerCompatProvider.class": "0ffcbea935393f24faaef0852b470cc6d1bbcb53cfd799c19ef63edc75ba9477",
+      "net/latrox/reforging/fruitfulearly/FruitfulProvider$Processor.class": "18ec1d716929f5d8f016f9acbfd1c726df9e1d1659e39031bda3471653b6e996",
+      "net/latrox/reforging/fruitfulearly/FruitfulProvider.class": "256f3dd808925e316660227fc16de87fd08aecb03f455a23e69a67abac8ce448",
+      "net/latrox/reforging/currency/CurrencyVisualProvider.class": "7245b1993b0a6a1f203d3a3a60dc4f33d1fcdb3a8c7ea5a589c7daf2d821a3a9",
+      "net/latrox/reforging/currency/CurrencyVisualProvider$Processor.class": "e4929899e307bbb3465ef641a8274216b557c1a033ba0848c6de670a76d29305"
+    },
+    "jeiRange": "[29.53.0.112,29.54)",
+    "validation": "Recorded separately by validate_companion105.py; build alone does not establish acceptance"
+  },
+  "publicBuildHistory": {
+    "policy": "Legacy workstation roots replaced by generic example roots; production source bytes preserved",
+    "entries": {
+      "BUILD-1.0.3-R5/test_metadata_r5.py": {
+        "originalSha256": "d440c2292cac10973bcef9de627f53bf848ea499fdea66124eca074f8bec1736",
+        "publicSha256": "5553041d4548abf85fce0d41c5a5c5097bd8fa8ddc2c2ed9918edb1015e1f149"
+      },
+      "BUILD-1.0.4-FINAL/companion.py": {
+        "originalSha256": "ec78309355ff80dda2f27b8d63aaa2f9fa02bad0e590a40e4d2885da90e93778",
+        "publicSha256": "879d5d3944e3637ce8268e353bf39f782f01c22ca758529ea8d43a1778f2c79a"
+      },
+      "BUILD-1.0.4-FINAL/companion_release.py": {
+        "originalSha256": "4075aa17de5946e174c9ebf581ed64da46091b38cc0b9b4f67de9d3a952b5ee0",
+        "publicSha256": "1baf9d2e1c548a86ad2a60c86d78fe63a4a6405227cbd1f5df350a7e1a1730e0"
+      },
+      "BUILD-1.0.4-R2/ftb-waypoint-persistence/build_targeted.py": {
+        "originalSha256": "ca4d5b68d189e72019e4168a03478ae140a6b2743679b6fb55e87493afa9772b",
+        "publicSha256": "a2fd6843401d00f2e1461044cb49799706aa417b799ffc2891e92e4348a4285d"
+      },
+      "BUILD-1.0.4-R2/ftb-waypoint-persistence/native-regression.json": {
+        "originalSha256": "92d5dbbf0bc8483c53bb7b034111b836282e19b9bc4abec13c58fd9f875fb8a3",
+        "publicSha256": "3dc129b4e90b7062a5b4c3860dbe9f71b62f92c65b3eaddadba0952f7783f764"
+      },
+      "BUILD-1.0.4-R2/ftb-waypoint-persistence/targeted-build.json": {
+        "originalSha256": "29e1f7036e307f98b0de4f0a0e8df47a7af0be3fc9a8ca1b251e6fc7985151c4",
+        "publicSha256": "6762aaa625e38969a1d3bcbb99b33cc5a4056f8407794279d81a0f72d946b002"
+      },
+      "BUILD-1.0.4-R2/ftb-waypoint-r2-inputs.json": {
+        "originalSha256": "14bd65ab7536130f1b83989fb6419136bb714f701b5c324ebf3c1867263cab0b",
+        "publicSha256": "9c1a357ea7dbdeed4b59067eeb6226d84a4457ab3a9be3be7502767177b15e7b"
+      },
+      "BUILD-1.0.5/companion.py": {
+        "originalSha256": "ec78309355ff80dda2f27b8d63aaa2f9fa02bad0e590a40e4d2885da90e93778",
+        "publicSha256": "879d5d3944e3637ce8268e353bf39f782f01c22ca758529ea8d43a1778f2c79a"
+      }
+    }
+  },
+  "compatibilityRevision106": {
+    "baseBinarySha256": "edfacf35095a8cc9a9c56c07fcdc372b957bfb5b60570b97b067372e1924fc68",
+    "baseSourcesSha256": "22a2ec2147696942a192d3671f38afaded6781b544eea5e97b0fd0469d5b3ab1",
+    "upstreamArchivesModified": false,
+    "semiRange": "[1.1.24,1.2)",
+    "scope": "Only renderCurrentTooltip hover profiler swap becomes push; exact class and instruction guards remain active",
+    "compiledClasses": {
+      "net/latrox/reforging/emiprofiler/EmiProfilerProvider$Processor.class": "6cf5df649a9002f4f0390246ad85ca0fe35d9bf7a2f423135dc866d4c5776754",
+      "net/latrox/reforging/emiprofiler/EmiProfilerProvider.class": "5dcbb532733acc109297659a766fbd2f733657e5421538a644747469371c58e3"
+    }
+  },
+  "compatibilityRevision107": {
+    "status": "BUILT_VALIDATION_SEPARATE",
+    "baseBinarySha256": "46c5884b67f1fb7cd49f845d3e3415e49549dccf3799dfcf064f3e15c111ca38",
+    "baseSourcesSha256": "9a927bc1d17f281f680dcaffff0b27326594e76e20115fd803d11fd01c58fd00",
+    "upstreamArchivesModified": false,
+    "runtimeArchiveByteIdentical": true,
+    "compiledClasses": {
+      "net/latrox/reforging/farmland/FarmlandProtectionProvider$Processor.class": "9287453559f363d20a08d6e504993ac57ce00af5312a7802ac0b3c5adc47dc96",
+      "net/latrox/reforging/farmland/FarmlandProtectionProvider.class": "a3f796288e2622d8bb4ec3ebad927ca9903d7fd87df5b82bbd48b15af37a628a",
+      "net/latrox/reforging/kjscomponents/ItemStackSelfProvider$Processor.class": "711fd0cdc011b16342060baf8cc8da818d7cbe0d9998710a7f521b436c3fd795",
+      "net/latrox/reforging/kjscomponents/ItemStackSelfProvider.class": "c496c2dc2cf5378a0a17c4cdb4e8195902dbc7d97b11d590a31daa3bd63d106d"
+    },
+    "scope": "Guarded RUFarmlandBlock superclass delegation and concrete ItemStack self bridges for the reviewed KubeJS default-method conflict"
+  },
+  "compatibilityRevision108": {
+    "status": "BUILT_UNTESTED",
+    "baseBinarySha256": "247bdf86fee0767b8c6d45c6c3894f2c4df248582e6808ad3adaab055c7a9a57",
+    "baseSourcesSha256": "68bdfdaf97d0c35b58ac5f2e47b5a899b954a26f8e8d9c0f631ee95586afb2b9",
+    "upstreamArchivesModified": false,
+    "runtimeArchiveByteIdentical": false,
+    "runtimeOnlyChange": {
+      "path": "META-INF/neoforge.mods.toml",
+      "kubejsVersionRange": "[26.1.2-8.0.7,26.1.2-8.1)",
+      "allRuntimeClassesByteIdentical": true
+    },
+    "compiledClasses": {
+      "net/latrox/reforging/heat/HeatEnergyRemainderProvider$Processor.class": "23d8037f525399a76097b32b37266e554ba8a009e4050d594985d7f53a1b6a9b",
+      "net/latrox/reforging/heat/HeatEnergyRemainderProvider.class": "e0cc4a3c9404031a69922ef2b0b6895129b0afd7072f6b7dc0563f590d19056b",
+      "net/latrox/reforging/workbench/WorkbenchShiftProvider$Processor.class": "3a903dbf4a0f09f9816fc097639cda4517f2c2a8e318e55e3305b6a47646c20b",
+      "net/latrox/reforging/workbench/WorkbenchShiftProvider.class": "ef0e52ef449b5b963bbddad15957303b677fcaf875f23d1a6b2eb159dbf99750",
+      "reforging/templates/HeatEnergyTemplate.class": "9227493f7c8ea0056d16ac8dac0936e1d4fabc72f5494439b36f188e41608abb"
+    },
+    "reviewedNativeClassSha256": {
+      "Mekanism-Version-Locked-26.1.2-2.11.jar": {
+        "mekanism/common/lib/transaction/SimpleDoubleJournal.class": "dca6b4480e61697af0c157bf7c13c9693b25a976a36612bf2623b2d57c221248",
+        "mekanism/common/capabilities/energy/BasicEnergyContainer.class": "6d47ed15434a48ba3001d5407d0c0f81796aa3f924b4e59bf43fedad2e69fc93",
+        "mekanism/api/energy/IEnergyContainer.class": "93f0d066899bce10ea58470ad61211e0ac23b36440c8e6e56f57e15111e8a05b"
+      },
+      "MekanismGenerators-Version-Locked-26.1.2-1.4.jar": {
+        "mekanism/generators/common/tile/TileEntityHeatGenerator.class": "fcc584be2f1d89818aafbe2347afe3501c7a14b0f63770db2075c151ead6f27c"
+      },
+      "refurbished_furniture-neoforge-26.1.2-1.0.23.jar": {
+        "com/mrcrayfish/furniture/refurbished/inventory/WorkbenchMenu.class": "a69f58a230bc16c7f37a90a245c98e6f2d4f3807acb964f4b8f5ae65a72b3b76"
+      }
+    },
+    "scope": "Heat Generator bounded transient fractional FE; Workbench outbound player ranges exclude result preview"
+  },
+  "compatibilityRevision109": {
+    "status": "BUILT_UNTESTED",
+    "baseBinarySha256": "14eaaf360daf1794dd8ffbf130c21e7d4f5688313bb9ae767b795233ee987ef8",
+    "baseSourcesSha256": "db306fd6961842d7f5a1049c93dac7117183dbaec60472c091c369ecb69128f1",
+    "occultismRange": "[1.259.0,1.261)",
+    "nativeOccultismClassGuards": {
+      "com/klikli_dev/occultism/integration/jei/impl/JeiPlugin.class": "846b2f15f72aaddce9f01e6793e8d6ed60d0876ac4678889031a03630cf86d12",
+      "com/klikli_dev/occultism/integration/jei/impl/JeiPlugin$ClientRecipeSync.class": "c1666fd4fa05e6a5c149a8325ff1968445c68796515a52911397a57857cd9d77",
+      "com/klikli_dev/occultism/integration/jei/impl/JeiPlugin$ServerRecipeSync.class": "9c22241babfef8bb941edd792becffc673c99e9c39a1024c4903d89c25b7629b",
+      "com/klikli_dev/occultism/integration/jei/impl/recipes/BattlefieldRecipeJEI.class": "d2bbc3245494705f491a6c960c31b33d90441a6115c3e08cfd2b2eba2da1b409",
+      "com/klikli_dev/occultism/network/Networking.class": "472ec724bc4b53c1d6188ad4905444908cdb1b56aacb0900c472de5b7f3747b9",
+      "com/klikli_dev/occultism/network/messages/MessageSyncBattlefieldRecipes.class": "c4b1869c213c5bc7a750e6c843277aa5202718819caa06445a94eca6e17f68cd"
+    },
+    "unknownChangedClassesFailClosed": true,
+    "nativeTransportHasNoLegacyListenersOrPayload": true,
+    "originalModArchivesModified": false,
+    "testsRun": false,
+    "nativeAcceptance": "PENDING_CURRENT_BATCH_AUTHORIZATION"
+  },
+  "compatibilityRevision110": {
+    "status": "BUILT_VALIDATION_SEPARATE",
+    "baseBinarySha256": "c5066288d1de76f98fbb32bb662eced18509062d2221a0519df7ac5246bf52b4",
+    "baseSourcesSha256": "b810cdcbe7ccf7fb145d4a9a396b1cb5c5dca0d2ab210e4aa871d97890f6c8ce",
+    "scope": "Material recipe views, worker zombie-villager constructor repair, safe renderer setup, client recipe lifecycle and native catalog reload synchronization; no production recipe changes",
+    "existingImplementationClassesUnchangedExcept": [
+      "net/latrox/reforging/amendments/CanvasSignCompatProcessor$1.class",
+      "net/latrox/reforging/amendments/CanvasSignCompatProcessor.class",
+      "net/latrox/reforging/amendments/ExplosionCompatProvider$ExplosionSelectorProcessor.class",
+      "net/latrox/reforging/amendments/ExplosionCompatProvider.class"
+    ],
+    "originalModArchivesModified": false,
+    "packMaterialMappingBundled": false,
+    "testsRun": false,
+    "nativeAcceptance": "PENDING"
+  },
+  "compatibilityRevision113": {
+    "status": "BUILT_DEVELOPMENT_UNTESTED",
+    "baseBinarySha256": "7879a5c1205184076cc20741a3ac2fccb6d2bf739a0cf9e46affc0b4aa39dae7",
+    "baseSourcesSha256": "d7a61918267fa88d78a57efd227788cc574dd70e0df8409730070a98d20bbb40",
+    "originalModArchivesModified": false,
+    "testsRun": false,
+    "installed": false,
+    "questEditorLockChanged": false,
+    "compiledClasses": {
+      "early": {
+        "net/latrox/reforging/viewertransform/ViewerCompatProvider$Processor.class": "7b5e8e3cc26241583b8744d7185d63f3e45198e6d019e316d8651a0c348116d6",
+        "net/latrox/reforging/viewertransform/ViewerCompatProvider.class": "dc80ec6ee143df3269f74251760796560753675c53349c53dbf5b23b9b1b4b1b",
+        "net/latrox/reforging/hextalerecipes/HextaleRecipeVisibilityProvider.class": "582d88c30943c0900babe7742286f8a33a090551b1e47e3f4a7a29306009bd09",
+        "net/latrox/reforging/hextalerecipes/HextaleRecipeVisibilityProvider$Processor.class": "8a9ffd394331526297538b6c5e5382d8a8173616f24508f5c0401d9426316abf",
+        "net/latrox/reforging/thaumaddons/ThaumaturgeAddonProvider.class": "6f292e7d676b5e268aee731c72515fa2ddfb4e9a2afe24ceb69733959afc3249",
+        "net/latrox/reforging/thaumaddons/ThaumaturgeAddonProvider$Call.class": "7bacea26c49bd80290bbb0942a142082db6ae483f9b3d164171fb4789620e4bf",
+        "net/latrox/reforging/thaumaddons/ThaumaturgeAddonProvider$Processor.class": "ba9b4872440bfde2b2dc7f0f984d657751f20759783de7af8a60e77d6bf9a579",
+        "net/latrox/reforging/currency/CurrencyVisualProvider.class": "a4745ea8bbdb7cd2f357d227916692f70d5a399817e9a36bd437027840c157a6",
+        "net/latrox/reforging/currency/CurrencyVisualProvider$Processor.class": "e4929899e307bbb3465ef641a8274216b557c1a033ba0848c6de670a76d29305"
+      },
+      "runtime": {
+        "net/latrox/reforging/thaumregistry/ThaumaturgeRegistryLifecycle.class": "2cbe44acb5f65ac2c3dbe841c175a15121f5f57ae0eaecb5505b5febde630917",
+        "net/latrox/reforging/encounters/CrimsonPortalMixinPlugin.class": "1a3b06048115f8978c575218e9ef98c31aa47a7a6ac65c527a7f3fdcb76dbea9",
+        "net/latrox/reforging/encounters/mixin/LesserCrimsonPortalMixin.class": "12986b509688edd4a9695e521c44099adb5828ba01f065a33e09162376eb99c9"
+      }
+    },
+    "addedProviders": [
+      "net.latrox.reforging.hextalerecipes.HextaleRecipeVisibilityProvider",
+      "net.latrox.reforging.thaumaddons.ThaumaturgeAddonProvider"
+    ],
+    "metadata": {
+      "occultism": "[1.259.0,1.263)",
+      "thaumaturge": "[1.1.0,1.2)"
+    },
+    "runtimeAcceptance": "PENDING_AUTHORIZED_RELEASE_FINALIZATION"
+  },
+  "compatibilityRevision114": {
+    "baseBinarySha256": "f16326e85d0c4ac7174aaa577fe0732df2feab72636bf2c7345121c1f4cb257c",
+    "baseSourcesSha256": "afcac5e2ebeee2454b2e25cef1823b66071b1ec8a5f89fc0378aad51ef8c5178",
+    "changedSources": [
+      "src/early/java/net/latrox/reforging/viewertransform/ViewerCompatProvider.java",
+      "src/early/java/net/latrox/reforging/hextalerecipes/HextaleRecipeVisibilityProvider.java",
+      "src/early/java/net/latrox/reforging/thaumaddons/ThaumaturgeAddonProvider.java"
+    ],
+    "compiledClasses": {
+      "net/latrox/reforging/viewertransform/ViewerCompatProvider$Processor.class": "fc8daf77275d21a13d57b62a2555ebef620ff6cde430c4bde64bb58de59e3dd1",
+      "net/latrox/reforging/viewertransform/ViewerCompatProvider.class": "e4a333e1395284e24223278f3b79a817c78ca3ff08ccd1d76a279882f34937e0",
+      "net/latrox/reforging/hextalerecipes/HextaleRecipeVisibilityProvider.class": "2b6916a9c484f266762aade5bf8adce61ed53ce603ddb57792e621e5c7a2f813",
+      "net/latrox/reforging/hextalerecipes/HextaleRecipeVisibilityProvider$Processor.class": "8a9ffd394331526297538b6c5e5382d8a8173616f24508f5c0401d9426316abf",
+      "net/latrox/reforging/thaumaddons/ThaumaturgeAddonProvider.class": "35c9afafe278a0bad25f24fca242561a6c3bf2546142c20675d4910e5b6327e0",
+      "net/latrox/reforging/thaumaddons/ThaumaturgeAddonProvider$Call.class": "7bacea26c49bd80290bbb0942a142082db6ae483f9b3d164171fb4789620e4bf",
+      "net/latrox/reforging/thaumaddons/ThaumaturgeAddonProvider$Processor.class": "a1dfdefbb388bea18d7b4b9a7a3f6dd66727e773b674337a5df7036fa72cad7f"
+    },
+    "originalModArchivesModified": false,
+    "runtimeJarPreserved": true,
+    "questEditorLockChanged": false,
+    "validation": "Candidate 2 adds the narrowly guarded JER absent-loot-table fix. Native acceptance is recorded separately."
+  },
+  "compatibilityRevision115": {
+    "baseBinarySha256": "ab8ede24d50e0737916854fc1f3bad5c322ad0df32b1ee10defc82120eb498e4",
+    "baseSourcesSha256": "10aa2e582bf93f221bf4696db7490dcbed85079346b2618153e355107910e9ee",
+    "changedSources": [
+      "src/early/java/net/latrox/reforging/fancymenu/FancyMenuCompatProvider.java",
+      "src/early/java/net/latrox/reforging/pluginmanifest/PluginManifestRepair.java",
+      "src/early/java/net/latrox/reforging/oritechsplicer/AppliedOritechSplicerProvider.java",
+      "src/early/java/net/latrox/reforging/cellmodelreload/CellModelReloadProvider.java",
+      "src/runtime/java/net/latrox/reforging/materialemi/NativeRecipeClassGuard.java",
+      "src/runtime/java/net/latrox/reforging/oritechsplicer/AppliedOritechSplicerCompat.java",
+      "src/runtime/java/net/latrox/reforging/cellmodelreload/CellModelReloadCompat.java"
+    ],
+    "changedResources": [
+      "src/runtime/resources/META-INF/neoforge.mods.toml",
+      "src/early/resources/META-INF/services/net.neoforged.neoforgespi.transformation.ClassProcessorProvider"
+    ],
+    "compiledClasses": {
+      "early": {
+        "net/latrox/reforging/fancymenu/FancyMenuCompatProvider$ServerEntrySelectorProcessor.class": "163e6f0d691dc3acf977147d15397fa76178015fb6c21597280ae2b173f71227",
+        "net/latrox/reforging/fancymenu/FancyMenuCompatProvider.class": "e5aa2771c5a6a55786d791c7fa58f366f1412a160bcd328e85e8d323f373e7eb",
+        "net/latrox/reforging/pluginmanifest/PluginManifestRepair$Rule.class": "2eb57307079d2651312db4efbf5ae59454772337d45eb94d0ea25c28c8d138bc",
+        "net/latrox/reforging/pluginmanifest/PluginManifestRepair.class": "5bcf70a9c9e41995c19bea22e92e1feaac594876ccb714511c21d8f3748f1bfc",
+        "net/latrox/reforging/oritechsplicer/AppliedOritechSplicerProvider.class": "58dffc593a13104904271b7a96c667deda42c4e5ba8cad1948111b2d413fdc99",
+        "net/latrox/reforging/oritechsplicer/AppliedOritechSplicerProvider$Processor.class": "237cc2601b89c34ae4dac443696aeaa2327cfc97b8d5b4aeba98078a734b94f4",
+        "net/latrox/reforging/cellmodelreload/CellModelReloadProvider$Processor.class": "d3e16efa34ac3aadc405c43e1fd382ef1882551d88a8fd950db76f2109104f96",
+        "net/latrox/reforging/cellmodelreload/CellModelReloadProvider.class": "3ed87d85264330161f9d669747bd2c92a8bddcec92325275cbf4e62c94e1fca9"
+      },
+      "runtime": {
+        "net/latrox/reforging/materialemi/NativeRecipeClassGuard.class": "014998e876f61109daf9c8e0d90204a99d118c47c3a902d061b70cbbf3dc1404",
+        "net/latrox/reforging/oritechsplicer/AppliedOritechSplicerCompat.class": "1359f8611857c077e650e041b9d04ef15aa8a3dd8583b1c8e5f58ea9578cd20a",
+        "net/latrox/reforging/oritechsplicer/AppliedOritechSplicerCompat$Operation.class": "a75704e55cc6eea5b647db88344a415714466159bdd36ef745bda987e34d3679",
+        "net/latrox/reforging/oritechsplicer/AppliedOritechSplicerCompat$DeferredDrop.class": "ab5095b26e34337162b9ce76e7ea1a7a44e00eb6255bcb1ac8961a2d0d8c28fe",
+        "net/latrox/reforging/cellmodelreload/CellModelReloadCompat.class": "6bfcb77d24762b901cfa9929219d1662a5f6eec9259324fdf8c8dbfcc14e9cd1"
+      }
+    },
+    "originalModArchivesModified": false,
+    "questEditorLockChanged": false,
+    "runtimeChanges": [
+      "META-INF/neoforge.mods.toml",
+      "net/latrox/reforging/cellmodelreload/CellModelReloadCompat.class",
+      "net/latrox/reforging/materialemi/NativeRecipeClassGuard.class",
+      "net/latrox/reforging/oritechsplicer/AppliedOritechSplicerCompat$DeferredDrop.class",
+      "net/latrox/reforging/oritechsplicer/AppliedOritechSplicerCompat$Operation.class",
+      "net/latrox/reforging/oritechsplicer/AppliedOritechSplicerCompat.class"
+    ],
+    "validation": "Compilation and static archive review only. Tests and native acceptance are recorded separately."
+  },
+  "compatibilityRevision116": {
+    "baseBinarySha256": "fa6e5c15a1c39723bd096570e94cdb4e8ff9d01f10a638231a28395653b0f9b2",
+    "baseSourcesSha256": "9046b596c2ec144a54587effdcb57abf5427f262c86a4515f1a1dc777d719bfe",
+    "changedSources": [
+      "src/early/java/net/latrox/reforging/pluginmanifest/PluginManifestRepair.java",
+      "src/early/java/net/latrox/reforging/currency/CurrencyVisualProvider.java",
+      "src/early/java/net/latrox/reforging/oritechsplicer/AppliedOritechSplicerProvider.java",
+      "src/early/java/net/latrox/reforging/cellmodelreload/CellModelReloadProvider.java",
+      "src/runtime/java/net/latrox/reforging/oritechsplicer/AppliedOritechSplicerCompat.java"
+    ],
+    "changedResources": [
+      "src/runtime/resources/META-INF/neoforge.mods.toml"
+    ],
+    "compiledClasses": {
+      "early": {
+        "net/latrox/reforging/pluginmanifest/PluginManifestRepair$Rule.class": "2eb57307079d2651312db4efbf5ae59454772337d45eb94d0ea25c28c8d138bc",
+        "net/latrox/reforging/pluginmanifest/PluginManifestRepair.class": "15745172aa9c31b252e6dd01576a3a2917aabcb2056d76f172d46de7d77fd3aa",
+        "net/latrox/reforging/oritechsplicer/AppliedOritechSplicerProvider.class": "2c7c17ad3d35c45c21ad32017c58ba97ffc4de7fb15180e921321deace927ab9",
+        "net/latrox/reforging/oritechsplicer/AppliedOritechSplicerProvider$Processor.class": "b549c54fb84db0151f7078a0cc47c2ab21cd2a39e2d85301aa58ebe6b8e8c7eb",
+        "net/latrox/reforging/cellmodelreload/CellModelReloadProvider$Processor.class": "77c16eafd051a64f766f19e9498baa873148520df13e9661b538a9e2f2ed2db7",
+        "net/latrox/reforging/cellmodelreload/CellModelReloadProvider.class": "3ed87d85264330161f9d669747bd2c92a8bddcec92325275cbf4e62c94e1fca9",
+        "net/latrox/reforging/currency/CurrencyVisualProvider.class": "93d31c165cbd14b46fff587d5c23dba579a3945365a395cea394614bbd9a13b7",
+        "net/latrox/reforging/currency/CurrencyVisualProvider$Processor.class": "e4929899e307bbb3465ef641a8274216b557c1a033ba0848c6de670a76d29305"
+      },
+      "runtime": {
+        "net/latrox/reforging/oritechsplicer/AppliedOritechSplicerCompat.class": "1fe01ed7682ce973fe9863b1daeca2ec93276bf1f164c12479d56ba2681ea15e",
+        "net/latrox/reforging/oritechsplicer/AppliedOritechSplicerCompat$Operation.class": "a75704e55cc6eea5b647db88344a415714466159bdd36ef745bda987e34d3679",
+        "net/latrox/reforging/oritechsplicer/AppliedOritechSplicerCompat$DeferredDrop.class": "ab5095b26e34337162b9ce76e7ea1a7a44e00eb6255bcb1ac8961a2d0d8c28fe"
+      }
+    },
+    "originalModArchivesModified": false,
+    "questEditorLockChanged": false,
+    "runtimeChanges": [
+      "META-INF/neoforge.mods.toml",
+      "net/latrox/reforging/oritechsplicer/AppliedOritechSplicerCompat.class"
+    ],
+    "validation": "Compilation and isolated JVM verification only. Runtime QA and publication remain pending release authorization."
+  },
+  "compatibilityRevision117": {
+    "baseBinarySha256": "529dd0f447ed1d931abdbc64cf355d0232569300b06afc1e7c0ab4d68ca76d71",
+    "baseSourcesSha256": "bda7ef811ccdef15b183a5ba48dda87cd2ceb96edc6ce2656143d2f23c1e4249",
+    "changedSources": [
+      "src/early/java/net/latrox/reforging/viewertransform/ViewerCompatProvider.java",
+      "src/early/java/net/latrox/reforging/catalogreload/processor/CatalogReloadProvider.java",
+      "src/early/java/net/latrox/reforging/fruitfulearly/FruitfulProvider.java"
+    ],
+    "changedResources": [
+      "src/runtime/resources/META-INF/neoforge.mods.toml"
+    ],
+    "compiledClasses": {
+      "early": {
+        "net/latrox/reforging/viewertransform/ViewerCompatProvider$Processor.class": "3040cfce33eeb1697bc0cbe9c0ce5a83783c2df1b0e55c2ea6b2c406b5613aa5",
+        "net/latrox/reforging/viewertransform/ViewerCompatProvider.class": "82efdb9f51e44dfda27e36dbb3ad926860d63e9ec3c345084a884896131e0c12",
+        "net/latrox/reforging/fruitfulearly/FruitfulProvider$Processor.class": "18ec1d716929f5d8f016f9acbfd1c726df9e1d1659e39031bda3471653b6e996",
+        "net/latrox/reforging/fruitfulearly/FruitfulProvider.class": "e2b35bada7b892beb1e6032b169d6b9c56da03404e3541ed2bca09d326dbdd06",
+        "net/latrox/reforging/catalogreload/processor/CatalogReloadProvider.class": "39d3d1065a10d3d32e6bab9b4481e7c297fb1618a5e0460e4a5d809f4ad978a7",
+        "net/latrox/reforging/catalogreload/processor/CatalogReloadProvider$Processor.class": "143777a5fa3c79d707058eb7d33f2df750bbaabb021209d2b7be05c28542f58b"
+      }
+    },
+    "originalModArchivesModified": false,
+    "questEditorLockChanged": false,
+    "runtimeChanges": [
+      "META-INF/neoforge.mods.toml"
+    ],
+    "validation": "Compilation and isolated JVM verification only. Runtime QA and publication remain pending release authorization."
+  },
+  "compatibilityRevision118": {
+    "baseBinarySha256": "06a98166025f8b728d7916162a384e64a9f987dd0620403bc1c07e596cfe8171",
+    "baseSourcesSha256": "cce7074e921cca2f12e9e4529314547a0fe43f7e9b5c9ed0fcd1dd35f96150ef",
+    "changedSources": [
+      "src/early/java/net/latrox/reforging/currency/CurrencyVisualProvider.java",
+      "src/runtime/java/net/latrox/reforging/occultismsync/BattlefieldSync.java"
+    ],
+    "changedResources": [
+      "src/runtime/resources/META-INF/neoforge.mods.toml"
+    ],
+    "compiledClasses": {
+      "early": {
+        "net/latrox/reforging/currency/CurrencyVisualProvider.class": "d368acfcbf44bdd79063ef0c720f7d7cb5e246969dd9d1c545235faaefdbebbd",
+        "net/latrox/reforging/currency/CurrencyVisualProvider$Processor.class": "e4929899e307bbb3465ef641a8274216b557c1a033ba0848c6de670a76d29305"
+      },
+      "runtime": {
+        "net/latrox/reforging/occultismsync/BattlefieldSync.class": "6e51a9f7f70dbb6a95aa535eecd5b4656ba8480999438616d7ca80e3f9bedc71",
+        "net/latrox/reforging/occultismsync/BattlefieldSync$SnapshotPacket.class": "1a1efcca31dfcb03c3cb147f9802668bc1a31f152ad91d7b3745eb891854153f"
+      }
+    },
+    "originalModArchivesModified": false,
+    "questEditorLockChanged": false,
+    "runtimeChanges": [
+      "META-INF/neoforge.mods.toml",
+      "net/latrox/reforging/occultismsync/BattlefieldSync$SnapshotPacket.class",
+      "net/latrox/reforging/occultismsync/BattlefieldSync.class"
+    ],
+    "validation": "Compilation and isolated JVM verification complete; runtime QA in progress."
+  },
+  "compatibilityRevision119": {
+    "baseBinarySha256": "ff431a591a9ad71550c657ba261193fb274b8734e876d4c55ac099318a328044",
+    "baseSourcesSha256": "dd4ae350c373053a08649f68dd0d227c703cdcae3250dcdb4994a40370f3ebeb",
+    "changedSources": [
+      "src/early/java/net/latrox/reforging/bakeries/loader/BakeriesReader.java"
+    ],
+    "changedResources": [
+      "src/runtime/resources/META-INF/neoforge.mods.toml"
+    ],
+    "compiledClasses": {
+      "early": {
+        "net/latrox/reforging/bakeries/loader/BakeriesReader.class": "15824e6d50d3cbd5db73c65131ca779115a0a82ff9993b45ff8bb881398bbf8c"
+      }
+    },
+    "originalModArchivesModified": false,
+    "questEditorLockChanged": false,
+    "runtimeChanges": [
+      "META-INF/neoforge.mods.toml"
+    ],
+    "validation": "Compilation complete; runtime QA in progress."
+  },
+  "compatibilityRevision120": {
+    "baseBinarySha256": "611527defe210e57f0cca2ba41fcda36f37edb677e907111b6625f437dfbc562",
+    "baseSourcesSha256": "7f8246f779d380f1535e328a85c85eb10755efdaeb5c67a574d9d4f581a03883",
+    "changedSources": [
+      "src/early/java/net/latrox/reforging/catalogreload/processor/CatalogReloadProvider.java",
+      "src/early/java/net/latrox/reforging/emilifecycle/processor/EmiLifecycleProvider.java",
+      "src/early/java/net/latrox/reforging/emiprofiler/EmiProfilerProvider.java",
+      "src/early/java/net/latrox/reforging/emisearch/processor/EmiSearchReloadProvider.java",
+      "src/early/java/net/latrox/reforging/jemilayout/JemiLayoutProvider.java",
+      "src/early/java/net/latrox/reforging/tbcompat/loader/TravelersBackpackCompatProvider.java",
+      "src/runtime/java/net/latrox/reforging/emilifecycle/EmiLifecycleCoordinator.java",
+      "src/runtime/java/net/latrox/reforging/lanmap/LanMapIdentity.java",
+      "src/runtime/java/net/latrox/reforging/lanmap/LanMapClientRoots.java",
+      "src/runtime/java/net/latrox/reforging/lanmap/LanMapRoots.java",
+      "src/runtime/java/net/latrox/reforging/materialemi/MachineRecipeViews.java",
+      "src/runtime/java/net/latrox/reforging/materialemi/NativeRecipeClassGuard.java",
+      "src/runtime/java/net/latrox/reforging/oritechsplicer/AppliedOritechSplicerCompat.java",
+      "src/runtime/java/net/latrox/reforging/tbcompat/TravelersBackpackCompat.java",
+      "src/runtime/java/net/latrox/reforging/tbcompat/TravelersBackpackClientCompat.java",
+      "src/runtime/java/net/latrox/reforging/tbcompat/TravelersBackpackCuriosHandler.java"
+    ],
+    "changedResources": [
+      "src/early/resources/META-INF/services/net.neoforged.neoforgespi.transformation.ClassProcessorProvider",
+      "src/runtime/resources/META-INF/neoforge.mods.toml"
+    ],
+    "compiledClasses": {
+      "early": {
+        "net/latrox/reforging/catalogreload/processor/CatalogReloadProvider$Processor.class": "143777a5fa3c79d707058eb7d33f2df750bbaabb021209d2b7be05c28542f58b",
+        "net/latrox/reforging/catalogreload/processor/CatalogReloadProvider.class": "53bfa1eb203b1f60c10b702a50edd38ad88f4632394721f65c1e42c47e53fa18",
+        "net/latrox/reforging/emilifecycle/processor/EmiLifecycleProvider$Processor.class": "28f1cad2558facaa3f0ab7fc18b3f41ba3243b1d16061fb21c58bf838e1ffbff",
+        "net/latrox/reforging/emilifecycle/processor/EmiLifecycleProvider.class": "9b31ef460d28681c1f6ab3ccd295b928367c196c8bda3a1b17ac2c626602515f",
+        "net/latrox/reforging/emiprofiler/EmiProfilerProvider$Processor.class": "f5ca96134ed94f94871038863d3654a0160f50d913a8c2584babbc53791302c0",
+        "net/latrox/reforging/emiprofiler/EmiProfilerProvider.class": "7e92069bbcc26c1601e218ceaa4f0635ba8ea047caa6f46bd0a661c27557719c",
+        "net/latrox/reforging/emisearch/processor/EmiSearchReloadProvider$Processor.class": "fac6839933ad6b2b4319ef17429907c18d6f65cbce37fffff8229f0640ef0854",
+        "net/latrox/reforging/emisearch/processor/EmiSearchReloadProvider.class": "0cfb011aa02ddfd82e5cb03dfb28d0c65424dc41e4e2bb8f8a59b603647f063d",
+        "net/latrox/reforging/jemilayout/JemiLayoutProvider$Processor.class": "3f0373d353d05304bcb94a330b039ed6743742886cf379639b35850568ccc80a",
+        "net/latrox/reforging/jemilayout/JemiLayoutProvider$SlotBuilderProcessor.class": "f5f84816dffa1be586bffc6ec40c68604b61337b436ed23966434ec5bceb4215",
+        "net/latrox/reforging/jemilayout/JemiLayoutProvider$TooltipBuilderProcessor.class": "ff280c6c22d13d729645de3b6ae989a36eee269d714199e426d2afb2c55d58fc",
+        "net/latrox/reforging/jemilayout/JemiLayoutProvider.class": "7fcd85edb607c36da1e714e5465734f9ca205ce998cf5af16f402c39e36de8b6",
+        "net/latrox/reforging/tbcompat/loader/TravelersBackpackCompatProvider$Processor.class": "cb546fdbf1b6cd4366066c8aafba8d66f67c1db5d915e54bfea1661de9b317dc",
+        "net/latrox/reforging/tbcompat/loader/TravelersBackpackCompatProvider.class": "42c65e1c1d0e5e4bbfab0261b81a1a95e3d0f16e0066dd6156dddd750bdc4bee"
+      },
+      "runtime": {
+        "net/latrox/reforging/emilifecycle/EmiLifecycleCoordinator$Cancelled.class": "015125032106bb63530204d0f5307cdbcabb3fbbe1eb5078fbc6227206fa3ffe",
+        "net/latrox/reforging/emilifecycle/EmiLifecycleCoordinator$ClientTask.class": "515ed6b9cee12a1c83384d337133ffcf8e877bd6017e63bf11c1e640867be228",
+        "net/latrox/reforging/emilifecycle/EmiLifecycleCoordinator$Request.class": "29b335163e68042c6ccd8d123c4777afa98d163d50f2d61dc68fc9d513892ebf",
+        "net/latrox/reforging/emilifecycle/EmiLifecycleCoordinator$Session.class": "6b7203f4547c28e13299901fbcd25f306afc48cf9b1398bba5a2c56d36d3d782",
+        "net/latrox/reforging/emilifecycle/EmiLifecycleCoordinator$WaitFailure.class": "5988c7fd371b9fcbf1255505905c59422de44834ea7065e49d0caa721c3bce2e",
+        "net/latrox/reforging/emilifecycle/EmiLifecycleCoordinator.class": "3516fec98c42e9348e68befb0886add42300f04a2e9c9f215be8f75ceef9bed2",
+        "net/latrox/reforging/lanmap/LanMapClientRoots$Choice.class": "0f4960b62a1dd43d1f8b61e2449182e22430f66425455e9d75d0e2806ead48b7",
+        "net/latrox/reforging/lanmap/LanMapClientRoots$Compatibility.class": "f740c2e69b07cac0c683f9fe68af340097b19d377e69ceece0db09e066d3b60b",
+        "net/latrox/reforging/lanmap/LanMapClientRoots$Layer.class": "af89474b5ef30e1d9ad099dad0c160efd98da7f4a91c6eb02f9448d9ceb05ee8",
+        "net/latrox/reforging/lanmap/LanMapClientRoots$ManagedRootSupport.class": "c659b6a6bad5223a46d12e9375377a1258eb0912057d3326c53029e7e95f30f1",
+        "net/latrox/reforging/lanmap/LanMapClientRoots$Session.class": "c9105b19e45f235a2549c9bd1b05771b993ef223e2571cc6d12e399e48ac5151",
+        "net/latrox/reforging/lanmap/LanMapClientRoots.class": "2e2a17847c593ffa977c2ff280318b8d7105e13bda7965acea62a150f7c7173e",
+        "net/latrox/reforging/lanmap/LanMapIdentity$ClientHandler.class": "e02dfbdfa303fe58435d2c85b8b130f414ec2c272cfc79bca719b74a2539bb02",
+        "net/latrox/reforging/lanmap/LanMapIdentity$HostSave.class": "2ae287b8f3e6df112c64eedfcc0f55af9e22110e026f16a1753fecc15f584013",
+        "net/latrox/reforging/lanmap/LanMapIdentity$Identity.class": "af3bd7daf16a78cc7be862287c069164e79a7989567ae399810fd1989c955ac6",
+        "net/latrox/reforging/lanmap/LanMapIdentity$SendIdentity.class": "ee1f6515bc613fe3a0f18aa659f58c804b99666716b94569019915d3d06efc31",
+        "net/latrox/reforging/lanmap/LanMapIdentity.class": "c276f103bebdb4b6a30aff42a56be9893f058b61a57a496ac5684cdf7d1eb30e",
+        "net/latrox/reforging/lanmap/LanMapRoots$Budget.class": "9e062ed7d7c085a9f7ba350bc125d34476e8dd756d83a6faecb29af4cc599ab1",
+        "net/latrox/reforging/lanmap/LanMapRoots$Choice.class": "af56bd2f97d88fee1478fc63109a77666ef2c33427dfe5d2ecb9d8d5e4fdb764",
+        "net/latrox/reforging/lanmap/LanMapRoots$Depth.class": "d7c09d7d2b0398e8ac7c207b4b3301ff94bceba7d11b35ef7c6e6cb6777ef850",
+        "net/latrox/reforging/lanmap/LanMapRoots$Evidence.class": "e85379c88c05b26a1e7d908d7628febb869fa1c02aef54cc4ff21f6df58bbc71",
+        "net/latrox/reforging/lanmap/LanMapRoots$Index.class": "7eb7063e2799d195f50adb72431f5157c10fe8b330711b70d2097f26b9bed606",
+        "net/latrox/reforging/lanmap/LanMapRoots$LimitReached.class": "5ae3b59244576c17fcfa95fc9bfb99a71e2b401eddadcb7f3e6a5fc1ae850d45",
+        "net/latrox/reforging/lanmap/LanMapRoots$Selection.class": "01deda5f55074be939cd509defe87c321df6dd4a4f5be90b84c7d5af5be91098",
+        "net/latrox/reforging/lanmap/LanMapRoots$Store.class": "44e3c4de8f879b63add1b7ecc862593fb9671e4400cb0261720e44f960f6f7f7",
+        "net/latrox/reforging/lanmap/LanMapRoots.class": "25c26affd6c57af8f6fc5ace9098f47fd372d8771e3c34c3ec517c16ffbc3124",
+        "net/latrox/reforging/materialemi/MachineRecipeViews$RecipeIndexBridge.class": "8dea409b7fe7d1b388607e0343b3a1fcb8f4bacf7342dacb8419d495a8e55a2f",
+        "net/latrox/reforging/materialemi/MachineRecipeViews.class": "0ec04f396bdc881685fd69c9bce81811d8642e13d5058042b319cab581880d1e",
+        "net/latrox/reforging/materialemi/NativeRecipeClassGuard.class": "436d086d66b15556c75305c4de218b5af1086693a1f0eefaa166334a75c97acb",
+        "net/latrox/reforging/oritechsplicer/AppliedOritechSplicerCompat$DeferredDrop.class": "ab5095b26e34337162b9ce76e7ea1a7a44e00eb6255bcb1ac8961a2d0d8c28fe",
+        "net/latrox/reforging/oritechsplicer/AppliedOritechSplicerCompat$Operation.class": "a75704e55cc6eea5b647db88344a415714466159bdd36ef745bda987e34d3679",
+        "net/latrox/reforging/oritechsplicer/AppliedOritechSplicerCompat.class": "1b89f446f3a21266cfaef16c9bb6e576c7c326f4add3c3275e4b18963356f361",
+        "net/latrox/reforging/tbcompat/TravelersBackpackClientCompat.class": "9230c0797bcaa5f527b99093372dde35e56f42c9741c30da625ddab55ce7ce69",
+        "net/latrox/reforging/tbcompat/TravelersBackpackCompat.class": "e925340cec56bf66039282329c1a73e2ae75154e19c63229eba4a95cfb7dd9d5",
+        "net/latrox/reforging/tbcompat/TravelersBackpackCuriosHandler$EmptyCurioSlot.class": "90aedf1f2c1db86a78132b4eb7529a63e0da22874417699a3cb349252a424dd8",
+        "net/latrox/reforging/tbcompat/TravelersBackpackCuriosHandler.class": "ceb73640047cfb0473ab1c918da108fc6922b09a0bb438eaf41ae151a29e5a82"
+      }
+    },
+    "originalModArchivesModified": false,
+    "questEditorLockChanged": false,
+    "runtimeChanges": [
+      "META-INF/neoforge.mods.toml",
+      "net/latrox/reforging/emilifecycle/EmiLifecycleCoordinator.class",
+      "net/latrox/reforging/lanmap/LanMapClientRoots.class",
+      "net/latrox/reforging/lanmap/LanMapIdentity$ClientHandler.class",
+      "net/latrox/reforging/lanmap/LanMapIdentity$SendIdentity.class",
+      "net/latrox/reforging/lanmap/LanMapRoots$Evidence.class",
+      "net/latrox/reforging/lanmap/LanMapRoots$Index.class",
+      "net/latrox/reforging/lanmap/LanMapRoots.class",
+      "net/latrox/reforging/materialemi/MachineRecipeViews$RecipeIndexBridge.class",
+      "net/latrox/reforging/materialemi/MachineRecipeViews.class",
+      "net/latrox/reforging/materialemi/NativeRecipeClassGuard.class",
+      "net/latrox/reforging/oritechsplicer/AppliedOritechSplicerCompat.class",
+      "net/latrox/reforging/tbcompat/TravelersBackpackClientCompat.class",
+      "net/latrox/reforging/tbcompat/TravelersBackpackCompat.class",
+      "net/latrox/reforging/tbcompat/TravelersBackpackCuriosHandler$EmptyCurioSlot.class",
+      "net/latrox/reforging/tbcompat/TravelersBackpackCuriosHandler.class"
+    ],
+    "validation": "Compilation complete; offline bytecode and unit verification pending."
+  },
+  "compatibilityRevision121": {
+    "baseBinarySha256": "d80322819435167b23ef5c965209ac7205e721942fb4ee7ba955d641be2edc35",
+    "baseSourcesSha256": "6b816e37956bbc1531b9a1eff63699d341e78feaee9e2c3395a16bf6533c966a",
+    "changedSources": [
+      "src/runtime/java/net/latrox/reforging/defaultssync/DefaultsSyncEngine.java",
+      "src/runtime/java/net/latrox/reforging/defaultssync/DefaultsSyncScreen.java",
+      "src/runtime/java/net/latrox/reforging/defaultssync/DefaultsSyncClient.java"
+    ],
+    "changedResources": [
+      "src/runtime/resources/META-INF/neoforge.mods.toml"
+    ],
+    "compiledClasses": {
+      "runtime": {
+        "net/latrox/reforging/defaultssync/DefaultsSyncClient$ParsedKey.class": "e66a6ad2ecf4e50c41ee322e9f257a150ca6679169119f7926a3278a7458aa90",
+        "net/latrox/reforging/defaultssync/DefaultsSyncClient.class": "88ab26a2ad771b58c870d2be9e7612a2b42c2dad07e1ab6481018dff6f6d587d",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$ApplyResult.class": "9a44f891cff1a3bb2f63ef0152ef1109557f883ff251284ad4f77413a54c7415",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$CategoryPlan.class": "3f19dbe8e5db0b23cf6eaf7f0908743f7b3a392554693d6de767927d16c8b61e",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$CategorySpec.class": "64c2a2751675cfc73a0a960f8767018b34d5bb9857a75d4077f823d394e429c9",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$KeybindEntry.class": "c3e0dd36267dd7bcfad5721274023b3b1d927ac92a86c70c67d2a6a4e176fd2e",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$Manifest.class": "1af9a7c58971c862893c97cbeb3026dce8b232aa75ab7771755b66e614094f3a",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$SyncPlan.class": "7fbe2bfd38addee80cbca37177e3fbef284a615a99e06f5be647d8a6991df364",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$SyncState.class": "1614d25d94dff42da5e86c4ad7086c6d8e5c3a1ac14679eeb4ff8177ca930781",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine.class": "aeacf0fa5337bb8ecd77d54e07fa24a46129051285a4a4dd9ddb5c81f164cbee",
+        "net/latrox/reforging/defaultssync/DefaultsSyncScreen$RowLayout.class": "0f09f8478f4bfe862c37525f11395ff1e916fb34e72328aa96001baa0ad7ce79",
+        "net/latrox/reforging/defaultssync/DefaultsSyncScreen.class": "0984080261458352e276a72159853c961dc38634efd664927ab3c6494f77dc97"
+      }
+    },
+    "originalModArchivesModified": false,
+    "questEditorLockChanged": false,
+    "runtimeChanges": [
+      "META-INF/neoforge.mods.toml",
+      "net/latrox/reforging/defaultssync/DefaultsSyncClient$ParsedKey.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncClient.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncEngine$ApplyResult.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncEngine$CategoryPlan.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncEngine$CategorySpec.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncEngine$KeybindEntry.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncEngine$Manifest.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncEngine$SyncPlan.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncEngine$SyncState.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncEngine.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncScreen$RowLayout.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncScreen.class"
+    ],
+    "validation": "Offline JDK 25 unit suite verified; live gameplay QA pending release authorization."
+  },
+  "compatibilityRevision122": {
+    "baseBinarySha256": "3fa8b32029a82376496beddf5087b9f9e7ba218501eca4ad003a921701132f87",
+    "baseSourcesSha256": "3bce441471ec3e7e2dc48387bbe66b8c4a6a229aae1a81cf599a20b2744a6267",
+    "changedSources": [
+      "src/early/java/net/latrox/reforging/initsafety/KeyDownGuardProvider.java",
+      "src/early/java/net/latrox/reforging/resources/AcmLangGuardProvider.java",
+      "src/early/java/net/latrox/reforging/clientedge/OmniWheelHoverPillProvider.java",
+      "src/early/java/net/latrox/reforging/clientedge/SpriteMipmapTemplate.java",
+      "src/early/java/net/latrox/reforging/clientedge/OmniWheelHoverPillTemplate.java"
+    ],
+    "changedResources": [
+      "src/early/resources/META-INF/services/net.neoforged.neoforgespi.transformation.ClassProcessorProvider"
+    ],
+    "compiledClasses": {
+      "early": {
+        "net/latrox/reforging/clientedge/OmniWheelHoverPillProvider$Processor.class": "4178703ae4194661f3469199cfb3b6d7a2840aac901246e504db9422781ce577",
+        "net/latrox/reforging/clientedge/OmniWheelHoverPillProvider.class": "242c0882d6b3902a349d06c86a00a9d4841999a480ed68eb964b9b3af1ee1512",
+        "net/latrox/reforging/clientedge/OmniWheelHoverPillTemplate.class": "49acd41473cdf09aee73f05dfe1d975bcf71b4b32c62ec6789a3d3b3600a0dc7",
+        "net/latrox/reforging/clientedge/SpriteMipmapTemplate.class": "a84209c6dbdf58cfd651346e1a48e1439bde7ce91d585b9b5640bdd6a6f6a4eb",
+        "net/latrox/reforging/initsafety/KeyDownGuardProvider$Processor.class": "bb64c507ac4d29a209e5af3515bd787defc8afaeaaee40a4844bfd8861372d1c",
+        "net/latrox/reforging/initsafety/KeyDownGuardProvider.class": "b95823751943d3157af6195819f34fbf05a193745cc41cd64b4f3796dbc91641",
+        "net/latrox/reforging/resources/AcmLangGuardProvider$Processor.class": "172fbf134268cca29efabbcec49259116d0d8c21d44001c5c6101ffc2ef0671b",
+        "net/latrox/reforging/resources/AcmLangGuardProvider.class": "40dec5b465d0d819ec34f375420dc57eff9f45af49507f6e4d72bdd075b3f698"
+      }
+    },
+    "originalModArchivesModified": false,
+    "questEditorLockChanged": false,
+    "runtimeUnchanged": true,
+    "validation": "Offline JDK 25 bytecode and isolated ClassLoader verification complete; live gameplay QA pending release authorization."
+  },
+  "compatibilityRevision123": {
+    "baseBinarySha256": "60efd19a92174b3a0cc1ad2700f347a0706097e0f80caa134242dcf3a0f2a9b6",
+    "baseSourcesSha256": "f9f74f94d45e8d3137193f41d0d9b65adf73d13fd2333c188caa81c827cd8301",
+    "changedSources": [
+      "src/early/java/net/latrox/reforging/clientedge/ImmersiveOverlaysMinimapAnchorProvider.java",
+      "src/early/java/net/latrox/reforging/clientedge/ThaumaturgeDarkNodeGuardProvider.java",
+      "src/early/java/net/latrox/reforging/clientedge/EmbersRecipeTooltipFixProvider.java",
+      "src/early/java/net/latrox/reforging/clientedge/DailyShopRotationProvider.java",
+      "src/early/java/net/latrox/reforging/clientedge/EmiModSortProvider.java",
+      "src/early/java/net/latrox/reforging/clientedge/ImmersiveOverlaysMinimapAnchorTemplate.java",
+      "src/early/java/net/latrox/reforging/clientedge/EmbersRecipeTooltipFixTemplate.java",
+      "src/early/java/net/latrox/reforging/clientedge/DailyShopRotationTemplate.java",
+      "src/early/java/net/latrox/reforging/clientedge/EmiModSortTemplate.java",
+      "src/runtime/java/net/latrox/reforging/defaultssync/DefaultsSyncEngine.java",
+      "src/runtime/java/net/latrox/reforging/defaultssync/DefaultsSyncScreen.java",
+      "src/runtime/java/net/latrox/reforging/defaultssync/DefaultsSyncClient.java",
+      "src/runtime/java/net/latrox/reforging/milestonealiases/MilestoneAliasesMod.java"
+    ],
+    "changedResources": [
+      "src/early/resources/META-INF/services/net.neoforged.neoforgespi.transformation.ClassProcessorProvider",
+      "src/runtime/resources/META-INF/neoforge.mods.toml"
+    ],
+    "compiledClasses": {
+      "early": {
+        "net/latrox/reforging/clientedge/DailyShopRotationProvider$Processor.class": "ed2a2ad13a9d394ac9246eab1afd91951ac280a18745a22cc691cbbeacb79494",
+        "net/latrox/reforging/clientedge/DailyShopRotationProvider.class": "7fe2703dd1a2f462dce1bec188ad5beb88983d6f15acb07a9eb3cb58025b3269",
+        "net/latrox/reforging/clientedge/DailyShopRotationTemplate.class": "64f5ce61b2085dfe66420a49ae31406c4c350c84d3bc0488148effc0b8d06d02",
+        "net/latrox/reforging/clientedge/EmbersRecipeTooltipFixProvider$Processor.class": "a5741787a4c6ce78fc5843445e331ec42328ce8f90776eaac4da5112f5593550",
+        "net/latrox/reforging/clientedge/EmbersRecipeTooltipFixProvider.class": "75c92d987b6384835f33346acc40dc46c8fe8e3c758a9179ddd6fa6b7da4828e",
+        "net/latrox/reforging/clientedge/EmbersRecipeTooltipFixTemplate.class": "0b44a5be8d1d1f3d5552e8f8fe1f6cad090f77767ebc740b83b4bc213dbd3cfc",
+        "net/latrox/reforging/clientedge/EmiModSortProvider$Processor.class": "3a65f9df2ba4a48471cf2c6d0c5870f257a3c9dabe8bf98cf9e483132dec2b0b",
+        "net/latrox/reforging/clientedge/EmiModSortProvider.class": "e4d0bd5adc83502b7220bba9a341f7706d14793655aba1814e1547cfe256cdd4",
+        "net/latrox/reforging/clientedge/EmiModSortTemplate.class": "ac53d8658e022c7e63e2f4c540ef1d13549342e6c0a93b79bb5dbd9cc1070caa",
+        "net/latrox/reforging/clientedge/ImmersiveOverlaysMinimapAnchorProvider$Processor.class": "c72a05614b255bbb39dffb0e72f7252b44c1b532f8e899557b4215f58f4c8453",
+        "net/latrox/reforging/clientedge/ImmersiveOverlaysMinimapAnchorProvider.class": "fa09b04165e69cd9c4bdd516e97fa9bec43e3b93064c1806bb0da6abbd2f3d45",
+        "net/latrox/reforging/clientedge/ImmersiveOverlaysMinimapAnchorTemplate.class": "e8a0c62475b6bb1e7918e42b2502c944b2adfa8a1715ef39a909c3281e651d5e",
+        "net/latrox/reforging/clientedge/ThaumaturgeDarkNodeGuardProvider$Processor.class": "fa3b99d0131fb64caa3f93496c759ca99610becd18b6eabc0bc1b05ed70b6b42",
+        "net/latrox/reforging/clientedge/ThaumaturgeDarkNodeGuardProvider.class": "d195db1c1714ca0446b8c25dc1860651ba6b3c275525f4d753d1716051d48be1"
+      },
+      "runtime": {
+        "net/latrox/reforging/defaultssync/DefaultsSyncClient$ParsedKey.class": "e66a6ad2ecf4e50c41ee322e9f257a150ca6679169119f7926a3278a7458aa90",
+        "net/latrox/reforging/defaultssync/DefaultsSyncClient.class": "f37491141aa0031ef3dc839478702061c6a5896cbbd1ecfb204c579aef5bebcb",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$ApplyResult.class": "b5f76b1f39cd595cba4cce21f2897283e7e7535609773226f1200257aa285064",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$CategoryPlan.class": "2ec4e916365243341a29358d01c003f81a6c6bfc2463a9b97192151136d0638f",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$CategorySpec.class": "64c2a2751675cfc73a0a960f8767018b34d5bb9857a75d4077f823d394e429c9",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$KeybindEntry.class": "c3e0dd36267dd7bcfad5721274023b3b1d927ac92a86c70c67d2a6a4e176fd2e",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$Manifest.class": "1af9a7c58971c862893c97cbeb3026dce8b232aa75ab7771755b66e614094f3a",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$SyncPlan.class": "7fbe2bfd38addee80cbca37177e3fbef284a615a99e06f5be647d8a6991df364",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$SyncState.class": "1614d25d94dff42da5e86c4ad7086c6d8e5c3a1ac14679eeb4ff8177ca930781",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine.class": "80292e191d00a678d4833af25f354a3cc71b7ec91db40291140c5ebd6796b1c5",
+        "net/latrox/reforging/defaultssync/DefaultsSyncScreen$RowLayout.class": "0f09f8478f4bfe862c37525f11395ff1e916fb34e72328aa96001baa0ad7ce79",
+        "net/latrox/reforging/defaultssync/DefaultsSyncScreen.class": "6f40a9c6fdc6f7831668be4ed32f13ddff3dc7ae45a12dd44b0561d1a3146f1c",
+        "net/latrox/reforging/milestonealiases/MilestoneAliasesMod.class": "d098f564d854039fc947c2ed6a128e4ad65be74ef80b312cebb3eaeb01278ff9"
+      }
+    },
+    "originalModArchivesModified": false,
+    "questEditorLockChanged": false,
+    "runtimeChanges": [
+      "META-INF/neoforge.mods.toml",
+      "net/latrox/reforging/defaultssync/DefaultsSyncClient.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncEngine$ApplyResult.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncEngine$CategoryPlan.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncEngine.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncScreen.class",
+      "net/latrox/reforging/milestonealiases/MilestoneAliasesMod.class"
+    ],
+    "validation": "Offline JDK 25 bytecode and unit verification complete; live gameplay QA pending release authorization."
+  },
+  "compatibilityRevision124": {
+    "baseBinarySha256": "e81d4fd1d0064b3621914fee7e0c46fefb5f600ee9a3f3bd7f0a29b4be277c93",
+    "baseSourcesSha256": "b8347f13af19c231a6925caa6b28000bfb20885578360775c682f1673211f3e4",
+    "changedSources": [
+      "src/runtime/java/net/latrox/reforging/defaultssync/DefaultsSyncEngine.java",
+      "src/runtime/java/net/latrox/reforging/defaultssync/DefaultsSyncScreen.java",
+      "src/runtime/java/net/latrox/reforging/defaultssync/DefaultsSyncClient.java",
+      "src/runtime/java/net/latrox/reforging/tbcompat/TravelersBackpackCuriosHandler.java"
+    ],
+    "changedResources": [
+      "src/runtime/resources/META-INF/neoforge.mods.toml"
+    ],
+    "compiledClasses": {
+      "early": {},
+      "runtime": {
+        "net/latrox/reforging/defaultssync/DefaultsSyncClient$LiveSyncReport.class": "2f4005439a288346ffc01e7e741acba4f8e7df971a1812441cfacda5f8ca2cc8",
+        "net/latrox/reforging/defaultssync/DefaultsSyncClient$ParsedKey.class": "e66a6ad2ecf4e50c41ee322e9f257a150ca6679169119f7926a3278a7458aa90",
+        "net/latrox/reforging/defaultssync/DefaultsSyncClient.class": "5c2757afedb385c8f14471527d8f9b493d0fc62cd071176dbd8beb9a2d0b7cc8",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$1RankedBackup.class": "3efab9146e4ab32fcf1717378d0bf5bac4e4eb97597e83ecc9042a51eed155b7",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$ApplyResult.class": "f0781cac7778bbbc6ced6d531fd73e972ee82d83c93c860caa45eab50b0777b7",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$BackupInfo.class": "7d6abed64457ca8412d5a41e7563f2b7c38e3025019aed8974850227bc2ae349",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$BackupMeta.class": "6f90bbf8ea5f72a70902d475a44b29cc8c9153db83455d49609de0931d574b46",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$CategoryPlan.class": "e8f3e7fb2e8db7aa3294bcd5d28cab38f82d956e7d80858602ed91cf16614beb",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$CategorySpec.class": "78a0ed37525f5d5541c4a4d81697362eb55ef9443f0fb8ac3908f4d6862f045a",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$EntryPlan.class": "7709ad8213d3d4a8d1dec4d9ea4ba923499581a725002abd4b97612f3892b34b",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$EntryStatus.class": "3638fd322d27ef6c34fdd333c1004912491d1c24991671ab310b9b9c089a313c",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$KeybindEntry.class": "c0764f2308e4fd944077962ae51df244e8cec3d453ac2b4aaac2824aff3e78a6",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$Manifest.class": "1af9a7c58971c862893c97cbeb3026dce8b232aa75ab7771755b66e614094f3a",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$RestoreResult.class": "a263341013bc5c45cd235ee9953b37eaea52a094aa47cad47cadea85af66609d",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$StartupAction.class": "0346d618094779363ee2b6c2f468ced9b63e8c3d29b348d6e413953f50d9a997",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$StartupDecision.class": "2deda504e4e593bdf6e03af047d0726ca3c2b9b5c52411f818cea55f3ec4aa1b",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$SyncPlan.class": "fe686b21f5fd380891eca7bd47b02cd61534f7cba10233a6990e5068edb755a3",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$SyncState.class": "4d04e5e79c4aebce545418577b437245279beda0f01a75156a36006b9557c0c1",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine.class": "e547372d6f49deebc0725d891bd35e8733978cd3db7f5263bab7e3604337df54",
+        "net/latrox/reforging/defaultssync/DefaultsSyncScreen$1.class": "df94242c18bfacec9b8ef29638b4544aac38b24f4aae9cc71adac126c9f367ba",
+        "net/latrox/reforging/defaultssync/DefaultsSyncScreen.class": "b0f50852bd31e548f27c785377503b66ab1ade7c2c22a4661c106b533be7f617",
+        "net/latrox/reforging/tbcompat/TravelersBackpackCuriosHandler$EmptyCurioSlot.class": "90aedf1f2c1db86a78132b4eb7529a63e0da22874417699a3cb349252a424dd8",
+        "net/latrox/reforging/tbcompat/TravelersBackpackCuriosHandler.class": "9db46b7e87d30018d241dc9aea3e049674abd52d867074f2b49a49a6ab5758f3"
+      }
+    },
+    "originalModArchivesModified": false,
+    "questEditorLockChanged": false,
+    "runtimeChanges": [
+      "META-INF/neoforge.mods.toml",
+      "net/latrox/reforging/defaultssync/DefaultsSyncClient$LiveSyncReport.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncClient.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncEngine$1RankedBackup.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncEngine$ApplyResult.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncEngine$BackupInfo.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncEngine$BackupMeta.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncEngine$CategoryPlan.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncEngine$CategorySpec.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncEngine$EntryPlan.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncEngine$EntryStatus.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncEngine$KeybindEntry.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncEngine$RestoreResult.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncEngine$StartupAction.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncEngine$StartupDecision.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncEngine$SyncPlan.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncEngine$SyncState.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncEngine.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncScreen$1.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncScreen$RowLayout.class",
+      "net/latrox/reforging/defaultssync/DefaultsSyncScreen.class",
+      "net/latrox/reforging/tbcompat/TravelersBackpackCuriosHandler.class"
+    ],
+    "validation": "Offline JDK 25 bytecode and unit verification complete; live gameplay QA pending release authorization."
+  },
+  "compatibilityRevision125": {
+    "baseBinarySha256": "86b1ac567f3944253a2c7b8fc7341bb4ed4bb0b083fd6661ab7d0264627e989c",
+    "baseSourcesSha256": "742a9a2ecade7ef7dccded18c927ef135261247dad4b86bd5eb8a102c0205312",
+    "changedSources": [
+      "src/early/java/net/latrox/reforging/currency/CurrencyVisualProvider.java"
+    ],
+    "changedResources": [],
+    "compiledClasses": {
+      "early": {
+        "net/latrox/reforging/currency/CurrencyVisualProvider$Processor.class": "e4929899e307bbb3465ef641a8274216b557c1a033ba0848c6de670a76d29305",
+        "net/latrox/reforging/currency/CurrencyVisualProvider.class": "2d5a7f7b2558ad5e0766983038d32e50b724d7c70e21d74c1eec97bd3b3b38f5"
+      },
+      "runtime": {}
+    },
+    "originalModArchivesModified": false,
+    "questEditorLockChanged": false,
+    "runtimeChanges": [],
+    "validation": "Offline JDK 25 bytecode verification against Ember's Questing 1.11.0 complete; live gameplay QA pending release authorization."
+  },
+  "compatibilityRevision126": {
+    "baseBinarySha256": "6cdc5d9f8a689c881a8184df0eba05f44434a351e0fc51ea1e13b6d158310c17",
+    "baseSourcesSha256": "a3c8d57b8e517f63d0b0908c00530e4cfbd700dd76b033886adca2037a3852fe",
+    "changedSources": [
+      "src/early/java/net/latrox/reforging/oritechsplicer/AppliedOritechSplicerProvider.java",
+      "src/runtime/java/net/latrox/reforging/oritechsplicer/AppliedOritechSplicerCompat.java",
+      "src/runtime/java/net/latrox/reforging/defaultssync/DefaultsSyncEngine.java",
+      "src/runtime/java/net/latrox/reforging/harvestband/HarvestBandCompatMod.java",
+      "src/runtime/java/net/latrox/reforging/harvestband/HarvestBandMixinPlugin.java",
+      "src/runtime/java/net/latrox/reforging/harvestband/PlantClassifier.java",
+      "src/runtime/java/net/latrox/reforging/harvestband/HarvestBandCompat.java",
+      "src/runtime/java/net/latrox/reforging/harvestband/mixin/HarvestBandItemMixin.java"
+    ],
+    "changedResources": [
+      "src/runtime/resources/META-INF/neoforge.mods.toml",
+      "src/runtime/resources/reforging_harvest_band.mixins.json",
+      "src/runtime/resources/META-INF/reforging/components/reforging-harvest-band-26.1.2-1.0.26/META-INF/NOTICE-ReForging.txt",
+      "src/runtime/resources/META-INF/reforging/components/reforging-harvest-band-26.1.2-1.0.26/META-INF/licenses/LatroX-MIT.txt"
+    ],
+    "compiledClasses": {
+      "early": {
+        "net/latrox/reforging/oritechsplicer/AppliedOritechSplicerProvider$Processor.class": "b0e8e40a645666ba8f7c2a754b6aa6f371d7b1aa054957478fffad69d47b5ce9",
+        "net/latrox/reforging/oritechsplicer/AppliedOritechSplicerProvider.class": "c5bb6a8041031f5f1ba6cdaeaea93cb11298fa27457a06859a37de3cd6f6cc17"
+      },
+      "runtime": {
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$1RankedBackup.class": "3efab9146e4ab32fcf1717378d0bf5bac4e4eb97597e83ecc9042a51eed155b7",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$ApplyResult.class": "f0781cac7778bbbc6ced6d531fd73e972ee82d83c93c860caa45eab50b0777b7",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$BackupInfo.class": "7d6abed64457ca8412d5a41e7563f2b7c38e3025019aed8974850227bc2ae349",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$BackupMeta.class": "6f90bbf8ea5f72a70902d475a44b29cc8c9153db83455d49609de0931d574b46",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$CategoryPlan.class": "e8f3e7fb2e8db7aa3294bcd5d28cab38f82d956e7d80858602ed91cf16614beb",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$CategorySpec.class": "78a0ed37525f5d5541c4a4d81697362eb55ef9443f0fb8ac3908f4d6862f045a",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$EntryPlan.class": "7709ad8213d3d4a8d1dec4d9ea4ba923499581a725002abd4b97612f3892b34b",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$EntryStatus.class": "3638fd322d27ef6c34fdd333c1004912491d1c24991671ab310b9b9c089a313c",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$KeybindEntry.class": "c0764f2308e4fd944077962ae51df244e8cec3d453ac2b4aaac2824aff3e78a6",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$Manifest.class": "1af9a7c58971c862893c97cbeb3026dce8b232aa75ab7771755b66e614094f3a",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$RestoreResult.class": "a263341013bc5c45cd235ee9953b37eaea52a094aa47cad47cadea85af66609d",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$StartupAction.class": "0346d618094779363ee2b6c2f468ced9b63e8c3d29b348d6e413953f50d9a997",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$StartupDecision.class": "2deda504e4e593bdf6e03af047d0726ca3c2b9b5c52411f818cea55f3ec4aa1b",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$SyncPlan.class": "fe686b21f5fd380891eca7bd47b02cd61534f7cba10233a6990e5068edb755a3",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine$SyncState.class": "4d04e5e79c4aebce545418577b437245279beda0f01a75156a36006b9557c0c1",
+        "net/latrox/reforging/defaultssync/DefaultsSyncEngine.class": "0a676739c6f3c26d9feba1dbb8e3a983bb231edb5ab5c4e4c142d4ec32de8d2d",
+        "net/latrox/reforging/harvestband/HarvestBandCompat$1.class": "64a50b82fb01ca6335c7668c2c4522f1388822376006067df2c45a1cb3f44f3e",
+        "net/latrox/reforging/harvestband/HarvestBandCompat$ForsakenBridge.class": "45f2dfde37db70a51478ef1b3deba025519b6bc5bb227d6945781a9aafe4221a",
+        "net/latrox/reforging/harvestband/HarvestBandCompat$HarvestCounts.class": "c710515e8a4e2170f59c44858eb5031c603eb6b77cbea313d7cd5e6b83278f85",
+        "net/latrox/reforging/harvestband/HarvestBandCompat$ModBridge.class": "d75c3e0d2747878c06ae94be1fbf6f382e27531a2d2c9c3b177bc88d5d5f3ca2",
+        "net/latrox/reforging/harvestband/HarvestBandCompat$QualityFoodBridge.class": "67e18181fadd3db6165c3c14e57cac87a3c4540269d82956f8dcdcd6b032fb56",
+        "net/latrox/reforging/harvestband/HarvestBandCompat$RolledDrops.class": "cf905626f3078fd6fdcf089c758f0827c0b0018e37c55ff9f900570647942dc3",
+        "net/latrox/reforging/harvestband/HarvestBandCompat.class": "0b5f0e6bdedbe7a0cb96a682b6ecd5fcdd36f33f0555c3d9229c7d6a1cefa480",
+        "net/latrox/reforging/harvestband/HarvestBandCompatMod.class": "d79983426722aaf7bb264a1f2d71b9930bfa6307397bb238eed08cc3100cde1e",
+        "net/latrox/reforging/harvestband/HarvestBandMixinPlugin.class": "0bd551f5393747cfda4aa3aa8262149f2f7829e78ed2700b29cf956357512e7e",
+        "net/latrox/reforging/harvestband/PlantClassifier$1.class": "7127548de9904a5bf18a0a05fcf05054c9ec913ef68282ff795b5a1bf8ccbf87",
+        "net/latrox/reforging/harvestband/PlantClassifier$2.class": "1010b3b6cd70732e533a391bb4bad5c7d0796269c78d594c6d94e5ec54facac8",
+        "net/latrox/reforging/harvestband/PlantClassifier$BandMode.class": "cbd92385ab2db63a4db83e73009769125db53d33b89c94829707b74fb9adf73e",
+        "net/latrox/reforging/harvestband/PlantClassifier$PlantKind.class": "cdbe92bcc5d91d965eccd99d791d34e5281fb9d33eba308a6c072c336d8ea3e1",
+        "net/latrox/reforging/harvestband/PlantClassifier.class": "a5acdec95db7b9576db7e6380562358102000c5acd9c2a41c5d761397c3a3081",
+        "net/latrox/reforging/harvestband/mixin/HarvestBandItemMixin.class": "f38382a2667c0f1110838e6afad0b60f25bbfd34479e0eaf878b979e0cd5ce3e",
+        "net/latrox/reforging/oritechsplicer/AppliedOritechSplicerCompat$DeferredDrop.class": "ab5095b26e34337162b9ce76e7ea1a7a44e00eb6255bcb1ac8961a2d0d8c28fe",
+        "net/latrox/reforging/oritechsplicer/AppliedOritechSplicerCompat$Operation.class": "a75704e55cc6eea5b647db88344a415714466159bdd36ef745bda987e34d3679",
+        "net/latrox/reforging/oritechsplicer/AppliedOritechSplicerCompat.class": "858efc15b1def514db000223788f471f61f4e848b994e31f643c9b66a70bf4df"
+      }
+    },
+    "originalModArchivesModified": false,
+    "questEditorLockChanged": false,
+    "runtimeChanges": [
+      "META-INF/neoforge.mods.toml",
+      "META-INF/reforging/components/reforging-harvest-band-26.1.2-1.0.26/META-INF/NOTICE-ReForging.txt",
+      "META-INF/reforging/components/reforging-harvest-band-26.1.2-1.0.26/META-INF/licenses/LatroX-MIT.txt",
+      "net/latrox/reforging/defaultssync/DefaultsSyncEngine.class",
+      "net/latrox/reforging/harvestband/HarvestBandCompat$1.class",
+      "net/latrox/reforging/harvestband/HarvestBandCompat$ForsakenBridge.class",
+      "net/latrox/reforging/harvestband/HarvestBandCompat$HarvestCounts.class",
+      "net/latrox/reforging/harvestband/HarvestBandCompat$ModBridge.class",
+      "net/latrox/reforging/harvestband/HarvestBandCompat$QualityFoodBridge.class",
+      "net/latrox/reforging/harvestband/HarvestBandCompat$RolledDrops.class",
+      "net/latrox/reforging/harvestband/HarvestBandCompat.class",
+      "net/latrox/reforging/harvestband/HarvestBandCompatMod.class",
+      "net/latrox/reforging/harvestband/HarvestBandMixinPlugin.class",
+      "net/latrox/reforging/harvestband/PlantClassifier$1.class",
+      "net/latrox/reforging/harvestband/PlantClassifier$2.class",
+      "net/latrox/reforging/harvestband/PlantClassifier$BandMode.class",
+      "net/latrox/reforging/harvestband/PlantClassifier$PlantKind.class",
+      "net/latrox/reforging/harvestband/PlantClassifier.class",
+      "net/latrox/reforging/harvestband/mixin/HarvestBandItemMixin.class",
+      "net/latrox/reforging/oritechsplicer/AppliedOritechSplicerCompat.class",
+      "reforging_harvest_band.mixins.json"
+    ],
+    "validation": "Offline JDK 25 bytecode, structural guard, Applied Oritech 1.0.9 splicer, and cross-mod contract verification complete."
+  },
+  "compatibilityRevision127": {
+    "baseBinarySha256": "de744894689939508c704a3b722153f82abbfc90c13dc0c8130b9ad4029da769",
+    "baseSourcesSha256": "48dfba50bd13f99a622efa55139ee48b559d2f703debef32322ec9a824d5d3ae",
+    "changedSources": [],
+    "changedResources": [
+      "src/runtime/resources/META-INF/neoforge.mods.toml"
+    ],
+    "compiledClasses": {
+      "early": {},
+      "runtime": {}
+    },
+    "originalModArchivesModified": false,
+    "questEditorLockChanged": false,
+    "runtimeChanges": [
+      "META-INF/neoforge.mods.toml"
+    ],
+    "validation": "Offline JDK 25 bytecode, structural guard, Oritech 2.0.0-exp16 hash-match, and Maven VersionRange verification complete."
+  },
+  "compatibilityRevision128": {
+    "baseBinarySha256": "42d511a7d0b0b2e4aca8af50cfe6e27013088e264caac98a02bd9875d2eff65c",
+    "baseSourcesSha256": "900720b28bbbce47fe777cb44315e46d2d6779833eab636715bb576b61b61bbe",
+    "changedSources": [
+      "src/early/java/net/latrox/reforging/supplementaries/ShulkerShellCompatProvider.java"
+    ],
+    "changedResources": [
+      "src/early/resources/META-INF/services/net.neoforged.neoforgespi.transformation.ClassProcessorProvider",
+      "src/early/resources/META-INF/MANIFEST.MF",
+      "src/early/resources/META-INF/NOTICE-ReForging-1.0.28.txt"
+    ],
+    "compiledClasses": {
+      "early": {
+        "net/latrox/reforging/supplementaries/ShulkerShellCompatProvider$Processor.class": "a7bc5d5b3a8d03f99b962000d7cfca052c84b4aaaba579b288567feb715c8537",
+        "net/latrox/reforging/supplementaries/ShulkerShellCompatProvider.class": "ba89b66c467307beb295d18cb3e8d65e2e8f38254d60229e2aa88add5d2f82b8"
+      },
+      "runtime": {}
+    },
+    "originalModArchivesModified": false,
+    "questEditorLockChanged": false,
+    "runtimeChanges": [],
+    "validation": "Offline JDK 25 ASM structural verify + BasicVerifier + negative fail-closed check against Supplementaries ShulkerShellItem; live gameplay QA pending."
+  },
+  "compatibilityRevision129": {
+    "baseBinarySha256": "14ef9217d2fcd09fdc828225315e508324b974293d71a8f0502622a96b2312f0",
+    "baseSourcesSha256": "f2cad1bb334580784102b2f66579b86f5d68e8d69e702cf1d5ac21f3f22d7779",
+    "changedSources": [
+      "src/early/java/net/latrox/reforging/ae2curios/Ae2CuriosCompatProvider.java"
+    ],
+    "changedResources": [
+      "src/early/resources/META-INF/services/net.neoforged.neoforgespi.transformation.ClassProcessorProvider",
+      "src/early/resources/META-INF/jarjar/metadata.json",
+      "src/early/resources/META-INF/MANIFEST.MF",
+      "src/early/resources/META-INF/NOTICE-ReForging-1.0.29.txt",
+      "src/runtime/resources/META-INF/neoforge.mods.toml"
+    ],
+    "compiledClasses": {
+      "early": {
+        "net/latrox/reforging/ae2curios/Ae2CuriosCompatProvider$Processor.class": "15e52d8cc87dfd6ad3de67fa6de2dc05b9900d885be679d2ba70aae87e49bb76",
+        "net/latrox/reforging/ae2curios/Ae2CuriosCompatProvider.class": "d1e357a68e00f7f7d1863193aec9972711628ca842554f7cfdfa9e87e8040538"
+      },
+      "runtime": {}
+    },
+    "originalModArchivesModified": false,
+    "questEditorLockChanged": false,
+    "runtimeChanges": [
+      "META-INF/neoforge.mods.toml"
+    ],
+    "validation": "Offline JDK 25 ASM BasicVerifier + Maven VersionRange + contract checks against AE2 26.1.15-beta, Kiwi 26.0.22+neoforge, and wd's Selling Bin 2.0-NEOFORGE-26.1.2; live gameplay QA pending."
+  },
+  "compatibilityRevision130": {
+    "baseBinarySha256": "cd05aebc5d55d32d9867deb48d9b1dc1f34b338a934db62a2b87dc62c95181d6",
+    "baseSourcesSha256": "3f3f2ecbd0ac2ec85c50295091255dda65a03f6d638ae79adaa7a9c5021db552",
+    "changedSources": [
+      "src/runtime/java/net/latrox/reforging/pipez/PipeCompat.java",
+      "src/runtime/java/net/latrox/reforging/pipez/ChemicalBridge.java",
+      "src/runtime/java/net/latrox/reforging/pipez/ChemicalTargets.java",
+      "src/runtime/java/net/latrox/reforging/pipez/ChemicalView.java",
+      "src/runtime/java/net/latrox/reforging/pipez/mixin/PipeMixinPlugin.java",
+      "src/runtime/java/net/latrox/reforging/pipez/mixin/PipeCapabilityIds.java",
+      "src/runtime/java/net/latrox/reforging/pipez/mixin/ChemicalDistribution.java",
+      "src/runtime/java/net/latrox/reforging/pipez/mixin/ChemicalFilterTag.java",
+      "src/runtime/java/net/latrox/reforging/pipez/mixin/ChemicalPipeConnection.java",
+      "src/runtime/java/net/latrox/reforging/pipez/mixin/StoredTargetFields.java",
+      "src/runtime/java/net/latrox/reforging/pipez/mixin/StoredChemicalFilters.java",
+      "src/runtime/java/net/latrox/reforging/pipez/mixin/ChemicalFilterStack.java",
+      "src/runtime/java/net/latrox/reforging/pipez/mixin/ChemicalFilterScreen.java",
+      "src/runtime/java/net/latrox/reforging/jemiextras/JemiExtrasSupport.java",
+      "src/runtime/java/net/latrox/reforging/jemiextras/mixin/JemiExtrasMixinPlugin.java",
+      "src/runtime/java/net/latrox/reforging/jemiextras/mixin/JemiExtrasCompat.java",
+      "src/runtime/java/net/latrox/reforging/jemiextras/mixin/JemiScrollGridCompat.java",
+      "src/runtime/java/net/latrox/reforging/jemiextras/mixin/JemiTextCompat.java",
+      "src/runtime/java/net/latrox/reforging/resourcecompat/ReforgingResourceCompat.java",
+      "src/runtime/java/net/latrox/reforging/resourcecompat/ShearRepairs.java",
+      "src/runtime/java/net/latrox/reforging/resourcecompat/FtbicRefiningCompat.java",
+      "src/runtime/java/net/latrox/reforging/resourcecompat/BattlefieldDisplayDrops.java",
+      "src/runtime/java/net/latrox/reforging/resourcecompat/ReSourceCanonicalBridge.java",
+      "src/runtime/java/net/latrox/reforging/resourcecompat/mixin/ResourceCompatMixinPlugin.java",
+      "src/runtime/java/net/latrox/reforging/resourcecompat/mixin/SawmillSawdustOutput.java",
+      "src/runtime/java/net/latrox/reforging/resourcecompat/mixin/BattlefieldLootDrops.java",
+      "src/runtime/java/net/latrox/reforging/resourcecompat/mixin/RefiningPickupMixin.java",
+      "src/runtime/java/net/latrox/reforging/resourcecompat/mixin/JeiAlembicSilver.java"
+    ],
+    "changedResources": [
+      "src/early/resources/META-INF/jarjar/metadata.json",
+      "src/early/resources/META-INF/MANIFEST.MF",
+      "src/early/resources/META-INF/NOTICE-ReForging-1.0.30.txt",
+      "src/runtime/resources/META-INF/neoforge.mods.toml",
+      "src/runtime/resources/reforging_pipez.mixins.json",
+      "src/runtime/resources/reforging_jemi_extras.mixins.json",
+      "src/runtime/resources/reforging_resource_compat.mixins.json",
+      "src/runtime/resources/META-INF/reforging/components/reforging-pipez-compat-26.1.2-1.0.30/META-INF/NOTICE-ReForging.txt",
+      "src/runtime/resources/META-INF/reforging/components/reforging-pipez-compat-26.1.2-1.0.30/META-INF/licenses/LatroX-MIT.txt",
+      "src/runtime/resources/META-INF/reforging/components/reforging-resource-compat-26.1.2-1.0.30/META-INF/NOTICE-ReForging.txt",
+      "src/runtime/resources/META-INF/reforging/components/reforging-resource-compat-26.1.2-1.0.30/META-INF/licenses/LatroX-MIT.txt"
+    ],
+    "compiledClasses": {
+      "early": {},
+      "runtime": {
+        "net/latrox/reforging/jemiextras/JemiExtrasSupport$DrawableAdapter.class": "d0fbead2d3c7f0a390731653f6c2a60e0d0c99e3d8ad4e22a0c8b02f1392f336",
+        "net/latrox/reforging/jemiextras/JemiExtrasSupport$TooltipCarrier.class": "4b3247dcd551ce715f61521457f1c398e109181f9fb2799f9462d7abaf89e751",
+        "net/latrox/reforging/jemiextras/JemiExtrasSupport.class": "f273dbe0d84381364f5349d8239395efed5d7c10f0612d713f1107e500159d4c",
+        "net/latrox/reforging/jemiextras/mixin/JemiExtrasCompat.class": "f3c631db51e59ee9362b34e53ebc0433cc9cf907bda12e06125d658d47ff48be",
+        "net/latrox/reforging/jemiextras/mixin/JemiExtrasMixinPlugin.class": "8e80cd4b5ca77014a82f19f81f8c07bc2a1aaf2747e3935b8cccc016b83af536",
+        "net/latrox/reforging/jemiextras/mixin/JemiScrollGridCompat.class": "a6a22805c68fabacf89c82d7c56d72f593096e71e7aabffb922fb49d22ce3b3b",
+        "net/latrox/reforging/jemiextras/mixin/JemiTextCompat.class": "d8ffa5facd395ef218b3321eda481d96c772f748e606dcd4e21c5210b448fa79",
+        "net/latrox/reforging/pipez/ChemicalBridge.class": "ce1f4f687bc8c24dc248b07b6232d56fa391b68ce56ff07c326fd494e69a8478",
+        "net/latrox/reforging/pipez/ChemicalTargets$1.class": "22f44d071f00a995a7039e2b15bb82ecd9997fbf9eddee4c0241234a08df788a",
+        "net/latrox/reforging/pipez/ChemicalTargets.class": "c69cef3b839b4d3febec7f1897021bcbbbfed63fa9aafaf1cf2ce2f1e5f2a900",
+        "net/latrox/reforging/pipez/ChemicalView.class": "9ed25f94e77be1e6b8aa76a7e670fb5e1fd08e8675b15b7922459e665cccaa6b",
+        "net/latrox/reforging/pipez/PipeCompat.class": "b4ce01b4f36bd472ec8eac8114a537b0838dafd09a70f191d5fba2ee0e2cb015",
+        "net/latrox/reforging/pipez/mixin/ChemicalDistribution.class": "c7df1ea9b41529ed41fb41b64148b10a366a962ce09c7bb760220ca6543f5dd6",
+        "net/latrox/reforging/pipez/mixin/ChemicalFilterScreen.class": "1d94289ff9011df36a6f8c3ea585ddd061009114eb09e587b6ebd226dac5627b",
+        "net/latrox/reforging/pipez/mixin/ChemicalFilterStack.class": "824e6c92dc2f1b0ba8a6627080d11063da4848c8fbbde4b13be6f8b779d484e3",
+        "net/latrox/reforging/pipez/mixin/ChemicalFilterTag.class": "d5720382d24687526bcd697ccf20f5ec525b8114eb3897652a52b86680d53a62",
+        "net/latrox/reforging/pipez/mixin/ChemicalPipeConnection.class": "33d8c4f51bd04d0ee08b608caeca297eeb85ede7e1b23a5fe99beb64d4a01c72",
+        "net/latrox/reforging/pipez/mixin/PipeCapabilityIds.class": "a7e58df3c7df51ba30edf8e9877ed6c2d699f0ae7f783e5a2dbc1f84822335f4",
+        "net/latrox/reforging/pipez/mixin/PipeMixinPlugin.class": "c8c207587f6a734d641a3a05b3ba4d6688065add4babd8a32bf4825e55661568",
+        "net/latrox/reforging/pipez/mixin/StoredChemicalFilters.class": "d804a84cee44eab8014b2d21d39c922f61440b02f5668a33ad56fe7b4510706e",
+        "net/latrox/reforging/pipez/mixin/StoredTargetFields.class": "c71d577324e4630b0257a29d218e89ca2e0d3fd00e2c702388069ff77322715a",
+        "net/latrox/reforging/resourcecompat/BattlefieldDisplayDrops.class": "0ff431db4315aa7e6fc75fc7a7a8e308fe97057fadf5cbcb992a241ce60de886",
+        "net/latrox/reforging/resourcecompat/FtbicRefiningCompat$Rule.class": "3f4a99ebf4c2e68a23a9fe9c00e3afe69e7c39313e91ab11de1111c00a8f3fd2",
+        "net/latrox/reforging/resourcecompat/FtbicRefiningCompat.class": "b3e853643a3569c9c8c663b334831149a32d232c5b99e81f3d91a4fb784729d6",
+        "net/latrox/reforging/resourcecompat/ReSourceCanonicalBridge$Holder.class": "e80a08396570a50ad412d94be9a2620a7535c0070b4422e97ff28037cdc64bec",
+        "net/latrox/reforging/resourcecompat/ReSourceCanonicalBridge.class": "aaaa957a7d0ae0de7ed648b6413a2539cf5b54c3887ed5252d33a2a30b442bec",
+        "net/latrox/reforging/resourcecompat/ReforgingResourceCompat.class": "447b702a4d99ec06d99263324d7097bdd22bc1e2c0904a0a66fada8fd0e0613b",
+        "net/latrox/reforging/resourcecompat/ShearRepairs.class": "c6dfc7c2beb2211ca6237cdde2b706bbcf2e31ee85e558bc09be3b38da894f8c",
+        "net/latrox/reforging/resourcecompat/mixin/BattlefieldLootDrops.class": "1d30b5a827062121695910dafeaddfd3c0306ea441ae1d25f9fd894dcc16dbc2",
+        "net/latrox/reforging/resourcecompat/mixin/JeiAlembicSilver.class": "4c4ea388171ad4211386337417f30fbd31293aaf2865a0c66f65d152d64f1bdb",
+        "net/latrox/reforging/resourcecompat/mixin/RefiningPickupMixin.class": "1a77b61f590e584b701af12317f6f475bdba743980bfa9c6a1aac7fe431ad16a",
+        "net/latrox/reforging/resourcecompat/mixin/ResourceCompatMixinPlugin.class": "ebafb4be9c3de15a4de4d4152f184f0c8142b64840dad2a26d87df9fada67b57",
+        "net/latrox/reforging/resourcecompat/mixin/SawmillSawdustOutput.class": "cfc6108327e194a83a863ffa3d0402d7df5100fab20ce20edb21753e561849da"
+      }
+    },
+    "originalModArchivesModified": false,
+    "questEditorLockChanged": false,
+    "runtimeChanges": [
+      "META-INF/neoforge.mods.toml",
+      "META-INF/reforging/components/reforging-pipez-compat-26.1.2-1.0.30/META-INF/NOTICE-ReForging.txt",
+      "META-INF/reforging/components/reforging-pipez-compat-26.1.2-1.0.30/META-INF/licenses/LatroX-MIT.txt",
+      "META-INF/reforging/components/reforging-resource-compat-26.1.2-1.0.30/META-INF/NOTICE-ReForging.txt",
+      "META-INF/reforging/components/reforging-resource-compat-26.1.2-1.0.30/META-INF/licenses/LatroX-MIT.txt",
+      "net/latrox/reforging/jemiextras/JemiExtrasSupport$DrawableAdapter.class",
+      "net/latrox/reforging/jemiextras/JemiExtrasSupport$TooltipCarrier.class",
+      "net/latrox/reforging/jemiextras/JemiExtrasSupport.class",
+      "net/latrox/reforging/jemiextras/mixin/JemiExtrasCompat.class",
+      "net/latrox/reforging/jemiextras/mixin/JemiExtrasMixinPlugin.class",
+      "net/latrox/reforging/jemiextras/mixin/JemiScrollGridCompat.class",
+      "net/latrox/reforging/jemiextras/mixin/JemiTextCompat.class",
+      "net/latrox/reforging/pipez/ChemicalBridge.class",
+      "net/latrox/reforging/pipez/ChemicalTargets$1.class",
+      "net/latrox/reforging/pipez/ChemicalTargets.class",
+      "net/latrox/reforging/pipez/ChemicalView.class",
+      "net/latrox/reforging/pipez/PipeCompat.class",
+      "net/latrox/reforging/pipez/mixin/ChemicalDistribution.class",
+      "net/latrox/reforging/pipez/mixin/ChemicalFilterScreen.class",
+      "net/latrox/reforging/pipez/mixin/ChemicalFilterStack.class",
+      "net/latrox/reforging/pipez/mixin/ChemicalFilterTag.class",
+      "net/latrox/reforging/pipez/mixin/ChemicalPipeConnection.class",
+      "net/latrox/reforging/pipez/mixin/PipeCapabilityIds.class",
+      "net/latrox/reforging/pipez/mixin/PipeMixinPlugin.class",
+      "net/latrox/reforging/pipez/mixin/StoredChemicalFilters.class",
+      "net/latrox/reforging/pipez/mixin/StoredTargetFields.class",
+      "net/latrox/reforging/resourcecompat/BattlefieldDisplayDrops.class",
+      "net/latrox/reforging/resourcecompat/FtbicRefiningCompat$Rule.class",
+      "net/latrox/reforging/resourcecompat/FtbicRefiningCompat.class",
+      "net/latrox/reforging/resourcecompat/ReSourceCanonicalBridge$Holder.class",
+      "net/latrox/reforging/resourcecompat/ReSourceCanonicalBridge.class",
+      "net/latrox/reforging/resourcecompat/ReforgingResourceCompat.class",
+      "net/latrox/reforging/resourcecompat/ShearRepairs.class",
+      "net/latrox/reforging/resourcecompat/mixin/BattlefieldLootDrops.class",
+      "net/latrox/reforging/resourcecompat/mixin/JeiAlembicSilver.class",
+      "net/latrox/reforging/resourcecompat/mixin/RefiningPickupMixin.class",
+      "net/latrox/reforging/resourcecompat/mixin/ResourceCompatMixinPlugin.class",
+      "net/latrox/reforging/resourcecompat/mixin/SawmillSawdustOutput.class",
+      "reforging_jemi_extras.mixins.json",
+      "reforging_pipez.mixins.json",
+      "reforging_resource_compat.mixins.json"
+    ],
+    "validation": "Offline JDK 25 ASM target/guard checks, Maven VersionRange checks, Oritech 2.0.0-exp17 hash verification, Pipez-Mekanism/PF-EMI/JEI/EnergizedPower/Occultism/HexTale/FTBiC/ReSourceApi contract tests, and Companion 1.0.29 regression checks complete; live gameplay QA pending."
+  },
+  "compatibilityRevision131": {
+    "baseBinarySha256": "53a66af44a456653399d2bab139ec12ed5fc62b0a56cb36e37afc535c28222b4",
+    "baseSourcesSha256": "106a90cc8775f25bdc4b26f4f4b9832ed2cd9df05c922c364e664111f35700cd",
+    "changedSources": [
+      "src/runtime/java/net/latrox/reforging/animalcompat/AnimalTroughCompat.java",
+      "src/runtime/java/net/latrox/reforging/animalcompat/mixin/AnimalTroughMixinPlugin.java",
+      "src/runtime/java/net/latrox/reforging/animalcompat/mixin/HabitatScannerTroughMixin.java"
+    ],
+    "changedResources": [
+      "src/early/resources/META-INF/jarjar/metadata.json",
+      "src/early/resources/META-INF/MANIFEST.MF",
+      "src/early/resources/META-INF/NOTICE-ReForging-1.0.31.txt",
+      "src/runtime/resources/META-INF/neoforge.mods.toml",
+      "src/runtime/resources/reforging_animal_compat.mixins.json",
+      "src/runtime/resources/META-INF/reforging/components/reforging-animal-compat-26.1.2-1.0.31/META-INF/NOTICE-ReForging.txt",
+      "src/runtime/resources/META-INF/reforging/components/reforging-animal-compat-26.1.2-1.0.31/META-INF/licenses/LatroX-MIT.txt"
+    ],
+    "compiledClasses": {
+      "early": {},
+      "runtime": {
+        "net/latrox/reforging/animalcompat/AnimalTroughCompat.class": "0e4dd0248f0c8e625361066d32504add4ab6c8867ad0a7af40bafa5e07dd7cbc",
+        "net/latrox/reforging/animalcompat/mixin/AnimalTroughMixinPlugin.class": "a6a33a6e4ed7af36f8625e7c4fe648f86f602767c08a1860a78921e1a70e2458",
+        "net/latrox/reforging/animalcompat/mixin/HabitatScannerTroughMixin.class": "8c524129933b1307b94f3d6faf412d627ae4dcb1dc4bd0fabe24ef56d0b389cd"
+      }
+    },
+    "originalModArchivesModified": false,
+    "questEditorLockChanged": false,
+    "runtimeChanges": [
+      "META-INF/neoforge.mods.toml",
+      "META-INF/reforging/components/reforging-animal-compat-26.1.2-1.0.31/META-INF/NOTICE-ReForging.txt",
+      "META-INF/reforging/components/reforging-animal-compat-26.1.2-1.0.31/META-INF/licenses/LatroX-MIT.txt",
+      "net/latrox/reforging/animalcompat/AnimalTroughCompat.class",
+      "net/latrox/reforging/animalcompat/mixin/AnimalTroughMixinPlugin.class",
+      "net/latrox/reforging/animalcompat/mixin/HabitatScannerTroughMixin.class",
+      "reforging_animal_compat.mixins.json"
+    ],
+    "validation": "Offline JDK 25 ASM signature & logic checks complete; live gameplay QA pending."
+  },
+  "compatibilityRevision132": {
+    "baseBinarySha256": "ffcd7ff62368adbb0a2c82b1c6b71869250623e29c0282560566d1570fb0f6f4",
+    "baseSourcesSha256": "049200a1051eb3a5364ed39dd035848dad24eb75da25f4fbbaa82a60e4208569",
+    "changedSources": [
+      "src/runtime/java/net/latrox/reforging/conditions/NativeConditions.java",
+      "src/runtime/java/net/latrox/reforging/snapshots/ChunkSnapshots.java",
+      "src/runtime/java/net/latrox/reforging/snapshots/TicketSnapshot.java"
+    ],
+    "changedResources": [
+      "src/early/resources/META-INF/jarjar/metadata.json",
+      "src/early/resources/META-INF/MANIFEST.MF",
+      "src/early/resources/META-INF/NOTICE-ReForging-1.0.32.txt",
+      "src/runtime/resources/META-INF/neoforge.mods.toml",
+      "src/runtime/resources/META-INF/reforging/components/reforging-chunk-snapshots-26.1.2-1.0.32/META-INF/NOTICE-ReForging.txt",
+      "src/runtime/resources/META-INF/reforging/components/reforging-chunk-snapshots-26.1.2-1.0.32/META-INF/licenses/LatroX-MIT.txt",
+      "src/runtime/resources/META-INF/reforging/components/reforging-native-conditions-26.1.2-1.0.32/META-INF/NOTICE-ReForging.txt",
+      "src/runtime/resources/META-INF/reforging/components/reforging-native-conditions-26.1.2-1.0.32/META-INF/licenses/LatroX-MIT.txt"
+    ],
+    "compiledClasses": {
+      "early": {},
+      "runtime": {
+        "net/latrox/reforging/conditions/NativeConditions.class": "b6b29a8d97e703a66e9a823ef7897c4c9d4e2853c55185aca95d7219c327d515",
+        "net/latrox/reforging/snapshots/ChunkSnapshots$Bridge.class": "10ca7e8ea34637b13343f328d080f9f4cdfb2b175f8efd05877fbaeff8c22c5f",
+        "net/latrox/reforging/snapshots/ChunkSnapshots.class": "3a76dd2594d7f1dcfff35a0b5a363b9d5f0567edc62afd6471f7739530a2029f",
+        "net/latrox/reforging/snapshots/TicketSnapshot.class": "9d3c2b9a4e15d8babbddc87e0de33c822ffda0ffa47167457498a1d5ed1f3c6e"
+      }
+    },
+    "originalModArchivesModified": false,
+    "questEditorLockChanged": false,
+    "runtimeChanges": [
+      "META-INF/neoforge.mods.toml",
+      "META-INF/reforging/components/reforging-chunk-snapshots-26.1.2-1.0.32/META-INF/NOTICE-ReForging.txt",
+      "META-INF/reforging/components/reforging-chunk-snapshots-26.1.2-1.0.32/META-INF/licenses/LatroX-MIT.txt",
+      "META-INF/reforging/components/reforging-native-conditions-26.1.2-1.0.32/META-INF/NOTICE-ReForging.txt",
+      "META-INF/reforging/components/reforging-native-conditions-26.1.2-1.0.32/META-INF/licenses/LatroX-MIT.txt",
+      "net/latrox/reforging/conditions/NativeConditions.class",
+      "net/latrox/reforging/snapshots/ChunkSnapshots$Bridge.class",
+      "net/latrox/reforging/snapshots/ChunkSnapshots.class",
+      "net/latrox/reforging/snapshots/TicketSnapshot.class"
+    ],
+    "validation": "Run Compat132OfflineTest and ChunkSnapshotsTest against the pack inputs before release."
+  }
+}

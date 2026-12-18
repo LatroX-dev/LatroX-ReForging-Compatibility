@@ -1,0 +1,2 @@
+LatroX ReForging Compatibility: private candidate 1.0.0
+This one distribution file contains only the reviewed pack compatibility code and its own runtime module. Original mods remain separate unchanged downloads. Every component license and notice is preserved under META-INF/reforging/components, in its corresponding early or embedded runtime module. The optional Stoneholm repair asset and derived Quality Food/Sushi adaptations retain their MIT attribution. This candidate is not published or platform-approved.

@@ -1,0 +1,5 @@
+Own MIT-licensed compatibility update:
+1. Adds early ClassProcessor (net.latrox.reforging.ae2curios.Ae2CuriosCompatProvider) restoring the public static CuriosIntegration.ITEM_HANDLER EntityCapability reference in memory on AE2 26.1.15+ while keeping AE2's live-stack CuriosAccess API intact, preventing NoSuchFieldError in AE2 addons such as AE2 WCWT 0.0.2.
+2. Extends the reforging_fruitful_compat dependency versionRange on kiwi in META-INF/neoforge.mods.toml from [26.0.21+neoforge] to [26.0.21+neoforge,26.1) after confirming binary compatibility with Kiwi 26.0.22+neoforge.
+3. Extends the reforging_selling_quality dependency versionRange on selling_bin in META-INF/neoforge.mods.toml from [1.6-NEOFORGE-26.1.2] to [1.6-NEOFORGE-26.1.2,2.1) after confirming SBProcessors and AbstractProcessor compatibility with wd's Selling Bin 2.0-NEOFORGE-26.1.2.
+Original third-party archives remain unchanged.

@@ -1,0 +1,1 @@
+Independent exact-version in-memory API guards. No upstream implementation classes are bundled. FTB XMod Compat original remains unchanged; the optional FTB Quests plugin is skipped only when FTB Quests is absent.

@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "compatibilityLevel": "JAVA_25",
+  "package": "net.latrox.reforging.harvestband.mixin",
+  "plugin": "net.latrox.reforging.harvestband.HarvestBandMixinPlugin",
+  "mixins": ["HarvestBandItemMixin"],
+  "injectors": {"defaultRequire": 1}
+}

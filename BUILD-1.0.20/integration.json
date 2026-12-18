@@ -1,0 +1,11 @@
+{
+  "version": "1.0.20",
+  "baseVersion": "1.0.19",
+  "baseBinarySha256": "611527defe210e57f0cca2ba41fcda36f37edb677e907111b6625f437dfbc562",
+  "baseSourcesSha256": "7f8246f779d380f1535e328a85c85eb10755efdaeb5c67a574d9d4f581a03883",
+  "reviewedChanges": [
+    "LAN guest Xaero map/waypoint persistence: accepts all valid unicast remote peers from cooperating integrated hosts (fixing mcwifipnp/public IP/VPN/Direct Connect/Server List LAN joins), prevents unrelated nativeRoot manual settings or stray spawn-based mw files from ejecting UUID-owned stable roots, scans all dimensions (not only Overworld), and parses omitted-Y (~) waypoints.",
+    "Traveler's Backpack 11.2.10 + Curios 15.0.0 compatibility: restores Shift+Right-Click ground placement and pickup with Curios back-slot integration enabled, exposes SleepingBagButton directly in BackpackScreen, guards client owner resolution, improves server-side quick sleeping bag placement/direction search/container ordering/failure cleanup, and uses getSleepingPos() during wake-up cleanup. All bytecode hooks are exact-SHA-256 guarded; upstream archives remain untouched.",
+    "PF-EMI (EMI - Port Forward) 2.0.0+26.1.2 compatibility (CurseForge 1654612 / 9587229): adds reviewed class hashes across all 5 early EMI ClassProcessorProviders and NativeRecipeClassGuard, validates PF-EMI's 4-write ReloadWorker status pattern alongside SEMI's 2-write pattern, and bridges EmiLifecycleCoordinator and MachineRecipeViews via lazy MethodHandles to EmiPort (PF-EMI) with ProxyRecipeManager fallback (SEMI)."
+  ]
+}

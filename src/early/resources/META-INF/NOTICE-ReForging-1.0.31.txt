@@ -1,0 +1,3 @@
+ReForging Companion 1.0.31 changes over 1.0.30:
+1. Adds optional guarded runtime component reforging_animal_compat (reforging_animal_compat.mixins.json) bridging Animal Weights HabitatScanner trough grazing detection and multi-slot food consumption to Smart Feeding Troughs (smartfeedingtroughs:smart_trough) alongside upstream animal_feeding_trough:feeding_trough.
+Original third-party archives remain unchanged.

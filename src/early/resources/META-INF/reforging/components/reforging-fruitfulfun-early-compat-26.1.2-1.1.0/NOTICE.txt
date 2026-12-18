@@ -1,0 +1,1 @@
+Independent ReForging API adaptation. Requires unchanged original Fruitful Fun, Kiwi and Farmers Delight. No original upstream Java implementation or assets are distributed in this helper. The upstream cooking method is retained in its original mod and adapted only in memory at load time. Public platform approval remains separate.

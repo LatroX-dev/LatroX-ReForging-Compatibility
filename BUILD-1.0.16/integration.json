@@ -1,0 +1,76 @@
+{
+  "version": "1.0.16",
+  "baseline": {
+    "version": "1.0.15",
+    "binarySha256": "fa6e5c15a1c39723bd096570e94cdb4e8ff9d01f10a638231a28395653b0f9b2",
+    "sourcesSha256": "9046b596c2ec144a54587effdcb57abf5427f262c86a4515f1a1dc777d719bfe"
+  },
+  "updates": [
+    {
+      "mod": "JAOPCA",
+      "version": "6.0.3.4",
+      "manifest": "kubejs.plugins.txt",
+      "sha256": "728f94da66299ec0e9c4ff4babd71454b1b46358562414988f7ca6cc92019050",
+      "decision": "Independently reviewed version with identical stale manifest and absent bridge class; preserve native bridge precedence."
+    },
+    {
+      "mod": "Ember's Questing",
+      "version": "1.9.0",
+      "classes": [
+        {
+          "class": "dev/tysontheember/embersquesting/reward/MoneyReward",
+          "sha256": "670871e366257fd181fb8e14d710614a6d7e7c4e64a213c1e2df4c558fad9740"
+        },
+        {
+          "class": "dev/tysontheember/embersquesting/quest/tasks/MoneyTask",
+          "sha256": "f3b1d5b55ff6aefde5b29b6270f2f6816b5e4b124fc3fca4b03c9e928fb8d895"
+        },
+        {
+          "class": "dev/tysontheember/embersquesting/quest/Money",
+          "sha256": "c5863da8508ed55f87473bc983758d6164ff0b13d33b11024bca2da1205e99f9"
+        },
+        {
+          "class": "dev/tysontheember/embersquesting/client/ui/QuestScreen",
+          "sha256": "5f489e2f8105afc4141f5de8d7441bbf09fea8cb0389ed3cf231ba1a966f35ec"
+        }
+      ],
+      "decision": "Target icon, prefix-font, and main-book wallet header instructions verified unchanged in 1.9.0; add exact class hashes while keeping fail-closed verification."
+    },
+    {
+      "mod": "Applied Oritech / Oritech",
+      "version": "1.0.7fix+26.1.2 / 2.0.0-exp13",
+      "classes": [
+        {
+          "class": "com/java/beipuo/applied_oritech/mixin/AddonSplicerBlockEntityMixin",
+          "sha256": "26771c178038e25e041d4ae705957f1cebcf9f698c1e067ab134a5b3acb304d7"
+        },
+        {
+          "class": "com/java/beipuo/applied_oritech/mixin/MachineAddonSplicerOperationMixin",
+          "sha256": "857a3c374ec46ecabda9e05ff9f075001be62ea0d37072b63de092823a922807"
+        }
+      ],
+      "decision": "Verify native SplicerOperation consumption redirect and MEAddonBlockEntity drop mixin with NO_REWRITE, and skip registering Companion's priority-1 SplicerBehaviors wrapper when the reviewed 11-class native set matches so ME addons drop exactly once. Legacy 1.0.7 remains supported."
+    },
+    {
+      "mod": "Replication AE2 Bridge",
+      "version": "3.2.0.2.3",
+      "class": "net/unfamily/repae2bridge/client/ModClientSetup",
+      "sha256": "3e0271c78e5fbac721e02d850c95185309a6775e3170d1698a760411bf846581",
+      "decision": "Verify native StorageCellModels.models().containsKey(item) idempotency guard and standalone reload registration; return NO_REWRITE while preserving legacy 3.2.0.2.1 rewrite."
+    },
+    {
+      "mod": "Architectury / Occultism / Titanium",
+      "version": "20.1.18 / 1.265.0 / 4.0.17",
+      "dependencyRanges": {
+        "architectury": "[20.1.17,20.2)",
+        "occultism": "[1.259.0,1.266)",
+        "titanium": "[4.0.16,4.1)"
+      },
+      "decision": "All Companion-referenced classes (including Occultism's six native Battlefield synchronization classes) verified byte-identical; widen compatible minor/patch ranges while preserving API boundaries and runtime guards."
+    }
+  ],
+  "testsRun": false,
+  "gameLaunched": false,
+  "profilesModified": false,
+  "runtimeAcceptance": "PENDING_CURRENT_BATCH_FINALIZATION"
+}

@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.latrox.reforging.materialemi.mixin",
+  "plugin": "net.latrox.reforging.materialemi.mixin.MaterialMixinPlugin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["MaterialRecipeApiMixin", "CookingRecipeAccessor"],
+  "injectors": {"defaultRequire": 1}
+}

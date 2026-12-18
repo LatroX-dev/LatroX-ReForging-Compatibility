@@ -1,0 +1,1 @@
+Own ReForging distribution guard: the reviewed JEI Worldgen dataset transform applies on either NeoForge distribution. Every previous viewer target remains limited to CLIENT using the native FMLEnvironment distribution. This library contains no redistributed upstream classes or assets. Existing licenses and notices remain applicable.

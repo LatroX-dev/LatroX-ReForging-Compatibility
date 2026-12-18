@@ -1,0 +1,1 @@
+LatroX ReForging Compatibility 1.0.4. Own-code changes: guarded Amendments emissive pipeline integration with Iris, and guarded Lesser Crimson Portal proximity, group limit and reinforcement interval. Original third-party archives and all prior component notices are preserved. Greater portals and unrelated mechanics are unchanged. Own implementation remains MIT licensed.

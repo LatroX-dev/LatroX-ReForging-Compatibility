@@ -1,0 +1,5 @@
+The optional exact-hash Stoneholm fountain replacement is an unmodified original asset from Reggarfgod/Underground-Village (MIT).
+Repository commit:74fa7a47364e505fa08bc83fd2b239bbe0bbc6b2
+Path:neoforge/runs/client/saves/Buildworld 4_0/generated/stoneholm/structures/poi/v4/founten.nbt
+Source:https://github.com/Reggarfgod/Underground-Village/blob/74fa7a47364e505fa08bc83fd2b239bbe0bbc6b2/neoforge/runs/client/saves/Buildworld%204_0/generated/stoneholm/structures/poi/v4/founten.nbt
+See licenses/Stoneholm-MIT.txt. No other third-party templates or classes are bundled.

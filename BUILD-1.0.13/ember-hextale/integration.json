@@ -1,0 +1,38 @@
+{
+  "component": "ember-hextale",
+  "baseCompanionVersion": "1.0.12",
+  "targetCompanionVersion": "1.0.13",
+  "replaceSources": [
+    {
+      "archivePath": "src/early/java/net/latrox/reforging/currency/CurrencyVisualProvider.java",
+      "expectedBaseSha256": "f3b41c1442aaca39fdb5f0d9947c1933659992fd9721d368bacb0e524a39e163",
+      "component": "currency-visuals",
+      "layer": "early",
+      "replaceClasses": [
+        "net/latrox/reforging/currency/CurrencyVisualProvider.class",
+        "net/latrox/reforging/currency/CurrencyVisualProvider$Processor.class"
+      ]
+    }
+  ],
+  "addSources": [
+    {
+      "archivePath": "src/early/java/net/latrox/reforging/hextalerecipes/HextaleRecipeVisibilityProvider.java",
+      "component": "hextale-recipe-visibility",
+      "layer": "early",
+      "addClasses": [
+        "net/latrox/reforging/hextalerecipes/HextaleRecipeVisibilityProvider.class",
+        "net/latrox/reforging/hextalerecipes/HextaleRecipeVisibilityProvider$Processor.class"
+      ]
+    }
+  ],
+  "appendService": {
+    "archivePath": "META-INF/services/net.neoforged.neoforgespi.transformation.ClassProcessorProvider",
+    "provider": "net.latrox.reforging.hextalerecipes.HextaleRecipeVisibilityProvider"
+  },
+  "compile": {
+    "release": 25,
+    "annotationProcessing": false,
+    "debug": false,
+    "classpath": "Same pinned early library classpath as the existing Companion; no new dependency"
+  }
+}

@@ -1,0 +1,8 @@
+# ReForging Companion 1.0.30
+
+Compatibility update over frozen Companion 1.0.29 preparing zero-helper-JAR ReSource Unified 0.9.0 operation and updating Oritech 2.0.0-exp17 compatibility:
+
+1. Extends `reforging_oritech_splicer` dependency `oritech` in `META-INF/neoforge.mods.toml` from `[2.0.0-exp13,2.0.0-exp17)` to `[2.0.0-exp13,2.0.0-exp18)` after verifying all 8 guarded Splicer API/behavior/block-entity classes remain byte-identical in `oritech-2.0.0-exp17.jar`.
+2. Adds optional runtime component `reforging_pipez_compat` (`reforging_pipez.mixins.json`) bridging Pipez `1.2.31+26.1.2` chemical pipes, connections, distribution, and filter UI to Mekanism Version-Locked `2.11` (`10.8.0`) via NeoForge's transfer API.
+3. Adds optional client-only JEMI 29.54 recipe-extras compatibility shims (`reforging_jemi_extras.mixins.json`) supplying missing `IRecipeExtrasBuilder`, `IScrollGridWidget`, and `ITextWidget` methods on PF-EMI `2.0` while auto-skipping if upstream PF-EMI adds them natively.
+4. Adds optional runtime component `reforging_resource_compat` (`reforging_resource_compat.mixins.json`) covering FTBiC `ftbic:refining_material` defaults and stack normalization (72 defaults / 30 native FTBiC refining items), Botania manasteel/elementium shear repair support, Energized Power sawmill canonical sawdust output, HexTale Alembic JEI/EMI canonical silver display, and Occultism Dimensional Battlefield Amethyst Fish Fluxite + live `ReSourceApi#resolveCanonical` display alignment. All bridges are strictly optional-guarded so Companion `1.0.30` operates cleanly both with and without ReSource Unified installed.

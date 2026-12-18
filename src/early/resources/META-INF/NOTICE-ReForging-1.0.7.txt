@@ -1,0 +1,1 @@
+Own MIT-licensed Companion 1.0.7 additions: guarded Regions Unexplored farmland delegation through the native trample event and guarded concrete KubeJS ItemStack self bridges. Original archives remain unchanged.

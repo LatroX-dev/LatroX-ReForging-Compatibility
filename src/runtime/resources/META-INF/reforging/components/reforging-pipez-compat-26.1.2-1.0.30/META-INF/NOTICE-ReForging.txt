@@ -1,0 +1,1 @@
+Independently authored ReForging Pipez-Mekanism chemical compatibility adapter, Copyright (c) 2026 LatroX, MIT. Bridges Pipez 1.2.31+26.1.2 chemical pipes and filter UI to Mekanism Version-Locked 2.11 (10.8.0) via NeoForge's transfer API without modifying any upstream archives. Original Pipez and Mekanism archives retain their own licenses.

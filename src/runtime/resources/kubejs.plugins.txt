@@ -1,0 +1,1 @@
+net.latrox.reforging.pluginbridge.ArchitecturyFluidsPlugin architectury

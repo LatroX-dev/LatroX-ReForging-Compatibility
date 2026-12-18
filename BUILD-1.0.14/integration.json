@@ -1,0 +1,32 @@
+{
+  "baseVersion": "1.0.13",
+  "version": "1.0.14",
+  "sourceOverlays": [
+    {
+      "archivePath": "src/early/java/net/latrox/reforging/hextalerecipes/HextaleRecipeVisibilityProvider.java",
+      "expectedBaseSha256": "49a630b4f9004a9d27017226b21f4aa7237c2958116f22c853cfc90b27a79994",
+      "sha256": "ef69cee642c09bfb4f0142536a4db7f834e9beb1f739c1536ad652db2cab0335"
+    },
+    {
+      "archivePath": "src/early/java/net/latrox/reforging/thaumaddons/ThaumaturgeAddonProvider.java",
+      "expectedBaseSha256": "6961ee6556ae6d4a8a83d98ca9a5aee7e47f2ea0e25a5199fb60b879f90508d0",
+      "sha256": "56b2e196d90c8517d80c76799c14bcf495f89f1307faaf7f10272855725475ea"
+    },
+    {
+      "archivePath": "src/early/java/net/latrox/reforging/viewertransform/ViewerCompatProvider.java",
+      "expectedBaseSha256": "58216a0adbc0ab6989c78f11ed90480294cb60e5cdffd7273b20ec952d22953d",
+      "sha256": "02c35c31db8d16af3368ad76e6f9a42069370b3cbc4c4b5cb6fe4d2913022369"
+    }
+  ],
+  "upstreamFiles": {
+    "Hextale": 9492125,
+    "Applied Thaumaturge": 9497832
+  },
+  "metadataChanges": [],
+  "runtimeClassesChanged": false,
+  "questEditorLockChanged": false,
+  "testsRun": false,
+  "runtimeAcceptance": "PENDING_NATIVE_CANDIDATE2",
+  "revision": "candidate2",
+  "fix": "JER: skip absent entity loot tables while retaining every present table and sheep variant"
+}

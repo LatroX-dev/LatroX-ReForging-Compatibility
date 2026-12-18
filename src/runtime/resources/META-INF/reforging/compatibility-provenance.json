@@ -1,0 +1,28 @@
+{
+  "id": "reforging-selling-quality",
+  "version": "1.0.0",
+  "upstreamCommit": "83c83581a6f56f3368a899b56a557094b5789e28",
+  "upstreamSourceUrl": "https://github.com/wdiscute/Selling-Bin/blob/83c83581a6f56f3368a899b56a557094b5789e28/src/main/java/com/wdiscute/sellingbin/processors/QualityFoodsProcessor.java",
+  "sourceSha256": "ffda7e933b431ad9188cc8705b39798741aebb25f39f2c3175d3dd2cbc84a884",
+  "license": "MIT",
+  "sellingBinSha256": "290fa6210f0735dbabffeb947e1fe894fa2a66ca8245e690dc3710a7ba928c78",
+  "qualityFoodSha256": "cde1ab46a6288b18da7b149a254038f009b58c0b84a4331037e7af8e1b9fc9cf",
+  "changes": [
+    "Standalone compat mod; original Selling Bin and Starcatcher JARs remain unmodified",
+    "ResourceLocation renamed Identifier",
+    "Current Quality.type() identifier replaces old getType().getKey().location()",
+    "Register original selling_bin:quality_foods_processor using SBProcessors.register and its reserved holder"
+  ],
+  "retainedBehavior": "No-quality or unmapped-quality adds0; configured quality adds floor(currentValue * multiplier)-currentValue, exactly as upstream.",
+  "defaultMultipliers": {
+    "quality_food:iron": 1.25,
+    "quality_food:gold": 1.5,
+    "quality_food:diamond": 2.0
+  },
+  "doesNotImplement": [
+    "Vinery wine_age_processor (Vinery is absent)",
+    "Brewery beer_quality_processor (Brewery is absent)"
+  ],
+  "runtimeValidated": false,
+  "targetMutated": false
+}

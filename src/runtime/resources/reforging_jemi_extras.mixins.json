@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.latrox.reforging.jemiextras.mixin",
+  "plugin": "net.latrox.reforging.jemiextras.mixin.JemiExtrasMixinPlugin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "JemiExtrasCompat",
+    "JemiScrollGridCompat",
+    "JemiTextCompat"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

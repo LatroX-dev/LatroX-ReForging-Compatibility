@@ -1,0 +1,3 @@
+Own MIT-licensed compatibility update:
+1. Admits the independently reviewed Ember's Questing 1.11.0 QuestScreen RC wallet presentation class SHA-256 in CurrencyVisualProvider.REVIEWED_UPDATES after verifying the unchanged updateHeader() balance/Money.enabled() bytecode anchor; MoneyReward, MoneyTask, Money, and bundled LDLib2 TextElementRenderer hashes remain byte-identical and all unreviewed revisions still fail closed.
+Original third-party archives remain unchanged.

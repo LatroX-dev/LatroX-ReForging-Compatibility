@@ -1,0 +1,39 @@
+{
+  "readyForAssembly": true,
+  "guardPolicy": "Exact native shutdown lifecycle API/instruction pattern, optional absent target ignored, unexpected changed control flow rejected atomically, already-safe upstream order and repeated application accepted unchanged. No patch-version pin added.",
+  "files": [
+    {
+      "path": "src/early/java/net/latrox/reforging/ftbwaypoints/WaypointPersistenceProvider.java",
+      "sha256": "71b74ad828c61e1c862d1c9b7ef67038053dfe4f66fe5b59eddfb4b12b1ea112"
+    },
+    {
+      "path": "tests/NativeWaypointTests.java",
+      "sha256": "4de567270b8f1398f5efac3c6163132f481baa3d4c3b74d99b7ec18c801cd1ae"
+    },
+    {
+      "path": "targeted-build.json",
+      "sha256": "6762aaa625e38969a1d3bcbb99b33cc5a4056f8407794279d81a0f72d946b002"
+    },
+    {
+      "path": "native-regression.json",
+      "sha256": "3dc129b4e90b7062a5b4c3860dbe9f71b62f92c65b3eaddadba0952f7783f764"
+    },
+    {
+      "path": "build_targeted.py",
+      "sha256": "a2fd6843401d00f2e1461044cb49799706aa417b799ffc2891e92e4348a4285d"
+    }
+  ],
+  "compiledProductionHashes": {
+    "net/latrox/reforging/ftbwaypoints/WaypointPersistenceProvider$PersistenceProcessor.class": "9c139e27ee842d0b2f623ea698d6761733ce5e79789057dc16f2830b76d9a410",
+    "net/latrox/reforging/ftbwaypoints/WaypointPersistenceProvider.class": "9d5453d78c77bffc2a1b330ae917d267fdf6096fe8a90b98e51f837084272f7a"
+  },
+  "nativeTest": {
+    "mainClass": "net.latrox.reforging.ftbwaypoints.NativeWaypointTests",
+    "sources": [
+      "tests/NativeWaypointTests.java"
+    ],
+    "originalJar": "C:\\MinecraftDeveloper\\curseforge\\minecraft\\Instances\\LatroX's Xtreme Tech ReForging\\mods\\ftb-chunks-neoforge-26.1.2.10.jar",
+    "originalJarSha256": "a8aa66c2e5d5505dd740449096be5baf3e7c293a3b870bd8d4c15bf7d87e05b8",
+    "additionalClasspath": []
+  }
+}
