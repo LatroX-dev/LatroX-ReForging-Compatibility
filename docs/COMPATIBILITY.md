@@ -1,6 +1,6 @@
 # Compatibility notes
 
-Companion 1.0.33 targets ReForging 0.85.0 on Minecraft 26.1.2. The build uses NeoForge 26.1.2.130. Runtime version ranges and dependencies are declared in [the embedded mod metadata](src/runtime/resources/META-INF/neoforge.mods.toml). The early layer also checks specific resource contents or class layouts before applying targeted fixes.
+Companion 1.0.33 targets ReForging 0.85.0 on Minecraft 26.1.2. The build uses NeoForge 26.1.2.130. Runtime version ranges and dependencies are declared in [the embedded mod metadata](../src/runtime/resources/META-INF/neoforge.mods.toml). The early layer also checks specific resource contents or class layouts before applying targeted fixes.
 
 ## What to check in game
 

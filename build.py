@@ -6,7 +6,7 @@ import io
 import json
 import os
 import re
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 import subprocess
 import tempfile
 import zipfile
@@ -50,24 +50,69 @@ def archive(files):
     return stream.getvalue()
 
 
+def tree_files(root, pattern='*'):
+    """Keep local filesystem metadata out of both compilation and packaging."""
+    for path in root.rglob(pattern):
+        if (path.name == '.DS_Store' or path.name.startswith('._') or path.suffix == '.pyc'
+                or '__pycache__' in path.relative_to(root).parts):
+            continue
+        if path.is_file():
+            yield path
+
+
 def read_tree(root, pattern):
-    return {f.relative_to(root).as_posix(): f.read_bytes()
-            for f in root.rglob(pattern) if f.is_file()}
+    return {f.relative_to(root).as_posix(): f.read_bytes() for f in tree_files(root, pattern)}
+
+
+# The distribution keeps the paths used by its original build instructions.
+SOURCE_PATHS = {
+    'README.txt': 'archive/distribution-readme.txt',
+    'NOTICE-Clumps-updates.txt': 'docs/notices/NOTICE-Clumps-updates.txt',
+    'source-manifest.json': 'build-support/source-manifest.json',
+}
+
+
+def source_path(name):
+    member = PurePosixPath(name)
+    if (not member.parts or member.as_posix() != name or member.is_absolute()
+            or '..' in member.parts or '\\' in name or ':' in name):
+        raise ValueError(f'Unsafe source path: {name}')
+    first = member.parts[0]
+    if name in SOURCE_PATHS:
+        path = ROOT / SOURCE_PATHS[name]
+    elif first == 'src':
+        path = ROOT / member
+    elif first.startswith('BUILD-') and len(member.parts) > 1:
+        path = ROOT / 'archive/builds' / member
+    elif len(member.parts) == 1 and name.startswith('REVISION-') and name.endswith('.txt'):
+        path = ROOT / 'archive/revisions' / member
+    else:
+        raise ValueError(f'Unknown source path: {name}')
+    if path.resolve() != path or not path.is_file():
+        raise ValueError(f'Missing or redirected source: {name}')
+    return path
+
+
+def source_files(names):
+    files = {}
+    for name in names:
+        if name in files:
+            raise ValueError(f'Repeated source path: {name}')
+        files[name] = source_path(name).read_bytes()
+    return files
 
 
 def source_archive():
-    files = {}
-    for name in json.loads((SUPPORT / 'sources.json').read_text()):
-        path = (ROOT / name).resolve()
-        if not path.is_relative_to(ROOT) or name in files:
-            raise ValueError(f'Unsafe or repeated source path: {name}')
-        files[name] = path.read_bytes()
+    files = source_files(json.loads((SUPPORT / 'sources.json').read_text()))
     manifest = json.loads(files['source-manifest.json'])
     if manifest['version'] != PLAN['version']:
         raise ValueError('Wrong source version')
     expected = {item['archivePath']: item['sha256'] for item in manifest['sources']}
-    actual = {'src/' + key: digest(value) for key, value in read_tree(SRC, '*.java').items()}
-    if expected != actual or len(expected) != manifest['sourceCount']:
+    actual = {name: digest(data) for name, data in files.items()
+              if name.startswith('src/') and name.endswith('.java')}
+    sources = {p.relative_to(ROOT).as_posix() for p in tree_files(SRC, '*.java')}
+    if (expected != actual or sources != expected.keys()
+            or len(expected) != len(manifest['sources']) or len(expected) != manifest['sourceCount']):
         raise ValueError('Implementation sources differ from source-manifest.json')
     return archive(files)
 
@@ -133,9 +178,9 @@ def compile_java(javac, out, cp, files, debug):
 
 
 def compile_layer(layer, temp, javac, libs):
-    sources = sorted((SRC / layer / 'java').rglob('*.java'))
+    sources = sorted(tree_files(SRC / layer / 'java', '*.java'))
     if layer == 'early':
-        sources.extend(sorted((SRC / 'templates' / 'java').rglob('*.java')))
+        sources.extend(sorted(tree_files(SRC / 'templates' / 'java', '*.java')))
     base = temp / layer
     classes = compile_java(javac, base, libs, sources, '-g:none')
     # Preserve the debug settings of each original component. A few inner
