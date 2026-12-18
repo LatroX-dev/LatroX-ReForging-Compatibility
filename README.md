@@ -10,13 +10,14 @@ Install the matching ReForging client or server pack. It selects the Companion a
 
 | Companion | ReForging | Release notes |
 | --- | --- | --- |
+| [1.0.33](https://github.com/LatroX-dev/LatroX-ReForging-Compatibility/releases/tag/v1.0.33) | 0.85.0 | [Changes](https://github.com/LatroX-dev/LatroX-ReForging-Compatibility/blob/v1.0.33/CHANGELOG.md) |
 | [1.0.32](https://github.com/LatroX-dev/LatroX-ReForging-Compatibility/releases/tag/v1.0.32) | 0.84.1 | [Changes](https://github.com/LatroX-dev/LatroX-ReForging-Compatibility/blob/v1.0.32/CHANGELOG.md) |
 
 See [compatibility notes](COMPATIBILITY.md) for what the fixes cover and how to reproduce a problem. The [release downloads](https://github.com/LatroX-dev/LatroX-ReForging-Compatibility/releases) include the mod JAR, a versioned sources ZIP and SHA-256 checksums. The automatically generated GitHub source snapshots contain this entire repository.
 
 ## For developers
 
-[Build the Companion from source](BUILDING.md) with JDK 25, Python and the listed game and mod libraries. A clean checkout contains all 224 implementation sources across 64 components. The full build does not use a previous Companion binary.
+[Build the Companion from source](BUILDING.md) with JDK 25, Python and the listed game and mod libraries. A clean checkout contains all 337 implementation sources across 83 components. The full build does not use a previous Companion binary.
 
 | Path | Purpose |
 | --- | --- |

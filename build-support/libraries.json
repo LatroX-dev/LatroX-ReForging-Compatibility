@@ -48,8 +48,36 @@
     "sha256": "f0c3e3c1ad835b80e70cb3f78359b71f107f74689523b4fb391f160ee487cfbf"
   },
   {
+    "name": "org.sinytra.forgified-fabric-api.fabric-resource-loader-v1-2.0.10+1dfc8f4d4c.jar",
+    "sha256": "9a25fa4f9d445579f0513a5184ec29379e49e76936b878c15107c3ee671da8f3"
+  },
+  {
+    "name": "dynamicnutrition-neoforge-26.x-4.0.0.jar",
+    "sha256": "2d8de46159d926f56763dce03b96dde6d3291e394c5763467f998065244fbde7"
+  },
+  {
+    "name": "AdvancedCoreInfo-neoforge-26.1.2-1.7.0.jar",
+    "sha256": "bdbae9ccc0d5a5a1190986f83611ed4125571e1ce27e7da478e03e8badf6817c"
+  },
+  {
+    "name": "AdvancedLootInfo-neoforge-26.1.2-2.6.0.jar",
+    "sha256": "f8995747af1934f9b7c47fa2107f84d0ce86b1af73f43127ae2507d51641484c"
+  },
+  {
+    "name": "CreativeCore_NEOFORGE_v2.14.16_mc26.1.2.jar",
+    "sha256": "db2596754d9b1ae49997d57030dafe0cad47b07e00a1314ff3522c553c14b5bc"
+  },
+  {
+    "name": "Jade-mc26.1-NeoForge-26.1.12.jar",
+    "sha256": "3cd0629abfbacfb90a32d10f8c613549cf2580926a0e267dc9ad6fadd301b502"
+  },
+  {
     "name": "PF-EMI-26.1.2-NEOFORGE-v2.0.jar",
     "sha256": "51a247848482658f9442ab036fc9e1ff91c4c5ac2dc360114dedde28cb1e9e0e"
+  },
+  {
+    "name": "arcadia-lib-neoforge-26.1.2-2.1.2.jar",
+    "sha256": "0a14ddc5123d603f52e61e9052755f25b2dc1695efead950e5aa504212d84b44"
   },
   {
     "name": "architectury-neoforge-20.2.19.jar",
@@ -60,6 +88,14 @@
     "sha256": "defb614187b56b14a373715393b81faf589e4170c42bed219a49988e2c28a350"
   },
   {
+    "name": "farmingforblockheads-neoforge-26.1.2-26.1.2.6.jar",
+    "sha256": "5d73bd854faa760f84214ac961fa01feb48985b29fa558b13e1830f7261c0d4a"
+  },
+  {
+    "name": "forbidden_arcanus-26.1.2-2.8.0.jar",
+    "sha256": "5c3e70a92234b6f2eee087b9a173133e927ac69f95f4b9cc1c059b474bf27e31"
+  },
+  {
     "name": "iris-neoforge-1.11.4+mc26.1.2.jar",
     "sha256": "32d672a890d3c74f75227abc7e7ef048bbb83a799bf46632f03f0583d4c22be5"
   },
@@ -68,12 +104,48 @@
     "sha256": "dd62c0bfa92d50c74e437ae959d9f83ae146f0c160614887db454d90ac7a59f9"
   },
   {
+    "name": "jeiworldgen-neoforge-26.1.2-1.4.5.jar",
+    "sha256": "168fb0a925c43e4c2cbec1164a8065232f5a00e80f7ae5f252893dcd286112b0"
+  },
+  {
+    "name": "moreoverlays-1.24.4-mc26.1.2-neoforge.jar",
+    "sha256": "c493dc1570d008c5a9fb55466fc3b35b25a43d4250956a837365ea3648dc9df1"
+  },
+  {
+    "name": "productivebees-26.1.2-15.6.0.jar",
+    "sha256": "0e44d4250f964550bae17f49971cdbb3ada01f7b92e68e34ffad8dd06d76b20f"
+  },
+  {
+    "name": "productivefarming-26.1.2-0.14.1.jar",
+    "sha256": "735da0635c18ff6401295fd920e08750404be754121feda0ab62648b9ffdd75c"
+  },
+  {
+    "name": "sophisticatedbackpacks-26.1.2-3.26.28.2290.jar",
+    "sha256": "651e9b8931d8b3e5e1e9a3185d854e87686b3b99fb3a3c6280e0ffbd018e21e3"
+  },
+  {
+    "name": "sophisticatedcore-26.1.2-1.5.48.2536.jar",
+    "sha256": "5230978eb1eca40c1911da4c00c06c51ba6e2c959c57738ddd95ac8546b9f774"
+  },
+  {
+    "name": "spark-1.10.199-neoforge.jar",
+    "sha256": "306060cd888ee35ba9de72c4daa7a2a31c475a72f4812b3e3c15c7fc2472d35e"
+  },
+  {
     "name": "sushigocrafting-26.1.2-0.6.7.jar",
     "sha256": "77901c709b95ab4dab267f9125708976c9c432d9d335c55d847de49e522a931c"
   },
   {
     "name": "titanium-26.1.2-4.0.19.jar",
     "sha256": "3f08a0ca8f815bfbf78ac4a0a08365eaaf7da4810f3648db639d96675b9b04b5"
+  },
+  {
+    "name": "travelersbackpack-neoforge-26.1.2-11.2.14.jar",
+    "sha256": "2b30ba44032fa18dbc4db8c9005d13017dcc2553c690c89acdde5113957193c8"
+  },
+  {
+    "name": "xp_obelisk-neoforge-0.6.0+26.1.2.jar",
+    "sha256": "d80b53907aea353c0667c49de1742f696be080496581f24b3226c048c311fbfb"
   },
   {
     "name": "bus-8.0.5.jar",
@@ -86,6 +158,10 @@
   {
     "name": "sponge-mixin-0.17.4+mixin.0.8.7.jar",
     "sha256": "1f0ae44db7295f8626f33b1dc0ad7f043d8954a8d6847247875fcc5dfcecc934"
+  },
+  {
+    "name": "oshi-core-6.9.0.jar",
+    "sha256": "b29ba9bce041e6ea822203d5b5a692660c87551241510ebc76eedffe684844c7"
   },
   {
     "name": "guava-33.5.0-jre.jar",
@@ -112,12 +188,16 @@
     "sha256": "9fd66c9fe0bea06fa9666c147989a46cafaa92b4a88753697d3945cc43338cbb"
   },
   {
-    "name": "FarmersDelight-26.1.2-1.3.3-fix8.jar",
-    "sha256": "18d54f4efc384dc7a874d7cd6a5f6877e681abdc0b182c93fd04c4a3a3502f8a"
+    "name": "log4j-core-2.25.2.jar",
+    "sha256": "e50db7701430ff907981850ef527a41d51a53dd0017f53a0860afcbab8570277"
   },
   {
-    "name": "JustEnoughResources-NeoForge-26.1.2-1.10.1.65.jar",
-    "sha256": "c861c56f83c1ae215cc747cd70b0061e2ac8d0a5c2be3090fe58d6635a3cc915"
+    "name": "joml-1.10.8.jar",
+    "sha256": "bf19510145178df82cd3bd37edd514c13f411531ec5545299fd3abcbc98fe7c2"
+  },
+  {
+    "name": "FarmersDelight-26.1.2-1.3.3-fix8.jar",
+    "sha256": "18d54f4efc384dc7a874d7cd6a5f6877e681abdc0b182c93fd04c4a3a3502f8a"
   },
   {
     "name": "Kiwi-mc26.1.2-NeoForge-26.0.22.jar",
@@ -148,12 +228,12 @@
     "sha256": "e0fd4ea10c532908829e46d4553683ab9de5087d871d4b53fe44d12ad2df2c55"
   },
   {
-    "name": "collective-26.1.2-8.99.jar",
-    "sha256": "ed52c0f03df21da10ebd7bad48ba433fedcd609f5a4851f2251823baa0fc61cc"
+    "name": "collective-26.1.2-9.2.jar",
+    "sha256": "617185a1142e7e4203dab001b08b6c6b8adbf8da88e627f2760ba9e857180c69"
   },
   {
-    "name": "energizedpower-3.0.10-26.1.x-neoforge.jar",
-    "sha256": "cac686f9946b0b2b263e74458dc4fa3b6004aab74d0349e3fba10ba9bb10f360"
+    "name": "energizedpower-3.0.13-26.1.x-neoforge.jar",
+    "sha256": "9edd422a76f49ba8cb4a63f6643890d7d6060cf1de11b495a4ad3764cc400464"
   },
   {
     "name": "geckolib-neoforge-26.1.2-5.5.3.jar",
@@ -204,12 +284,12 @@
     "sha256": "dffdc6fc9c8fd8d98b033aa1aaf672efaec010bdc390d6cfe17d1e6f7daee878"
   },
   {
-    "name": "travelersbackpack-neoforge-26.1.2-11.2.13.jar",
-    "sha256": "646a27fd25e70c0659f6d3eecd0f9a713e154c9d005f63dad4e5d1597911a122"
-  },
-  {
     "name": "wanderingtradermayleave-26.1.2-2.1.jar",
     "sha256": "5e8f6d424e23c15c3e848dd9ee125c720be8e2dbdf53635dc0a5c273e96d9889"
+  },
+  {
+    "name": "JustEnoughResources-NeoForge-26.1.2-1.10.1.65.jar",
+    "sha256": "c861c56f83c1ae215cc747cd70b0061e2ac8d0a5c2be3090fe58d6635a3cc915"
   },
   {
     "name": "xaeroworldmap-neoforge-26.1.2-1.47.2.jar",

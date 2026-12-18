@@ -92,7 +92,7 @@ side="BOTH"
 [[dependencies.reforging_fruitful_compat]]
 modId="fruitfulfun"
 type="required"
-versionRange="[1]"
+versionRange="[26.1.4,26.2)"
 ordering="AFTER"
 side="BOTH"
 [[dependencies.reforging_fruitful_compat]]
@@ -597,7 +597,7 @@ side="BOTH"
 # Component: guarded Traveler's Backpack 11.2.10 Curios & sleeping bag compatibility
 [[mods]]
 modId="reforging_tb_compat"
-version="1.0.24"
+version="1.0.33"
 displayName="ReForging Traveler's Backpack Compatibility"
 authors="LatroX"
 description="Restores Shift+Right-Click Curios placement/pickup and improves sleeping bag visibility and placement reliability for Traveler's Backpack without modifying upstream archives."
@@ -766,7 +766,7 @@ config="reforging_resource_compat.mixins.json"
 # Component: optional guarded Animal Weights <-> Smart Feeding Troughs grazing bridge
 [[mods]]
 modId="reforging_animal_compat"
-version="1.0.32"
+version="1.0.33"
 displayName="ReForging Animal Trough Compatibility"
 authors="LatroX"
 description="Bridges Animal Weights feeding-trough grazing checks and food consumption to Smart Feeding Troughs across all trough slots without modifying upstream archives."
@@ -835,3 +835,60 @@ type="required"
 versionRange="[26.1.2.124,26.2)"
 ordering="AFTER"
 side="BOTH"
+
+[[mixins]]
+config="reforging_creativecompat.mixins.json"
+requiredMods=["creativecore"]
+
+[[mixins]]
+config="reforging_pack_content.mixins.json"
+
+[[mixins]]
+config="reforging_iris_mapped.mixins.json"
+
+[[mixins]]
+config="reforging_food_inventory.mixins.json"
+
+[[mixins]]
+config="reforging_ali_traders.mixins.json"
+
+[[mixins]]
+config="reforging_geometry.mixins.json"
+
+[[dependencies.reforging_native_conditions]]
+modId="moonlight"
+type="optional"
+ordering="AFTER"
+side="BOTH"
+versionRange="[0,)"
+
+[[dependencies.reforging_native_conditions]]
+modId="amendments"
+type="optional"
+ordering="BEFORE"
+side="BOTH"
+versionRange="[0,)"
+
+[[mixins]]
+config="reforging_optional_sources.mixins.json"
+
+[[mixins]]
+config="reforging_fruitpack.mixins.json"
+
+[[mixins]]
+config="reforging_initialization.mixins.json"
+
+[[mixins]]
+config="reforging_terrain.mixins.json"
+
+[[mixins]]
+config="reforging_placeholder.mixins.json"
+
+[[mixins]]
+config="reforging_movingdisplays.mixins.json"
+
+[[mixins]]
+config="reforging_beetooltips.mixins.json"
+
+[[mixins]]
+config="reforging_worldmetrics.mixins.json"

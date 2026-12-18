@@ -1,0 +1,44 @@
+{
+  "version": "1.0.33",
+  "baseVersion": "1.0.32",
+  "component": "reforging_tb_compat",
+  "source": "src/runtime/java/net/latrox/reforging/tbcompat/TravelersBackpackCuriosHandler.java",
+  "clientMixins": [
+    {
+      "requiredMods": [
+        "creativecore"
+      ],
+      "config": "reforging_creativecompat.mixins.json",
+      "source": "src/runtime/java/net/latrox/reforging/creativecompat/mixin/CreativeCoreClientMixin.java"
+    }
+  ],
+  "packContent": {
+    "config": "reforging_pack_content.mixins.json",
+    "sources": [
+      "src/runtime/java/net/latrox/reforging/resourcecompat/AssetRepairs.java",
+      "src/runtime/java/net/latrox/reforging/resourcecompat/ExperienceFluidModels.java",
+      "src/runtime/java/net/latrox/reforging/resourcecompat/ali/ReForgingLootTooltips.java",
+      "src/runtime/java/net/latrox/reforging/resourcecompat/mixin/AssetResourceMixin.java",
+      "src/runtime/java/net/latrox/reforging/resourcecompat/mixin/EntityIconLoaderMixin.java",
+      "src/runtime/java/net/latrox/reforging/resourcecompat/mixin/ExperienceFluidMixin.java",
+      "src/runtime/java/net/latrox/reforging/resourcecompat/mixin/BotaniaGiftLootMixin.java",
+      "src/runtime/java/net/latrox/reforging/resourcecompat/mixin/OccultismBookCategoryMixin.java",
+      "src/runtime/java/net/latrox/reforging/resourcecompat/mixin/SushiCuttingPlacementMixin.java",
+      "src/runtime/java/net/latrox/reforging/resourcecompat/mixin/EssenceTransformPlacementMixin.java",
+      "src/runtime/java/net/latrox/reforging/resourcecompat/mixin/SushiFermentingPlacementMixin.java",
+      "src/runtime/java/net/latrox/reforging/resourcecompat/mixin/HolderCallbacksMixin.java",
+      "src/runtime/java/net/latrox/reforging/resourcecompat/AtlasAnimations.java",
+      "src/runtime/java/net/latrox/reforging/resourcecompat/PackAssetPaths.java",
+      "src/runtime/java/net/latrox/reforging/resourcecompat/ShippingContext.java",
+      "src/runtime/java/net/latrox/reforging/resourcecompat/loot/PetBagDrops.java",
+      "src/runtime/java/net/latrox/reforging/resourcecompat/loot/ReForgingLootAdapters.java",
+      "src/runtime/java/net/latrox/reforging/resourcecompat/loot/TableDrops.java",
+      "src/runtime/java/net/latrox/reforging/resourcecompat/mixin/AtlasAnimationsMixin.java",
+      "src/runtime/java/net/latrox/reforging/resourcecompat/mixin/LootContextRegistryAccessor.java",
+      "src/runtime/java/net/latrox/reforging/resourcecompat/mixin/PackAssetPathMixin.java",
+      "src/runtime/java/net/latrox/reforging/resourcecompat/mixin/WorldgenGroupMixin.java"
+    ],
+    "assetRepairs": "reforging_asset_repairs.json",
+    "assetPaths": "reforging_asset_paths.json"
+  }
+}

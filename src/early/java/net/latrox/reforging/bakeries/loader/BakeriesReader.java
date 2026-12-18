@@ -12,7 +12,10 @@ public final class BakeriesReader implements IModFileReader {
  static String sha(byte[] bytes){try{return HexFormat.of().formatHex(MessageDigest.getInstance("SHA-256").digest(bytes));}catch(Exception e){throw new IllegalStateException(e);}}
  public IModFile read(JarContents jar,ModFileDiscoveryAttributes attrs){
   try {
-   if(!jar.containsFile("com/renyigesai/bakeries/common/items/MouldBlockItem.class"))return null;
+   if(!jar.containsFile("com/renyigesai/bakeries/common/items/MouldBlockItem.class")){
+    var result=LowCodeMigration.read(jar,attrs,this);
+    return result!=null ? result : NativeMixinDescriptors.read(jar,attrs);
+   }
    byte[] raw=jar.readFile("META-INF/neoforge.mods.toml");
    if(raw==null||!sha(raw).equals(DESCRIPTOR_SHA))return null;
    if(!Files.isRegularFile(jar.getPrimaryPath())||!sha(Files.readAllBytes(jar.getPrimaryPath())).equals(ORIGINAL_SHA))throw new IllegalStateException("Unreviewed Bakeries JAR with broken original descriptor; review compatibility adapter");
@@ -20,7 +23,7 @@ public final class BakeriesReader implements IModFileReader {
    text="modLoader=\"javafml\"\nloaderVersion=\"[11,12)\"\n"+text.replace("[${neo_version},)","[26.1.2.124,26.2)").replace("${minecraft_version_range}","[26.1.2]");
    var cfg=TomlFormat.instance().createParser().parse(new StringReader(text));
    var metadata=new ModJarMetadata();
-   var result=new ModFile(jar,metadata,file->{var wrapper=new NightConfigWrapper(cfg.unmodifiable());return new ModFileInfo((ModFile)file,wrapper,wrapper::setFile);},attrs.withReader(this));
+   var result=new ModFile(NativeMixinDescriptors.bakeryContents(jar),metadata,file->{var wrapper=new NightConfigWrapper(cfg.unmodifiable());return new ModFileInfo((ModFile)file,wrapper,wrapper::setFile);},attrs.withReader(this));
    metadata.setModFile(result);
    org.slf4j.LoggerFactory.getLogger("ReForgingBakeriesReader").info("[REFORGING] Read exact official Bakeries descriptor with separate compatibility adapter; original file unchanged.");
    return result;

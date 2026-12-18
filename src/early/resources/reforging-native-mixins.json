@@ -1,0 +1,1262 @@
+{
+  "xaerolib-neoforge-26.1.2-1.8.5.jar": {
+    "configs": {
+      "xaerolib.mixins.json": {
+        "sha": "89c69078baed9a21ba4a07b3609cb0595c7dc241e1b49c90eefca451621d0352",
+        "ref": "xaerolib.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "1f5cf7d3b2bcbc3bfae915a8344a066361d9d5984c4e348c0cf0c02f9279a664"
+  },
+  "org.sinytra.forgified-fabric-api.fabric-data-attachment-api-v1-2.2.10+d1aa7cad4c.jar": {
+    "configs": {
+      "fabric-data-attachment-api-v1.client.mixins.json": {
+        "sha": "8fc1832ace84be4666f87cb3902da4ea304d48be5ebb4317c903468f96176bd6",
+        "ref": "",
+        "optional": {},
+        "clientOnly": {
+          "ClientLevelMixin": "net/minecraft/client/multiplayer/ClientLevel"
+        }
+      }
+    },
+    "sha": "25156f06378fd014ea55bd411d49531ce596fa8dc4a0d44df1a7d4ca20e58f67"
+  },
+  "tiny-multiblock-lib-neo-26.1-4.0.0.jar": {
+    "configs": {
+      "tinymultiblocklib.mixins.json": {
+        "sha": "bc4882ba19f90fb09b8c5cc044434397bdacde637a1aa0d42dadc273cdde69ef",
+        "ref": "",
+        "optional": {
+          "carryon.ListHandlerMixin": "tschipp/carryon/common/config/ListHandler",
+          "carryon.PickupHandlerMixin": "tschipp/carryon/common/carry/PickupHandler"
+        }
+      },
+      "tinymultiblocklib.neoforge.mixins.json": {
+        "sha": "b39a9350fb44653d3c99ab35e76ac0843e5710648ffa31b0675b41e57026e77a",
+        "ref": "tinymultiblocklib.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "3a8f5e06e59cd5105790081094f61a2f3695d9f6e48dc6fa57164caba9eba68e"
+  },
+  "org.sinytra.forgified-fabric-api.fabric-screen-api-v1-5.1.0+0bc4dd284c.jar": {
+    "configs": {
+      "fabric-screen-api-v1.mixins.json": {
+        "sha": "95ba3d3f36d013f4431eabca16db08d26c261ffcf7ca4d3f499e1438be29611c",
+        "ref": "",
+        "optional": {},
+        "clientOnly": {
+          "ScreenAccessor": "net/minecraft/client/gui/screens/Screen"
+        }
+      }
+    },
+    "sha": "97996c724f7c8f2db50d216b84e5cbd14f09fd86c08220864b3355ff8c974f36"
+  },
+  "biomepalette-2.1.2-26.1.2.jar": {
+    "configs": {
+      "biomepalette.embeddium.mixins.json": {
+        "sha": "24ce5206fe02250eaf0fe6c3c0a5f568dea78ae82c24474c9173e0a8d7f0d85c",
+        "ref": "",
+        "optional": {
+          "SodiumBiomeColorCacheMixin": "org/embeddedt/embeddium/impl/world/biome/BiomeColorCache",
+          "SodiumBlendedColorProviderMixin": "org/embeddedt/embeddium/impl/model/quad/blender/BlendedColorProvider",
+          "SodiumWorldSliceTintMixin": "org/embeddedt/embeddium/impl/world/WorldSlice"
+        }
+      },
+      "biomepalette.worldedit.mixins.json": {
+        "sha": "aad92745989f1d9a3dd7641739d2d88e090e8e2055fd24609c115df733c43cfe",
+        "ref": "",
+        "optional": {
+          "NeoForgeWorldMixin": "com/sk89q/worldedit/coremc/internal/CoreMcWorld"
+        }
+      }
+    },
+    "sha": "99245faecfc02efa022a518a84dc1b292560eab80943cde4f039446a5ae69880"
+  },
+  "yet-another-config-lib-3.9.3+26.1-neoforge.jar": {
+    "configs": {
+      "yacl.mixins.json": {
+        "sha": "d1d52cd6d09133d6fd3933b019717cc27a198a0adacb3f4064770b94a09931d0",
+        "ref": "yet_another_config_lib_v3.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "efecea6b2ac96612be3463d42eedacebb801732f2a461f6d5ecd42355130ed64"
+  },
+  "productivelib-26.1.2-0.4.11.jar": {
+    "configs": {
+      "productivelib.mixin.json": {
+        "sha": "62d6664838d65d6d99dc64b9d314b9f4672c67ea4872de384ba1f6ae800528ee",
+        "ref": "productivelib.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "fa8dcbc7f474418d19065ea63ca5c3705c9665648026d3c3825a523597d0e3fd"
+  },
+  "AdvancedAE-26.1.7.jar": {
+    "configs": {
+      "mixins.aae.json": {
+        "sha": "3990cf23d8714edfe7d7dfae2a4750b0d9c65222cb17b51053f9adb52cf40328",
+        "ref": "mixins.aae.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "fae810b62ecd1746ab9b74ba6e0b5242ab7c0e92d291704e4ea755c83230b233"
+  },
+  "AmbientSounds_NEOFORGE_v6.3.6_mc26.1.2.jar": {
+    "configs": {
+      "ambientsounds.mixins.json": {
+        "sha": "89cd94219b46852ec92f47e4f70b936e6e0abb52d9ade545428706c529ba0b59",
+        "ref": "ambientsounds.mixins.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "879240e6094da37afca581cd2040f6815f19730338139260f97471eefef53c4f"
+  },
+  "Apotheosis-26.1.2-9.1.0.jar": {
+    "configs": {
+      "apotheosis.mixins.json": {
+        "sha": "d16af954e6520ddea6b56d4f7c97b2d8a77dfda61f21237beecfd8ef7122cf6f",
+        "ref": "apotheosis.refmap.json",
+        "optional": {
+          "GoldToolsHaveFortuneModuleMixin": "org/violetmoon/quark/content/tweaks/module/GoldToolsHaveFortuneModule"
+        }
+      }
+    },
+    "sha": "e350c6461741469b8a04116f731fdad7a8117e1f2908f484ecefc283dba73926"
+  },
+  "ApothicAttributes-26.1.2-3.1.0.jar": {
+    "configs": {
+      "apothic_attributes.mixins.json": {
+        "sha": "3511e84f02ea014176a600ce7a228a008661d2a2c9e2f6d144c8177e276531a1",
+        "ref": "apothic_attributes.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "373fbbb5fa11d2ec33d4ae774fcce33d3dbdc8f46d868f12dff3faa7fc53e52e"
+  },
+  "ApothicEnchanting-26.1.2-2.1.0.jar": {
+    "configs": {
+      "apothic_enchanting.mixins.json": {
+        "sha": "d8d67ff2b482bc2973359c5bbbc615f129325987681db433f664e5fc64cdc1ca",
+        "ref": "",
+        "optional": {
+          "GoldToolsHaveFortuneModuleMixin": "org/violetmoon/quark/content/tweaks/module/GoldToolsHaveFortuneModule",
+          "SpellCrossbowMixin": "com/hollingsworth/arsnouveau/common/items/SpellCrossbow"
+        }
+      }
+    },
+    "sha": "658c90ce6b450697abd44dbd87345d96508efc3308000d761b2053f4f6784262"
+  },
+  "ApothicSpawners-26.1.2-2.0.1.jar": {
+    "configs": {
+      "apothic_spawners.mixins.json": {
+        "sha": "a270f4b883becae84fc4db66c535041ec4aa055139973c84d851730acfdc09a6",
+        "ref": "apothic_spawners.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "88c439394770c23c31d664503696b98e7ac31ab3c0e16919e4a42e0053a8c196"
+  },
+  "BiomesOPlenty-neoforge-26.1.2-26.1.2.0.21.jar": {
+    "configs": {
+      "biomesoplenty.mixins.json": {
+        "sha": "1e329a18e19710a887c3d63d1036ba4c35d5399214fa4f32c5cf6e0d06787e52",
+        "ref": "biomesoplenty.refmap.json",
+        "optional": {}
+      },
+      "biomesoplenty.neoforge.mixins.json": {
+        "sha": "3b5a6d1ded5ddc3c53a8da8d8b3afabef44e5296d304317e7f3997d755d9738e",
+        "ref": "biomesoplenty.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "557a95bc2eb26a07b41d4e3961184cf9545a148e785f4c871b98e06aca660f0e"
+  },
+  "Clumps-neoforge-26.1.2-26.1.2.1.jar": {
+    "configs": {
+      "clumps.mixins.json": {
+        "sha": "3271010461a0bdf6670b0784945afdde29ac3672100326ddff236f6c075c2ccb",
+        "ref": "clumps.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "7080b16dca245055244920f0ff08fe6929ab6a07fea13809d0ed2a6a119bd4d6"
+  },
+  "ConfigurableCane-26.1.2-3.0.1.jar": {
+    "configs": {
+      "configurablecane.mixins.json": {
+        "sha": "52f1b081868eb38c806bd9a598aafdc282f01da77fabdf2046c42dcf288163a0",
+        "ref": "configurablecane.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "abb1d330acc74d9bf29bd98022e45389b8855aad529a2623e6402757d5d79281"
+  },
+  "Controlling-neoforge-26.1.2-26.1.2.7.jar": {
+    "configs": {
+      "controlling.mixins.json": {
+        "sha": "864e382280264506a0210a8c9764a8c13a9fb6aa749dc9293e0eed9af7b4be26",
+        "ref": "controlling.refmap.json",
+        "optional": {}
+      },
+      "controlling.neoforge.mixins.json": {
+        "sha": "de288c625fd2ad839f49566200dfd56c7d832c0b8bed91b31079d52508a39463",
+        "ref": "controlling.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "0aa2d24a863fca61f99aab6736297fbd30b49abee369dacc27c1a68be69164ac"
+  },
+  "CreativeCore_NEOFORGE_v2.14.16_mc26.1.2.jar": {
+    "configs": {
+      "creativecore.forge.mixins.json": {
+        "sha": "6617e838d56030ed0b77b5c7bf778c65b18581545860a5724e485a5e30975426",
+        "ref": "creativecore.mixins.refmap.json",
+        "optional": {}
+      },
+      "creativecore.mixins.json": {
+        "sha": "c69d2e8e8f6d34ae6e90986bc4265bf122c98e6ca40988a836b0fef0242f0dad",
+        "ref": "creativecore.mixins.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "db2596754d9b1ae49997d57030dafe0cad47b07e00a1314ff3522c553c14b5bc"
+  },
+  "Cucumber-26.1.2-9.0.8.jar": {
+    "configs": {
+      "cucumber.mixins.json": {
+        "sha": "4a5cb3155497c9bd06c72ec8031746f72f0d6aa5a86d1d6ef9f764eaabe696c4",
+        "ref": "cucumber.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "d357eb1f9aba950745329a17b483e0fa769af8477937e0e061a628ee8fc982da"
+  },
+  "EuphoriaPatcher-1.11.7-r5.10.1-neoforge.jar": {
+    "configs": {
+      "euphoria_patcher.mixins.json": {
+        "sha": "e027dc3c4477403255bc5027571d88737ecee0cacf9f9057fc07e7e1936c601f",
+        "ref": "",
+        "optional": {
+          "PreparedRenderTypeMixin": "net/minecraft/client/renderer/rendertype/PreparedRenderType"
+        }
+      }
+    },
+    "sha": "0d0fba81e2f00b1c00ba32ee9043f79310e2a8af4e6e761dfca7cee882c2024a"
+  },
+  "ExtremeSoundMuffler-4.04_NeoForge-26.1.jar": {
+    "configs": {
+      "extremesoundmuffler.mixins.json": {
+        "sha": "6f194a50057711318c82b748440288699476a7545be15ab7e8b03c199f3c8336",
+        "ref": "extremesoundmuffler.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "77842333110cafed391d4e0d38f43688a6586df8a742d95b0a23c8f90408d5b0"
+  },
+  "FastSuite-26.1.2-7.0.0.jar": {
+    "configs": {
+      "fastsuite.mixins.json": {
+        "sha": "d3b086055f84df6e9fe80daee6086001faf37bbdfe6c374fa5c902a7c900a5ac",
+        "ref": "fastsuite.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "a10fbb5df4cf142b7f21344d59855aec54b48988fbbaeaae8cdaf6fbb48eb8d8"
+  },
+  "GlitchCore-neoforge-26.1.2-26.1.2.0.2.jar": {
+    "configs": {
+      "glitchcore.mixins.json": {
+        "sha": "410b80cb261e120bc7e20825ebfb8a1f1f38f2a115f017211930b39f08379600",
+        "ref": "glitchcore.refmap.json",
+        "optional": {}
+      },
+      "glitchcore.neoforge.mixins.json": {
+        "sha": "ece4d95294844e8b5c6680b1e0ad9e49826935c88f6b0fe675817cf94091cfb3",
+        "ref": "glitchcore.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "99504e70cff22886b1c3a29a46843d57571dbb2305360a828dd7b709cedde710"
+  },
+  "InventoryProfilesNext-neoforge-26.1.2-2.3.9.jar": {
+    "configs": {
+      "mixins.ipnext.json": {
+        "sha": "27f29cac753f9f4f5013c95427beced58414d7465d9936055db9e8daef4c028a",
+        "ref": "ipnext.refmap.json",
+        "optional": {
+          "MixinVirtualMouseHandler": "dev/isxander/controlify/virtualmouse/VirtualMouseHandler"
+        }
+      }
+    },
+    "sha": "6120074578f2853be616b76529598f791a49493f4517984b5ebc22d268b80ab7"
+  },
+  "JadeAddons-26.1.2-NeoForge-26.0.2.jar": {
+    "configs": {
+      "jadeaddons.mixins.json": {
+        "sha": "dad4c19d7086b1f262a01c43c69b4b6ca06d98dd387e32ca57ff67dff3869523",
+        "ref": "",
+        "optional": {
+          "create.BacktankBlockEntityAccess": "com/zurrtum/create/content/equipment/armor/BacktankBlockEntity"
+        }
+      }
+    },
+    "sha": "1d0a2d3f0ae4c804dc1108ca9a315659edfa5dd9cf4efe1506bab737445e6fb1"
+  },
+  "Mekanism-Version-Locked-26.1.2-2.11.jar": {
+    "configs": {
+      "mekanism-xycraft.mixins.json": {
+        "sha": "242d516d076d7e16b59a35f525b492416f332b72e32c41b44615b8a030d1f93c",
+        "ref": "",
+        "optional": {
+          "XyCraftChemicalVoidMixin": "tv/soaryn/xycraft/machines/compat/mekanism/ChemicalCapabilityRegistry"
+        }
+      }
+    },
+    "sha": "1cbde100532e555679509177992c77802379f74c5a8d97975c7b0212985835c0"
+  },
+  "ModularBees-26.1.2-1.0-neoforge.jar": {
+    "configs": {
+      "mixins.modularbees.json": {
+        "sha": "0cb587231cfbd23b784f68377ab5e7422cf474ae55c462f31f215db0d1cbc1ea",
+        "ref": "",
+        "optional": {},
+        "plugin": "com.glodblock.github.modularbees.mixins.MBMixinConfig",
+        "adapter": "ModularBees"
+      }
+    },
+    "sha": "cf7507503b0df266111a8ab5189e7e5da2e3cec03f17302e4eabb7a43359c00b"
+  },
+  "Paxi-26.1.2-NeoForge-6.1.0.jar": {
+    "configs": {
+      "paxi.mixins.json": {
+        "sha": "21685f08de34da11ccb11a66c73eceb449dcdda01d506d11878c1463076de232",
+        "ref": "paxi.refmap.json",
+        "optional": {}
+      },
+      "paxi_neoforge.mixins.json": {
+        "sha": "d74d45b47f1baca2f2954d31a96e1d7449c94cfc0f64d5e1a9bf1f970e342ca6",
+        "ref": "paxi.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "0829942e0030d421f6dc4224c9fc34c032453746737c7d6fc4e40c328f4afb51"
+  },
+  "Searchables-neoforge-26.1.2-1.0.2.jar": {
+    "configs": {
+      "searchables.mixins.json": {
+        "sha": "338cb8d6297c568e1c101f2fc0b07d4a3108178f2cb2539097092a9032f04fba",
+        "ref": "searchables.refmap.json",
+        "optional": {}
+      },
+      "searchables.neoforge.mixins.json": {
+        "sha": "61aa0f5a18aa9d1ce2be423d44e6590c4c79e681e6063d4579f221b950b0c945",
+        "ref": "searchables.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "85466d9b55239f5a13afcd41ec7eef816074427c5cd1080e740205ab8d7825b3"
+  },
+  "StylishEffects-v26.1.2-mc26.1.x-NeoForge.jar": {
+    "configs": {
+      "stylisheffects.common.mixins.json": {
+        "sha": "046c5fce383c704c0425baba269a692f0c40bf1ae426a07820aa06229b8d42b2",
+        "ref": "",
+        "optional": {
+          "integration.rei.DefaultPotionEffectExclusionZonesMixin": "me/shedaniel/rei/plugin/client/exclusionzones/DefaultPotionEffectExclusionZones"
+        }
+      }
+    },
+    "sha": "0284d1ee464431d74cb0613989fe6f90575d609b0b71a408f94145853a241f34"
+  },
+  "TerraBlender-neoforge-26.1.2-26.1.2.0.3.jar": {
+    "configs": {
+      "terrablender.neoforge.mixins.json": {
+        "sha": "f69116ad8e962e9ed908843b303db19fe002a6549c58aca6d90367fbab3f98d3",
+        "ref": "terrablender.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "0628c8c33b270282b09a650f4ed51382d461d95170c9f017c5812027e261ac72"
+  },
+  "YungsBridges-26.1.2-NeoForge-6.1.0.jar": {
+    "configs": {
+      "yungsbridges.mixins.json": {
+        "sha": "ebd471050a2e46659f162108205349c4539184d82a6ff81b49645b53d2de7a67",
+        "ref": "yungsbridges.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "a384098b746bd4d9c3c35a59aa4cef7610b2c48959926bd39af224139f469f3f"
+  },
+  "YungsCaveBiomes-26.1.2-NeoForge-4.1.1.jar": {
+    "configs": {
+      "yungscavebiomes.mixins.json": {
+        "sha": "c9d8483f0b5b29ddf0b3f283a48e06762890de249fcdf5c035cc677c9ee298f0",
+        "ref": "yungscavebiomes.refmap.json",
+        "optional": {}
+      },
+      "yungscavebiomes_neoforge.mixins.json": {
+        "sha": "ff24d7ddf131150620d2e5102058073a73ce7170fd250994ba13f516013b34e0",
+        "ref": "yungscavebiomes.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "2bff32a14a2945adaa6aa752a0fa1a9da3d410cebaf1fe1b354a9a7ba820412b"
+  },
+  "ae2importexportcard-26.1.2-2.3.1.jar": {
+    "configs": {
+      "ae2importexportcard.mixins.json": {
+        "sha": "5b2fbe4dad1a2bb26caf2894d451925bc7095b8f060bf8781f51cb538387b4a0",
+        "ref": "",
+        "optional": {},
+        "clientOnly": {
+          "AbstractContainerScreenAccessor": "net/minecraft/client/gui/screens/inventory/AbstractContainerScreen"
+        }
+      }
+    },
+    "sha": "4edabdd02315bdc7bae73bf9ac122642e52ac0fc3f8c759642d5c2768a18d6a1"
+  },
+  "amendments-26.1.2-3.1.1-neoforge.jar": {
+    "configs": {
+      "amendments-common.mixins.json": {
+        "sha": "bdaa8792264e07d11936fc0c20e1774e4870894577f23b82beb636eea741fb50",
+        "ref": "",
+        "optional": {
+          "CompatEnvironmentalMudBallMixin": "com/teamabnormals/environmental/common/entity/projectile/ThrownMudBall"
+        }
+      },
+      "amendments.mixins.json": {
+        "sha": "9c6b2d1d4dae1c2c990bd5361908e99c8388bffec445f1dbde52283a7d1e47f2",
+        "ref": "",
+        "optional": {
+          "CompatEBEMixin": "foundationgames/enhancedblockentities/EnhancedBlockEntityRegistry"
+        }
+      }
+    },
+    "sha": "76500a976d0b9c9582a0e50afca0e0fec7487654369dd5b0101844753ee0763a"
+  },
+  "applied-generators-0.3.3-26.1.2.jar": {
+    "configs": {
+      "appgen.mixins.json": {
+        "sha": "4d8baf7c0cddb3edfe8dc9f6546e7fda5de3ff189f317dc77ee9250dd2e918c3",
+        "ref": "appgen.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "2b20973c83aad059b105c7f0a737f026969c28af69fa3be04c91668b2b080d98"
+  },
+  "asphodel_api-1.4.4-26.1.2-neoforge.jar": {
+    "configs": {
+      "asphodel_api.mixins.json": {
+        "sha": "03155d67f07682a0c01308999ec0af86e162723d6e3a5e54fdf865a97a5d49f0",
+        "ref": "asphodel_api.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "6bdc0229e3a700687aee9b64c2e4e56568c5050e20d6f165fed2ef8e4dc79134"
+  },
+  "baguettelib-26.1.2-NeoForge-2.0.7.jar": {
+    "configs": {
+      "baguettelib.mixins.json": {
+        "sha": "b093d9ab6547ed1efe0698e66b8ad42d37df87c65b714ceb1dfcb9998fab629c",
+        "ref": "baguettelib.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "a7430f74b6d36ab6ce92a52e726f9d1c821f6e1dec9893021675258d6ec28e36"
+  },
+  "bakeries-neoforge-26.1.2-1.0.0.jar": {
+    "configs": {
+      "bakeries.mixins.json": {
+        "sha": "514c2bf180944d4bf1afa407db55cfdd0b7283bf05e228f7521aea0166fc3e55",
+        "ref": "",
+        "optional": {},
+        "clientOnly": {
+          "ClientAdvancementsMixin": "net/minecraft/client/multiplayer/ClientAdvancements"
+        }
+      }
+    },
+    "sha": "e0fd4ea10c532908829e46d4553683ab9de5087d871d4b53fe44d12ad2df2c55"
+  },
+  "better_lib-neoforge-26.1-2.1.3.jar": {
+    "configs": {
+      "better_lib.mixins.json": {
+        "sha": "13cf99fa7c52197e2316187bf4e369ac01cfffa118142034d91567f2357a1bed",
+        "ref": "${mod_id}.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "d55da87e81aa411d43d5688e1cf9e4123814bde90ec47c3e304aa3c7a2e68559"
+  },
+  "biomemusic-26.1-4.3.jar": {
+    "configs": {
+      "biomemusic.mixins.json": {
+        "sha": "5307873f4eaf4114fd15055a11d991a3fcc253c5df473d74924d8aba6462e52a",
+        "ref": "biomemusic.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "51603b4e411cdac28692b2e866e98458636705108199fb2f294eb2ef732e77b0"
+  },
+  "biomespy-neoforge-26.1-1.3.2.jar": {
+    "configs": {
+      "biomespy.mixins.json": {
+        "sha": "637f4c6bc23e434f9269237395aa49b529cd8ed40266535e5a976f1bf2ad4fff",
+        "ref": "biomespy.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "7c92792abf845fc544cca99f4e4e30c1c3c354a61c14cfe19af1d57a6265f255"
+  },
+  "camera-neoforge-1.1.11-26.1.2.jar": {
+    "configs": {
+      "camera.mixins.json": {
+        "sha": "b90a5902d85971d9f7fce4843a41c67ef4a3d11edc232756acd6a6373d2ca7de",
+        "ref": "camera.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "6969f83a2aa777d59019993de6fb5b59f2686459cf2f3f818027cc16c517237c"
+  },
+  "chunkloaders-1.2.9-neoforge-mc26.1.jar": {
+    "configs": {
+      "chunkloaders.mixins.json": {
+        "sha": "c74848f2df8d85520c01bbb775dff858971962b1f147e9e61ebdd8466a5a7bf9",
+        "ref": "",
+        "optional": {},
+        "clientOnly": {
+          "KeyMappingCategoryMixin": "net/minecraft/client/KeyMapping$Category"
+        }
+      }
+    },
+    "sha": "2c0563c7ca33abd9aa6f48469bc60f6ddef82080f377f486dfacb7c0ce034c3a"
+  },
+  "citadelneoforge-26.1-1.2.0.jar": {
+    "configs": {
+      "citadel.mixins.json": {
+        "sha": "35e869a776033e4e2fa1bb1b98c28f259769aef2f7f6cc8d7da3cf0b240ab6f1",
+        "ref": "citadel.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "a26b99c64035f56b1d16bf07d437dae3e813cdbf5ead5e093e956417adf1a63d"
+  },
+  "croptopia-neoforge-26.1.2-4.4.0.jar": {
+    "configs": {
+      "croptopia.mixins.json": {
+        "sha": "e04b00986dea2bcc7ba196ea864868b91f5d5f9e39692206ea170dff38c93d25",
+        "ref": "croptopia.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "b1a95c60ca0bc824e2dac55d1e8910d09e614af98363d401fcbb40a219676c1c"
+  },
+  "cupboard-26.1-4.1.jar": {
+    "configs": {
+      "cupboard.mixins.json": {
+        "sha": "bc9e9ae0f789df1748cf30f2e2612f4af87239686a2c14968e53925ffef9b329",
+        "ref": "cupboard.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "ad4317f0ca53e3c88503a413715aaa1c9ae6a4cec0a81fc74e31da5a7d49a521"
+  },
+  "curios-neoforge-15.0.1-26.1.2.jar": {
+    "configs": {
+      "curios.mixins.json": {
+        "sha": "3f36bf44a9c525069a70ee2f9ac4482fa250b22c1d31ad8255266d336624cc10",
+        "ref": "curios.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "defb614187b56b14a373715393b81faf589e4170c42bed219a49988e2c28a350"
+  },
+  "dankstorage-neoforge-26.1.2-2.jar": {
+    "configs": {
+      "dankstorage.mixins.json": {
+        "sha": "05279dea8d1b6b82e79d6ad88aaacef4954857a15cca4cb589e2a1c77a7194d2",
+        "ref": "dankstorage.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "43425188398e285b372f7977aa66945b15dc3bb35290d1df9e9698bc06cfdaef"
+  },
+  "deimos-26.1.2-neoforge-2.9.jar": {
+    "configs": {
+      "deimos.mixins.json": {
+        "sha": "c8683f6d5d9b38cd08683ca9e047c0fc5d738a6f07649637627c755e9b7c9234",
+        "ref": "deimos.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "b09ef9d42a2e05dab1b705cecba8cbb962a7674c14ded7c9c2ccc54662b7c798"
+  },
+  "dirigo-neoforge-26.1.2-1.3.0.jar": {
+    "configs": {
+      "dirigo.common.client.mixins.json": {
+        "sha": "985960bdca3ab529a8d6ebe3681902b6ebbb3871f2ed40a4cf85ddbcfa38dcb3",
+        "ref": "dirigo.refmap.json",
+        "optional": {}
+      },
+      "dirigo.common.mixins.json": {
+        "sha": "5789974c2d2338088455677a5e0e7deb85b8ea540e0d7a239501e5e875dd4d68",
+        "ref": "dirigo.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "94ff6ebe25b37b73bb79346e9569e4dd83b0a4f2a33ca22a084d778d45bdb3c6"
+  },
+  "drippyloadingscreen_neoforge_3.2.1_MC_26.1.2.jar": {
+    "configs": {
+      "drippyloadingscreen.mixins.json": {
+        "sha": "d279a003c5eca31591709eaebf4b0abb595ec5519eb1bea2bfed41fa16b0ecec",
+        "ref": "drippyloadingscreen.refmap.json",
+        "optional": {}
+      },
+      "drippyloadingscreen.neoforge.mixins.json": {
+        "sha": "96146d4fdfed83f5d28194e776f6268e0c3f87e13625968de01a0bb8abf1bf09",
+        "ref": "drippyloadingscreen.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "14f62deafa5a1caceb4ab89b83b8e89f01e83424b4819fb0dd81a9bba394307a"
+  },
+  "embersquesting-neoforge-26.1-1.12.0.jar": {
+    "configs": {
+      "embersquesting.mixins.json": {
+        "sha": "672e9153d39c60d6f21756bc58ab7e90591a3abbb1b95ba83631710c7b11b14a",
+        "ref": "",
+        "optional": {
+          "compat.SearchProviderImplMixin": "me/shedaniel/rei/impl/client/search/SearchProviderImpl"
+        }
+      },
+      "embersquesting.neoforge.mixins.json": {
+        "sha": "25d74c928c18d1b43e6c18a598ed71511ed9403d92c3f13cf5a369b633e5668c",
+        "ref": "",
+        "optional": {
+          "compat.AlchemyArrayBlockMixin": "com/breakinblocks/neovitae/common/block/AlchemyArrayBlock"
+        }
+      }
+    },
+    "sha": "682174e7108cf0ae50032309703862df62413e0e57db29ab513ecfbc725a2f86"
+  },
+  "entityculling-neoforge-1.12.3-mc26.1.2.jar": {
+    "configs": {
+      "entityculling.mixins.json": {
+        "sha": "feb0294db46dc3b9e801506ebe0535f4e716372647097abf3014e25a700d7d61",
+        "ref": "entityculling.refmap.mixins.json",
+        "optional": {}
+      }
+    },
+    "sha": "f2f010177dae2ba01a1cacd7bc346063dc94d4eebeaa458bb44a964bc9e61ae9"
+  },
+  "epherolib-neoforge-26.1-1.3.0.jar": {
+    "configs": {
+      "epherolib.mixins.json": {
+        "sha": "e05c06b40830711f2c2119b61e91455d28635991cfdbc5fd118f06dfc1f806e1",
+        "ref": "epherolib.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "209dd8b39fc56ca251963c93060f688683f43706c007653d37fd2a8273763069"
+  },
+  "fancymenu_neoforge_3.11.2_MC_26.1.2.jar": {
+    "configs": {
+      "fancymenu.mixins.json": {
+        "sha": "667b3bf69d1e2c0220554793de2e32545995f4de02e09f6ebb42173ddea8d4ba",
+        "ref": "fancymenu.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "7a246ac4649d2b2c8c4997646ce18e89445021532423d1fb15d7c871ad9f8fe8"
+  },
+  "forbidden_arcanus-26.1.2-2.8.0.jar": {
+    "configs": {
+      "forbidden_arcanus.mixins.json": {
+        "sha": "be46e8302a462d82e2c4553f1f9d2306d72fcb4e775bad9bd43e231d18849f3a",
+        "ref": "forbidden_arcanus.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "5c3e70a92234b6f2eee087b9a173133e927ac69f95f4b9cc1c059b474bf27e31"
+  },
+  "framework-neoforge-26.1.2-0.13.23.jar": {
+    "configs": {
+      "framework.common.mixins.json": {
+        "sha": "9d10b83fe4cad6db17285abee1ca61150090bbaa358c080b64e60ac294ac38c2",
+        "ref": "framework.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "5c5a51df7236e456fe5e62c757839e3e13a34c8ba96c306139114f1a4b7a8b71"
+  },
+  "hapi-neoforge-26.1.2-1.2.1.jar": {
+    "configs": {
+      "hapi.forge.mixins.json": {
+        "sha": "c1a6c7cefaaccba650f8888c379fa16cd72dabaae94c9959884cf55b52383b59",
+        "ref": "hapi.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "4f8dea21a7a8e593b9036015904f743b8fac50e468cd4dac62aeb06dd5eb95bb"
+  },
+  "hybrid_birds-neoforge-26.1.2-1.3.4.jar": {
+    "configs": {
+      "hybrid_birds.forge.mixins.json": {
+        "sha": "f5a2a124ba7130657a37caebbdda9b368a40e9b0c180050bc749397de749b52c",
+        "ref": "hybrid_birds.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "3e6dae8f47205920e17b19378c0f661ffd857252092bbb598f7dcec90c74d9d2"
+  },
+  "iris-neoforge-1.11.4+mc26.1.2.jar": {
+    "configs": {
+      "mixins.iris.compat.sodium.json": {
+        "sha": "375e6da876a991c8fd81042e564f0aafaffa778d1090cd448d1e881190b5d939",
+        "ref": "iris.refmap.json",
+        "optional": {},
+        "plugin": "net.irisshaders.iris.mixin.IrisMixinPlugin",
+        "adapter": "Iris"
+      },
+      "mixins.iris.forge.json": {
+        "sha": "b3d3e65bcfcd9fa0e356a3419958f2581aae9850e9f798c0eeb36ad971ac71f1",
+        "ref": "",
+        "optional": {
+          "MixinGameClientEvents": "com/portingdeadmods/cable_facades/events/GameClientEvents$2",
+          "MixinRenderFlame": "mekanism/client/render/entity/RenderFlame",
+          "MixinRenderMekasuit": "mekanism/client/render/armor/MekaSuitArmor",
+          "MixinRenderSPS": "mekanism/client/render/lib/effect/BillboardingEffectRenderer",
+          "MixinVBOIE": "blusunrize/immersiveengineering/client/utils/IEGLShaders"
+        }
+      },
+      "mixins.iris.json": {
+        "sha": "ed56861f419ce542e0132e58c9ed564da99b0566a58976f9802f92cb8d826351",
+        "ref": "iris.refmap.json",
+        "optional": {},
+        "plugin": "net.irisshaders.iris.mixin.IrisMixinPlugin",
+        "adapter": "Iris"
+      },
+      "mixins.iris.vertexformat.json": {
+        "sha": "053e7901dde75001e510d183713d0fc412b2af0f37ce5417a91d35d241c4a7d9",
+        "ref": "iris.refmap.json",
+        "optional": {},
+        "plugin": "net.irisshaders.iris.mixin.IrisMixinPlugin",
+        "adapter": "Iris"
+      }
+    },
+    "sha": "32d672a890d3c74f75227abc7e7ef048bbb83a799bf46632f03f0583d4c22be5"
+  },
+  "jagmkiwis-neoforge-26.1-1.2.5.jar": {
+    "configs": {
+      "jagmkiwis.mixins.json": {
+        "sha": "7b9daf91f58207e8741db8d406f0466044491f6c181f07f98e2d707c46e5b03b",
+        "ref": "jagmkiwis.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "e2cce6f16cb46f3647874c4a23cb5854ade4185e4f9cb6da48c1be6c8da7f009"
+  },
+  "jeiworldgen-neoforge-26.1.2-1.4.5.jar": {
+    "configs": {
+      "jeiworldgen.mixins.json": {
+        "sha": "970cf28aa6669554155c3d85caaf24ed3493ed963688edff8a8e828e6ce111be",
+        "ref": "jeiworldgen.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "168fb0a925c43e4c2cbec1164a8065232f5a00e80f7ae5f252893dcd286112b0"
+  },
+  "justdirethings-1.6.11.jar": {
+    "configs": {
+      "mixins.justdirethings.json": {
+        "sha": "b02d6191c1376b6e772dd86d209c719e0bb0339927515988731362bb5d81538f",
+        "ref": "mixins.justdirethings.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "27d26abcba9607b0c069de316541c781aebbbb167b1553aea6ca6934d3219436"
+  },
+  "kubejs-neoforge-26.1.2-8.0.9.jar": {
+    "configs": {
+      "kubejs.mixins.json": {
+        "sha": "f9b88efc87717c9f43e26aa85b834ec8c2879f8fae71fdf0700881feaa86a2e0",
+        "ref": "",
+        "optional": {},
+        "clientOnly": {
+          "DebugScreenOverlayMixin": "net/minecraft/client/gui/components/DebugScreenOverlay"
+        }
+      }
+    },
+    "sha": "f208362cb1057c9ab994685dcb103f92cc320c83f96425e19cb96a097d85e959"
+  },
+  "laserbridges-26.1.2-neoforge-6.3.jar": {
+    "configs": {
+      "laserbridges.mixins.json": {
+        "sha": "d17156b5c755e053395be1efdb9f9ed9a826944763a86531cafc81ccd5019c5b",
+        "ref": "laserbridges.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "ae58ee8e5e8df5f1d3f41ed464ce789aa43c937e2e0268335006cec5cd52fb4f"
+  },
+  "livingthings-neoforge-26.1.2-2.3.2.jar": {
+    "configs": {
+      "livingthings.mixins.json": {
+        "sha": "dab984f293f775bc2393debd2d7e715d91d648232391d12660a5cca34f36c906",
+        "ref": "livingthings.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "fda6d7e5045e6c46d358f8425c1712a8f290a70ba11ca7903a50c125baaf85ab"
+  },
+  "lootr-neoforge-26.1.2-1.23.38.123.jar": {
+    "configs": {
+      "lootr-common.mixins.json": {
+        "sha": "950125ed1f262fe7bbc876129972e7eeef000742097e9b269332e00191b8665e",
+        "ref": "",
+        "optional": {
+          "integration.create.MixinSchematicPrinter": "com/simibubi/create/content/schematics/SchematicPrinter"
+        }
+      }
+    },
+    "sha": "ee1b35b0ddb890936795031859ad99a2cc1b6f88a46769303bca8e0b4b1ac048"
+  },
+  "mavapi-neoforge-2.4.0+26.1.2.jar": {
+    "configs": {
+      "mavapi-neoforge.mixins.json": {
+        "sha": "2792d781eb095545020042d0e480c08ca1820267b91d10cd630988cebd7ba0e5",
+        "ref": "mavapi-neoforge.refmap.json",
+        "optional": {}
+      },
+      "mavapi.mixins.json": {
+        "sha": "5f9385e23c6ba236ed1153c67e1b83d718f7b762a1f7e96fbb9db1e01560743d",
+        "ref": "mavapi.refmap.json",
+        "optional": {},
+        "clientOnly": {
+          "client.AxolotlRenderStateMixin": "net/minecraft/client/renderer/entity/state/AxolotlRenderState"
+        }
+      }
+    },
+    "sha": "6a18bc516a4a9a779e86d051f03b6b6b80f8d75241faf3ceb55f72f109307b5c"
+  },
+  "mavm-neoforge-2.2.0+26.1.2.jar": {
+    "configs": {
+      "mavm.mixins.json": {
+        "sha": "7e0ee51017f15e3961e83f8346b92982bd62b0a02d2b0f7b80617a15c4d91387",
+        "ref": "mavapi.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "13113bc7403dbc3f91f2c4cf62cd9cac6a65ba90c76bf16192683500615ebbc8"
+  },
+  "mekanism_extras-26.1.2-1.4.2-fix7-atm11-0.9.0.jar": {
+    "configs": {
+      "mekextra.mixins.json": {
+        "sha": "1a545f099449bab124fedc8d2c93330199c9d65811dcc4d577f0e05163acac20",
+        "ref": "",
+        "optional": {
+          "client.recipe_viewer.emi.MixinMekanismEmi": "mekanism/client/recipe_viewer/emi/MekanismEmi"
+        }
+      }
+    },
+    "sha": "17d12397ec2e5ddf56384bc4be9132367d99c2fea372bfc415591e82b98cf815"
+  },
+  "mixintrace-1.0-26.1-universal.jar": {
+    "configs": {
+      "mixintrace.mixins.json": {
+        "sha": "0b4e829bd7ac9d8d9dbe5990164ff5a2e36a23c00cd4df6bd036a66e5f8d4abe",
+        "ref": "mixintrace-refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "63aa32aebc9bc83585a52559370aaa0274cf5994d3e4aefd705eabe76146d2fa"
+  },
+  "modernfix-neoforge-5.27.27-mc26.1.2.jar": {
+    "configs": {
+      "modernfix-modernfix.mixins.json": {
+        "sha": "ff673286793c6534300b9ad148bea727a327f9b640dbdc9d1e14cfb695b693bd",
+        "ref": "",
+        "optional": {
+          "bugfix.unsafe_modded_shape_caches.ShapeCacheRSMixin": "com/refinedmods/refinedstorage/block/shape/ShapeCache"
+        }
+      }
+    },
+    "sha": "d6e9c95e173089029c54d4985d4bd89c11260b60707a1e5cff92ec22eb078329"
+  },
+  "modonomicon-26.1.2-neoforge-2.25.0.jar": {
+    "configs": {
+      "modonomicon.neoforge.mixins.json": {
+        "sha": "63a2dc3e5e921195768cbdfdc4777898197310a617001a76233cddc0ee83be70",
+        "ref": "modonomicon.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "50f9694f8cea844bc694729419a0b825a8a2391084262c970581742a08c22214"
+  },
+  "moreoverlays-1.24.4-mc26.1.2-neoforge.jar": {
+    "configs": {
+      "moreoverlays.mixin.json": {
+        "sha": "de3018b30d7f5e07aa46d12bd5c3472ff21c87a9ad8ab5c3a9fabc721a07aed7",
+        "ref": "moreoverlays.mixin-refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "c493dc1570d008c5a9fb55466fc3b35b25a43d4250956a837365ea3648dc9df1"
+  },
+  "netherportalfix-neoforge-26.1-26.1.0.1.jar": {
+    "configs": {
+      "netherportalfix.mixins.json": {
+        "sha": "24dfaed9de2999bf41461705a56668cb24a42127fdd50ac36d68b8ac52f6de62",
+        "ref": "netherportalfix.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "b5789acf440bdfdc8c2d118b2842a6ef2812b413d75c150a32d91d4638ac3577"
+  },
+  "occultism-26.1.2-neoforge-1.268.1.jar": {
+    "configs": {
+      "occultism.mixins.json": {
+        "sha": "5096fbfd09ae4680f931be7eda3957d04f5ca179ca7c7c6031672103d6f4e306",
+        "ref": "occultism.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "a8108b5b89b26c2dfd87bebf66b60c4fea1e4071d6ad61a722238a575a865c4e"
+  },
+  "oritechthings-0.1.9.jar": {
+    "configs": {
+      "oritechthings.mixins.json": {
+        "sha": "6db828bab7656107f5512a213fa4fdfe0c222fd772ac605b1e1b1109c4cab05a",
+        "ref": "oritechthings.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "b851c78801e17f5f8234bd29e4897631b29a681e0998b1fbfe3aec6bf890aa97"
+  },
+  "particular-26.1.2-NeoForge-1.6.2.jar": {
+    "configs": {
+      "particular.mixins.json": {
+        "sha": "12faf0d07b1c44c1c072450c79ac7e62f888a8472566d0458150a4a495a594b4",
+        "ref": "particular.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "bfd794dd67c1e6d5fa2b01589dc992cb031193ddcee994b157f181643e02d4d9"
+  },
+  "patchouli-neoforge-26.1-94.jar": {
+    "configs": {
+      "patchouli_xplat.mixins.json": {
+        "sha": "45e793c3921be903664141cd14cba14f3f2bce9e14e8cdc0d5753ca337d59167",
+        "ref": "patchouli.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "00f9e611930614eacd565916c906a4341363e4a43e271c1a01bda8227707dd49"
+  },
+  "productivebees-26.1.2-15.6.0.jar": {
+    "configs": {
+      "productivebees.mixin.json": {
+        "sha": "562dea62ef6cc73ca59e870befff66578871722c4dcbc627bc897a5d4900da5f",
+        "ref": "productivebees.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "0e44d4250f964550bae17f49971cdbb3ada01f7b92e68e34ffad8dd06d76b20f"
+  },
+  "productivefarming-26.1.2-0.14.1.jar": {
+    "configs": {
+      "productivefarming.compat.mixins.json": {
+        "sha": "d9f0bb108f6ca25f921d2109110499b7afd74f62adb55434d630eea851446e5e",
+        "ref": "productivefarming.refmap.json",
+        "optional": {}
+      },
+      "productivefarming.mixin.json": {
+        "sha": "3121c588d16e3de5976cfe623dcab79be076bb38407992f8e7f5db0df1ade44d",
+        "ref": "productivefarming.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "735da0635c18ff6401295fd920e08750404be754121feda0ab62648b9ffdd75c"
+  },
+  "refurbished_furniture-neoforge-26.1.2-1.0.23.jar": {
+    "configs": {
+      "refurbished_furniture.common.mixins.json": {
+        "sha": "7eb33c3b6946accfd4254d09ece21341b3030cea9a203f38811cd88ef223d197",
+        "ref": "refurbished_furniture.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "99a37904af456655e05737b64e38211a36167c4d907c4d2d05fa9a877a5c6abf"
+  },
+  "regions-unexplored-0.7.0+beta4-neoforge-26.1.jar": {
+    "configs": {
+      "regions_unexplored.mixins.json": {
+        "sha": "3c91a68f5ba30923d152f79c388466a18010095699b650735a6d5c4380a530fc",
+        "ref": "",
+        "optional": {},
+        "clientOnly": {
+          "removals.BiomeListMixin": "net/minecraft/client/gui/screens/CreateBuffetWorldScreen$BiomeList"
+        }
+      }
+    },
+    "sha": "a4be3aa0c3e0474b943860cd0c51fa0469c5ea1f717fe12cebd5e054f001758c"
+  },
+  "rspolymorph-neoforge-26.1.2-1.3.0.jar": {
+    "configs": {
+      "rspolymorph-common.mixins.json": {
+        "sha": "14f57c4c0a5188fa6d8f5f62437582f0e8ff96c5d790807a574a16280273a7ba",
+        "ref": "rspolymorph.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "c46b7895be259c91aee4b8b2cf3f1cc1aa1987003f8409987f0b44a8ce565fd9"
+  },
+  "skinlayers3d-neoforge-1.12.0-mc26.1.2.jar": {
+    "configs": {
+      "skinlayers3d.mixins.json": {
+        "sha": "132631c8e3c9de09b25e19ab7997d44ef8648894e303f81b821df7d8833cdc5d",
+        "ref": "skinlayers3d.refmap.mixins.json",
+        "optional": {}
+      }
+    },
+    "sha": "6d84eff0e6a4620be2772f7b01700ff7e337784fb6ab95dc8ef7e227ddfc9f97"
+  },
+  "smartfeedingtroughs-neoforge-26.1.2-1.2.0.jar": {
+    "configs": {
+      "smartfeedingtroughs.common.client.mixins.json": {
+        "sha": "70dcb5305344a8dad8d6cb142ed0314f7623f19bfd2835c9a282bdcc197a87dc",
+        "ref": "smartfeedingtroughs.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "33bf69dac4e93b2b44f9f5d9cfd4f6279fe4f33cbd29330f863c29f4eecf2164"
+  },
+  "smithingtemplateviewer-1.1.0.jar": {
+    "configs": {
+      "smithingtemplateviewer.mixins.json": {
+        "sha": "64517342ca9e0fe536f016e0f3201f6c27e7023556920ba6b6564c6f4cf24f25",
+        "ref": "smithingtemplateviewer.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "32020b9f3193ae70bd8e8f907576ae8e2cb5118d0f9decab9b72696767e885ad"
+  },
+  "sound-physics-remastered-neoforge-1.5.5-26.1.2.jar": {
+    "configs": {
+      "sound_physics_remastered.mixins.json": {
+        "sha": "60ce653f582b42c4c4721f469778222829c365cacba627fbcf978cd190a534c9",
+        "ref": "sound_physics_remastered.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "35605b2eed527e6bfd02f68c38f156311e912b89a1ebf08c56de32130cf4bd35"
+  },
+  "sparsestructures-neoforge-26.1.2-3.1.2.jar": {
+    "configs": {
+      "sparsestructures.mixins.json": {
+        "sha": "b2fe63f4f11a942fbfbf2189e5a685785ed3087782e20c66708257ef420db273",
+        "ref": "sparsestructures.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "0f6909ee9d1d0bf96b8e5e02acf8eb54b6346bda9929e410ca622d3e33bbcaf4"
+  },
+  "stepcrafter-neoforge-26.1.2-1.0.6.jar": {
+    "configs": {
+      "stepcrafter.mixins.json": {
+        "sha": "03d41a7ae08be3bcb77eccf00482762c2946a50c3ada2c34a6e5be674518d5f4",
+        "ref": "",
+        "optional": {},
+        "clientOnly": {
+          "AbstractContainerScreenAccessor": "net/minecraft/client/gui/screens/inventory/AbstractContainerScreen"
+        }
+      }
+    },
+    "sha": "3e93411f64a98b66412a49895dadfb72e56674334d6b206e58b19dbcd3c4ec49"
+  },
+  "supplementaries-26.1.2-4.0.4-neoforge.jar": {
+    "configs": {
+      "supplementaries-common.mixins.json": {
+        "sha": "644b59d01e177bb76441c434c76804a036f64071be738fdfab206d5ec0400414",
+        "ref": "",
+        "optional": {
+          "compat.CompatEnvironmentalMudBallMixin": "com/teamabnormals/environmental/common/entity/projectile/ThrownMudBall"
+        }
+      }
+    },
+    "sha": "8c818e3f2ccfefb2a94b15ee4c2767afb807aa5a9086615e1eee0cc6928c511a"
+  },
+  "torchmaster-neoforge-26.1.2-26.1.2-1.0.0.jar": {
+    "configs": {
+      "torchmaster.mixins.json": {
+        "sha": "dcd57129646d54850ff72241646474846ab3f79e9ba117421739da898e59aeb8",
+        "ref": "torchmaster.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "7cff62fdc3affda8d2fad492887777375f9f61390c0757da3e3aaff383c12de1"
+  },
+  "transmog-neoforge-1.8.0+26.1.jar": {
+    "configs": {
+      "mixins.transmog.common.json": {
+        "sha": "711abb55434d5c2fbe6d368ec112cb3e7ed87f9bf3ac264a110cbb0425c98826",
+        "ref": "transmog-neoforge-1.8.0+26.1-refmap.json",
+        "optional": {}
+      },
+      "mixins.transmog.neoforge.json": {
+        "sha": "6c81d6f44d9481b6932fe7caadcf3c07f2556c6aaa19adaa34d86b3fdcefa5be",
+        "ref": "",
+        "optional": {
+          "CuriosLayerMixin": "top/theillusivec4/curios/client/render/CuriosLayer"
+        }
+      }
+    },
+    "sha": "71236a1adcec1a6186828c49dd22d330054db30f7372b8d8be25a1c58d704ba7"
+  },
+  "underground_village-neoforge-26.1-2.1.1.jar": {
+    "configs": {
+      "underground_village.mixins.json": {
+        "sha": "ef9436c8ee5753f46875ab58b2998a1e3e63f61c254352039bcc79b0fc2418de",
+        "ref": "underground_village.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "be0b37be8361defb258c90c0316f3df3f1d8f03861703972573f6c13ef58038b"
+  },
+  "wcwt-26.1.2-0.0.2.jar": {
+    "configs": {
+      "wcwt.mixins.json": {
+        "sha": "549653b22821a07035077e32ee11e4b92816795f1a690d65600bb6e9474b5c90",
+        "ref": "",
+        "optional": {
+          "WcwtPlusMappingScreenMixin": "com/extendedae_plus/client/screen/RecipeTypeMappingScreen"
+        }
+      }
+    },
+    "sha": "f9bbc7728fbdc6e210fae390c4ca0a112a283b5535ead42e40375898debe2174"
+  },
+  "xaeroworldmap-neoforge-26.1.2-1.47.2.jar": {
+    "configs": {
+      "xaeroworldmap.mixins.json": {
+        "sha": "910cb205e0906537dc9f7c8a1247e1943f206dec49381d957e7fee265c07232c",
+        "ref": "xaeroworldmap.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "a22783ba8e31f66cee46f2a82347d80c28eba349ada5a7e110f28cb4f2a58b5b"
+  },
+  "yet_another_config_lib_v3-3.9.12-26.1-neoforge.jar": {
+    "configs": {
+      "yacl.mixins.json": {
+        "sha": "d1d52cd6d09133d6fd3933b019717cc27a198a0adacb3f4064770b94a09931d0",
+        "ref": "yet_another_config_lib_v3.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "c20ae5de4b86999f5256d36b48c742a1346766b6ca15b46332103f78ccf728e3"
+  },
+  "animal_pen-neoforge-26.1-2.6.0.jar": {
+    "configs": {
+      "animal_pen.mixins.json": {
+        "sha": "25e53ecfe6c8ee9725eced81f79cb39b9b2824e8628dc2f94c6f15ebf452c6f0",
+        "ref": "",
+        "optional": {},
+        "clientOnly": {
+          "MinecraftAccessor": "net/minecraft/client/Minecraft"
+        }
+      }
+    },
+    "sha": "a41927ed7be8ecb29ecc17be5a7d9f4cc7a7664529685bd0386d9f9b75123653"
+  },
+  "Glassential-renewed-26.1.2-5.0.4.jar": {
+    "configs": {
+      "glassential.mixins.json": {
+        "sha": "efcf9462b35707653b65c9a01cc22474686baa80d8807ba18456122f2ab99266",
+        "ref": "glassential.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "08f569aa5ffb104e2f818c32013ba3f8cbd04aa12a628c1ae2d925e5e8bed312"
+  },
+  "Botania-Revived-26.1.2-3.0.7-NeoForge.jar": {
+    "configs": {
+      "botania.mixins.json": {
+        "sha": "38b3c794f5cb86b4cb4a93a2723510549d0d4bc73563f09a1efa5c1800a93d5a",
+        "ref": "",
+        "optional": {
+          "client.FractalSmallFontRendererMixin": "de/dafuqs/fractal/impl/client/SmallFontRenderer"
+        }
+      }
+    },
+    "sha": "cea8dc9927b9e7b7496f0f4d01426b65486fae40fef174ba8f448947be273c7e"
+  },
+  "DecorativeBlocks-Reborn-neoforge-26.1.2-8.0.1.jar": {
+    "configs": {
+      "decorative_blocks.mixins.json": {
+        "sha": "904e2e1500e4a2760d1a2a22ddc155e9e1cd4b2767719eca35af061012846229",
+        "ref": "decorative_blocks.refmap.json",
+        "optional": {}
+      },
+      "decorative_blocks.neoforge.mixins.json": {
+        "sha": "faf80956b94a9dbf04b9787bbf35aca75559fda8bce5b169c44a6aa3f5341621",
+        "ref": "decorative_blocks.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "f583101c7b7b6905428214fb75461d13b36b189f639822b742204742d31c5975"
+  },
+  "FruitfulFun-mc26.1-NeoForge-26.1.4.jar": {
+    "configs": {
+      "fabric.mod.json": {
+        "sha": "02914706e04ae9a8513f4bdddd750980bee895c3bdce9368495096644469dadf",
+        "version": "26.1.4+neoforge",
+        "ref": "",
+        "optional": {}
+      }
+    },
+    "sha": "884047f59a69968fc97714f450fc6cd94d133019c6ddaa915583715288377b42"
+  },
+  "player_activity_view-26.1.2-neoforge-26.1.2.78-1.0.7.jar": {
+    "configs": {
+      "player_activity_view.mixins.json": {
+        "sha": "ed3b456ff1c3407674c23be168bc0cb5eb67ee2a9ec08ce66e5aef4aebda26bd",
+        "ref": "player_activity_view.refmap.json",
+        "optional": {}
+      }
+    },
+    "sha": "0e4c0afff856e01f57c88a808ef01b44a1b6ecad6992e89da35c76499336fbb5"
+  },
+  "arcadia-pets-neoforge-26.1.2-2.0.7.jar": {
+    "configs": {
+      "arcadia_pets.mixins.json": {
+        "sha": "1367765afa747855de6e7efe565a90724a8c5073552cd6f56c1f9c421bdb4cef",
+        "ref": "",
+        "optional": {
+          "AlmanacOptimizationMixin": "com/frikinjay/almanac/util/ItemNBTUtil"
+        }
+      }
+    },
+    "sha": "60878d21e83597a534146b8a92ece2e27ef9aec96840c4754e796e9aad316b89"
+  },
+  "energizedpower-3.0.13-26.1.x-neoforge.jar": {
+    "configs": {
+      "energizedpower.mixins.json": {
+        "sha": "df2eb9734db4808546729babce177c7247a23dd9af1cae0c3f0ab7612674dd69",
+        "ref": "",
+        "optional": {
+          "integration.rrv.RecipeViewMenuMixin": "cc/cassian/rrv/common/recipe/inventory/RecipeViewMenu",
+          "integration.rrv.RecipeTransferDataAccessor": "cc/cassian/rrv/common/recipe/inventory/RecipeTransferData",
+          "integration.rrv.RecipeViewScreenMixin": "cc/cassian/rrv/common/recipe/inventory/RecipeViewScreen",
+          "integration.rrv.recipe.CraftingClientRecipeMixin": "cc/cassian/rrv/common/builtin/crafting/CraftingClientRecipe",
+          "integration.rrv.recipe.StonecutterClientRecipeMixin": "cc/cassian/rrv/common/builtin/stonecutting/StonecutterClientRecipe",
+          "integration.rrv.recipe.StonecutterClientRecipeTypeMixin": "cc/cassian/rrv/common/builtin/stonecutting/StonecutterClientRecipeType"
+        }
+      }
+    },
+    "sha": "9edd422a76f49ba8cb4a63f6643890d7d6060cf1de11b495a4ad3764cc400464"
+  }
+}

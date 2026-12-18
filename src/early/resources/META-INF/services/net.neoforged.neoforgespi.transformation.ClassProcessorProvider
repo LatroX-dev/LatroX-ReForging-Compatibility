@@ -48,3 +48,6 @@ net.latrox.reforging.clientedge.DailyShopRotationProvider
 net.latrox.reforging.clientedge.EmiModSortProvider
 net.latrox.reforging.supplementaries.ShulkerShellCompatProvider
 net.latrox.reforging.ae2curios.Ae2CuriosCompatProvider
+net.latrox.reforging.bakeries.loader.DescriptorPackProvider
+net.latrox.reforging.bakeries.loader.TagCacheBindingProvider
+net.latrox.reforging.bakeries.loader.SharedMethodBindingProvider

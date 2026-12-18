@@ -1,0 +1,42 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.latrox.reforging.resourcecompat.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "BotaniaGiftLootMixin",
+    "OccultismBookCategoryMixin",
+    "SushiCuttingPlacementMixin",
+    "EssenceTransformPlacementMixin",
+    "SushiFermentingPlacementMixin",
+    "HolderCallbacksMixin",
+    "AssetResourceMixin",
+    "LootContextRegistryAccessor",
+    "WorldgenGroupMixin",
+    "AliBakeriesRarityMixin",
+    "FtbicRawMaterialsMixin",
+    "ClibanoAlloyingSpecialMixin",
+    "EmptyFuelCanisterMixin",
+    "RecursivePatternSpecialMixin",
+    "StorageCompactingSpecialMixin",
+    "SushiFluidOnlySpecialMixin",
+    "WorldgenHeightmapMixin",
+    "Ae2JadeProviderMixin"
+  ],
+  "client": [
+    "EntityIconLoaderMixin",
+    "ExperienceFluidMixin",
+    "PackAssetPathMixin",
+    "AtlasAnimationsMixin",
+    "WorldgenHeightmapInfoMixin",
+    "MoreOverlaysEmiSearchMixin",
+    "PatchouliEmiBindingsMixin",
+    "ProductiveFarmingTooltipMixin",
+    "GuideMeTooltipMixin",
+    "SessionTooltipMixin",
+    "CloseTooltipSearchMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

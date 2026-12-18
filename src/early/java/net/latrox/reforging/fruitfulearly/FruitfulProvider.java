@@ -23,7 +23,7 @@ public final class FruitfulProvider implements ClassProcessorProvider {
  public static final String CURRENT_HANDLER="(Lnet/minecraft/world/inventory/AbstractContainerMenu;Lmezz/jei/api/recipe/types/IRecipeType;)Ljava/util/Optional;";
  public static final String TARGET="snownee/fruits/mixin/MixinPlugin";
  public static final String COOKING="snownee/fruits/mixin/fd/CookingPotRecipeMixin";
- public static final String HASH="69819ef06c000a96b9348450dc680e74425deffd6a8dfd8916f2165fbf543d5d";
+ public static final String HASH="41fcad7760951d947baef4060408ddc34fda42a4b38e0aef1c65b777ca4a1f2c";
  public static final String COOKING_HASH="4bb310d6d7e4733efc076d6dfc2fc73376a04fc9b343be281fbe3f4190e67131";
  public static final List<String> REPLACED=List.of("snownee.fruits.mixin.fd.CookingPotRecipeBuilderMixin","snownee.fruits.mixin.fd.CuttingBoardRecipeBuilderMixin");
  private static final String NN="net/minecraft/core/NonNullList";

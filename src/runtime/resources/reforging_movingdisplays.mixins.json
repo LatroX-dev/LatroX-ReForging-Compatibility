@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.latrox.reforging.movingdisplays.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "plugin": "net.latrox.reforging.movingdisplays.MovingDisplayPlugin",
+  "client": [
+    "GlobalDisplays",
+    "LiteralSeparator",
+    "StorageVariants",
+    "RegisterDisplays"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

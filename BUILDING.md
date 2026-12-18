@@ -10,7 +10,7 @@ Use the tag that matches the version you want. The root [build.py](build.py) com
 
 ## 2. Supply libraries
 
-The [library inventory](build-support/libraries.json) lists the 59 compile inputs in classpath order with their exact filenames and SHA-256 digests. Obtain them from your own matching Minecraft 26.1.2 installation, NeoForge 26.1.2.130 installation and ReForging 0.84.1 mod set. Include the **patched client** and the **universal NeoForge** JARs. A dedicated server installation alone lacks the client APIs used by the rendering hooks.
+The [library inventory](build-support/libraries.json) lists the 79 compile inputs in classpath order with their exact filenames and SHA-256 digests. Obtain them from your own matching Minecraft 26.1.2 installation, NeoForge 26.1.2.130 installation and ReForging 0.85.0 mod set. Include the **patched client** and the **universal NeoForge** JARs. A dedicated server installation alone lacks the client APIs used by the rendering hooks.
 
 Place the libraries under `libraries/` or pass one or more `--libs DIRECTORY` arguments. The script searches these directories recursively and uses only entries matching the locked name and digest. Supply extracted libraries under the listed names or provide these containers for their embedded dependencies.
 
@@ -18,6 +18,8 @@ Place the libraries under `libraries/` or pass one or more `--libs DIRECTORY` ar
 | --- | --- |
 | NeoForge universal | MixinExtras |
 | Embers Questing | LDLib2 |
+| Forgified Fabric API | Fabric resource loader v1 |
+| Dynamic Nutrition | NeoForge 26.x implementation |
 
 
 Missing or mismatched files stop the build with a list of the expected filenames. The script never writes to the input directories. Keep third-party binaries outside version control.

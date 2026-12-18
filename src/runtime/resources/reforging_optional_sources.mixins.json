@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.latrox.reforging.optional.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "plugin": "net.latrox.reforging.optional.OptionalSourcePlugin",
+  "mixins": [
+    "OptionalPermissions"
+  ],
+  "client": [
+    "IncubationSources"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

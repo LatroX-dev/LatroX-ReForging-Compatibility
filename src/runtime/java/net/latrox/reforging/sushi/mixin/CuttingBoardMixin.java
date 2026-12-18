@@ -16,7 +16,7 @@ import com.hrznstudio.titanium.block.tile.ActiveTile;
 import com.hrznstudio.titanium.component.inventory.InventoryComponent;
 import com.hrznstudio.titanium.util.RecipeUtil;
 import com.hrznstudio.titanium.util.TagUtil;
-import net.minecraft.core.BlockPos;
+import net.minecraft.network.protocol.game.ClientboundBlockEntityDataPacket;
 import net.minecraft.core.Direction;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.Identifier;
@@ -34,10 +34,29 @@ import com.buuz135.sushigocrafting.tile.machinery.CuttingBoardTile;
 @Mixin(value = CuttingBoardTile.class, remap = false)
 public abstract class CuttingBoardMixin {
 
+    // Queue the slot update with the block change so a new board exists before its contents arrive.
+    // The default packet uses getUpdateTag, including the TitaniumData wrapper that loadAdditional reads.
+    public ClientboundBlockEntityDataPacket getUpdatePacket() {
+        return ClientboundBlockEntityDataPacket.create((CuttingBoardTile)(Object)this);
+    }
+
     @Shadow @Final private InventoryComponent<CuttingBoardTile> input;
     @Shadow private int click;
     @Shadow public static TagKey<Item> KNIFE;
     @Shadow private boolean accepts(ItemStack stack) { throw new AssertionError(); }
+    @Inject(method = "<init>", at = @At("RETURN"), require = 1)
+    private void reforging$watchInput(CallbackInfo ci) {
+        CuttingBoardTile board = (CuttingBoardTile)(Object)this;
+        var previous = input.getOnSlotChanged();
+        input.setOnSlotChanged((stack, slot) -> {
+            previous.accept(stack, slot);
+            var level = board.getLevel();
+            if (slot == 0 && level != null && !level.isClientSide() && !board.isRemoved()) {
+                board.markForUpdate();
+            }
+        });
+    }
+
     @Inject(method = "<clinit>", at = @At("RETURN"), require = 1)
     private static void reforging$knife(CallbackInfo ci) {
         KNIFE = TagUtil.getItemTag(Identifier.fromNamespaceAndPath("c", "tools/knives"));

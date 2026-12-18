@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.latrox.reforging.initialization.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "plugin": "net.latrox.reforging.initialization.InitializationPlugin",
+  "mixins": [
+    "FarmDebugMode",
+    "ConfettiPalette"
+  ],
+  "client": [
+    "TrashJeiId"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -8,8 +8,9 @@ import java.util.Set;
 import java.util.concurrent.ConcurrentHashMap;
 import org.slf4j.LoggerFactory;
 
-/** Reads class resources without loading any Minecraft or EMI class during Mixin selection. */
+/** Checks original recipe providers without initializing their classes. */
 public final class NativeRecipeClassGuard {
+    static final String VANILLA_PROVIDER = "dev.emi.emi.VanillaPlugin";
     public static final String COOKING = "dev.emi.emi.recipe.EmiCookingRecipe";
     public static final String CRAFTING = "dev.emi.emi.api.recipe.EmiCraftingRecipe";
     public static final String SHAPED = "dev.emi.emi.recipe.EmiShapedRecipe";
@@ -19,6 +20,7 @@ public final class NativeRecipeClassGuard {
     // Reviewed original class resources from SEMI 1.1.24 and the pack's native machine
     // recipe providers. Changes to unrelated classes do not disable these scoped providers.
     private static final Map<String, String> REVIEWED = Map.ofEntries(
+            Map.entry(VANILLA_PROVIDER, "7acfeb4bb31038699516b7f0301db99a9479474b16e9ab89c7b63723364cbb4a"),
             Map.entry(COOKING, "d63ae9a3c52dee8e3d4bcf803c044400e6d81d6a5a05056e32979f0125ac84f1"),
             Map.entry(CRAFTING, "50cccf07ecdd4338ab96adc3bcdf9a87401f8e0dda85cadeba5b687562affb8d"),
             Map.entry(SHAPED, "c375a7505ee031c1b4415bf09c3baab548ec25a1a6de2a94375fcd9016dabeed"),
@@ -39,6 +41,7 @@ public final class NativeRecipeClassGuard {
     private static final Map<String, Set<String>> REVIEWED_UPDATES = Map.ofEntries(
             Map.entry("com.Infinity.Nexus.Mod.recipe.CrusherRecipes",
                     Set.of("4a93619fb983079b5f170435382ffb070a6bcaa397fd263191a191bbd4cfcfd2")),
+            Map.entry(VANILLA_PROVIDER, Set.of("08b8774959510fcf4e4aba05f3b32300adaca4a1ecce75d877a2aaf162f2ee01")),
             Map.entry(COOKING, Set.of("4990ff3394930630d82b8e4a87c86b0d493b6d63043e06ebaf91a471a9edf3a3")),
             Map.entry(SHAPED, Set.of("8874d6eac889c1a707343ba9a45671cfd40a06810941f827e248a39589a04a5d")),
             Map.entry(SHAPELESS, Set.of("e45324e4e00dc0de67884e8fc2e893c6916424c9c265403fccc19e306a586770")),

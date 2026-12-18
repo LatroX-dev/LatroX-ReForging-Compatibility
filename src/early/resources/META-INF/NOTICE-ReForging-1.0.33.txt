@@ -1,0 +1,1 @@
+MIT-licensed Companion change: coordinate worn backpack placement, CreativeCore bootstrap, Sushi board synchronization, rice cooker fuel and mod resource compatibility.

@@ -10,6 +10,7 @@ import org.objectweb.asm.tree.*;
 public final class InfinityCompatProvider implements ClassProcessorProvider {
     @Override public void createProcessors(Context context, Collector collector) {
         collector.add(new AsgreonProcessor());
+        collector.add(new StructureDirectoryProcessor());
     }
     public static final class AsgreonProcessor implements ClassProcessor, Opcodes {
         public static final String TARGET="com/Infinity/Nexus/Mod/entity/custom/Asgreon";

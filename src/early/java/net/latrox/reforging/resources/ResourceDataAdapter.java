@@ -16,6 +16,12 @@ public final class ResourceDataAdapter {
   }catch(IOException e){throw new UncheckedIOException(e);}
  }
  public static InputStream packMetadata(InputStream original,String packId)throws IOException{
+  if("mod/mcd_potion_core".equals(packId)){
+   byte[] raw=original.readAllBytes();
+   if(!hash(raw).equals("6bc7c8f4f07c5588cd29812e57c528ce107b5497204939eeb74aef46a519ee8d"))return new ByteArrayInputStream(raw);
+   // FollowPotions declared 64 through 81. Keep both legacy fields and express that same range in the new schema.
+   return new ByteArrayInputStream("{\"pack\":{\"pack_format\":81,\"supported_formats\":[64,81],\"description\":\"FollowPotions Mod resources\",\"min_format\":[64,0],\"max_format\":[81,0]}}".getBytes(StandardCharsets.UTF_8));
+  }
   if(!"mod/repurposed_structures_farmers_delight_compat".equals(packId))return original;
   byte[] bytes=original.readAllBytes();
   if(!hash(bytes).equals("a9489a5714fbb3cd690b909198c8ef4f5712a294e14becec32e5faad992ae530"))throw new IOException("Repurposed FD original metadata changed; review schema adapter");

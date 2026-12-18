@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.latrox.reforging.graphics.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "plugin": "net.latrox.reforging.graphics.GeometryPlugin",
+  "client": [
+    "BackpackModelFactory",
+    "BackpackModelShapes",
+    "PetModelBake"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

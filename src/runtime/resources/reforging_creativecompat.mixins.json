@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.latrox.reforging.creativecompat.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["CreativeCoreClientMixin"],
+  "injectors": {"defaultRequire": 1}
+}

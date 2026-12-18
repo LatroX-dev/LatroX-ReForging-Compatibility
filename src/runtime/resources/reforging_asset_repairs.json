@@ -1,0 +1,1770 @@
+{
+  "advanced_ae:models/block/crafting/quantum_core.json": {
+    "bytes": 7673,
+    "sha256": "aef73f1f3cbd251444a14660401fbe867dc9217d70a4433354a436288f498285",
+    "slots": {
+      "missing": "#0"
+    }
+  },
+  "advanced_ae:models/block/crafting/quantum_core_formed_on.json": {
+    "bytes": 8571,
+    "sha256": "0b05c7ff3e863197cecde35ca7686e63a9c878b1dc6028a8fc63c68fc2f55210",
+    "slots": {
+      "missing": "#0"
+    }
+  },
+  "advanced_ae:models/block/reaction_chamber.json": {
+    "bytes": 22576,
+    "sha256": "7b19c11bcdd896c2340ec4570ccae50ce2c0e2b79d5386e68fa195ced0f0e808",
+    "slots": {
+      "missing": "#5"
+    }
+  },
+  "advanced_ae:models/block/reaction_chamber_on.json": {
+    "bytes": 22606,
+    "sha256": "2771100c362d3c9a7ac03e43fd508e44444a773b4b3fca990d4f44a1e594b5b0",
+    "slots": {
+      "missing": "#5"
+    }
+  },
+  "advanced_ae:models/part/quantum_crafter_terminal_on.json": {
+    "bytes": 1248,
+    "sha256": "37a4bd96c69d87e425d97d80eac64c4f0a050486e710ccc1dc4a509cf373b663",
+    "slots": {
+      "particle": "#lightsMedium"
+    }
+  },
+  "alexsmobs:models/item/blood_gun_empty.json": {
+    "bytes": 3,
+    "sha256": "8eb95bcbc154530931e15fc418c8b1fe991095671409552099ea1aa596999ede",
+    "slots": {
+      "particle": "alexsmobs:item/blood_sprayer_empty"
+    }
+  },
+  "alexsmobs:models/item/end_pirate_anchor.json": {
+    "bytes": 1116,
+    "sha256": "f9e94e5c6959f8c5e7d9a7532e1b27a8b10b82672f66dcc6d9693532c7d5321a",
+    "slots": {
+      "particle": "minecraft:block/crying_obsidian"
+    }
+  },
+  "alexsmobs:models/item/end_pirate_anchor_winch.json": {
+    "bytes": 1120,
+    "sha256": "49fdb0b9b4f8fdc38b9a886c03502902abd73814c78bfe6adbeaa4c57266d33e",
+    "slots": {
+      "particle": "minecraft:block/crying_obsidian"
+    }
+  },
+  "alexsmobs:models/item/end_pirate_ship_wheel.json": {
+    "bytes": 1118,
+    "sha256": "38bcbf338fa09a9c4dc63b45bd3a206be867cf4ee0d6905b3502d82e15aaa979",
+    "slots": {
+      "particle": "minecraft:block/end_rod"
+    }
+  },
+  "alexsmobs:models/item/falconry_glove.json": {
+    "bytes": 587,
+    "sha256": "4c2809ef37e8e88c613728c900a633a1d72d331a0a436894303e26342da09c5c",
+    "slots": {
+      "particle": "alexsmobs:item/falconry_glove"
+    }
+  },
+  "alexsmobs:models/item/skelewag_sword.json": {
+    "bytes": 587,
+    "sha256": "4c2809ef37e8e88c613728c900a633a1d72d331a0a436894303e26342da09c5c",
+    "slots": {
+      "particle": "alexsmobs:item/skelewag_sword"
+    }
+  },
+  "alexsmobs:models/item/skelewag_sword_blocking.json": {
+    "bytes": 723,
+    "sha256": "82564382107c2d1365105ee4be24ffae42a75294cd44c2ed5a941b18b3ca9ff8",
+    "slots": {
+      "particle": "alexsmobs:item/skelewag_sword"
+    }
+  },
+  "alexsmobs:models/item/stink_ray.json": {
+    "bytes": 587,
+    "sha256": "4c2809ef37e8e88c613728c900a633a1d72d331a0a436894303e26342da09c5c",
+    "slots": {
+      "particle": "alexsmobs:item/stink_ray"
+    }
+  },
+  "alexsmobs:models/item/stink_ray_hand_base.json": {
+    "bytes": 2870,
+    "sha256": "6e4d2bc912dcdb6093b6456e1982cc65a32c48f932341ae51c3f1831edb1e830",
+    "slots": {
+      "particle": "#texture",
+      "texture": "alexsmobs:item/stink_ray_model"
+    }
+  },
+  "alexsmobs:models/item/tab_icon.json": {
+    "bytes": 33,
+    "sha256": "0225ee519c456314f796dce2d5eec489754e1e810e1ad61ca542317b2759a345",
+    "slots": {
+      "particle": "alexsmobs:item/spawn_egg"
+    }
+  },
+  "alexsmobs:models/item/vine_lasso.json": {
+    "bytes": 587,
+    "sha256": "4c2809ef37e8e88c613728c900a633a1d72d331a0a436894303e26342da09c5c",
+    "slots": {
+      "particle": "alexsmobs:item/vine_lasso"
+    }
+  },
+  "amendments:models/block/cauldron_level_11.json": {
+    "bytes": 248,
+    "sha256": "bc60f884236b2b2d913adc95bab6443cae1d478e46c9293a5d70f32ae6f99c4d",
+    "slots": {
+      "content": "minecraft:block/water_still",
+      "particle": "minecraft:block/cauldron_side"
+    }
+  },
+  "amendments:models/block/cauldron_level_12.json": {
+    "bytes": 248,
+    "sha256": "f4f7177c26d9c75c6cd6b3497c36ac00ac44c4a78d889490d2e0b2e16f0a047a",
+    "slots": {
+      "content": "minecraft:block/water_still",
+      "particle": "minecraft:block/cauldron_side"
+    }
+  },
+  "amendments:models/block/cauldron_level_13.json": {
+    "bytes": 248,
+    "sha256": "280e56150453b4ddbe40ff950b7b8a5d6366e8c18fac324b924d345310ba1077",
+    "slots": {
+      "content": "minecraft:block/water_still",
+      "particle": "minecraft:block/cauldron_side"
+    }
+  },
+  "amendments:models/block/cauldron_level_15.json": {
+    "bytes": 248,
+    "sha256": "a24cd49baa46f4f1a4bbc61bbd51285ae026392734183b04bf52c1e00700f97e",
+    "slots": {
+      "content": "minecraft:block/water_still",
+      "particle": "minecraft:block/cauldron_side"
+    }
+  },
+  "amendments:models/block/cauldron_level_9.json": {
+    "bytes": 246,
+    "sha256": "d3f5fb056fdb73620eb4bc706c2dbd9566eed9df47284dc490181ecb8ee80e37",
+    "slots": {
+      "content": "minecraft:block/water_still",
+      "particle": "minecraft:block/cauldron_side"
+    }
+  },
+  "animal_pen:models/block/aviary/decoration/hive.json": {
+    "bytes": 8324,
+    "sha256": "06a2306b79a96198cfd8e950a2f168ee17ae6784eb59bff6ecda6fefd3769102",
+    "slots": {
+      "particle": "#hive"
+    }
+  },
+  "animal_pen:models/block/aviary/decoration/nest.json": {
+    "bytes": 6694,
+    "sha256": "e3bbc12484842f00e4753ba856d95bfc47675eb044f550c7822d2208b846868c",
+    "slots": {
+      "particle": "#nest"
+    }
+  },
+  "appliedbotanicalmachinery:items/advanced_mana_infuser.json": {
+    "base": {
+      "from": "libx:item/base/special_block",
+      "path": [
+        "model",
+        "base"
+      ],
+      "to": "appliedbotanicalmachinery:item/reforging_advanced_mana_infuser_base"
+    },
+    "bytes": 159,
+    "sha256": "e08e7c786b26ab680d212874a0753a2f3cfaf3c8c0857a436823f928f7dc8196"
+  },
+  "appliedbotanicalmachinery:items/base_mana_infuser.json": {
+    "base": {
+      "from": "libx:item/base/special_block",
+      "path": [
+        "model",
+        "base"
+      ],
+      "to": "appliedbotanicalmachinery:item/reforging_base_mana_infuser_base"
+    },
+    "bytes": 159,
+    "sha256": "e08e7c786b26ab680d212874a0753a2f3cfaf3c8c0857a436823f928f7dc8196"
+  },
+  "appliedbotanicalmachinery:items/ultimate_mana_infuser.json": {
+    "base": {
+      "from": "libx:item/base/special_block",
+      "path": [
+        "model",
+        "base"
+      ],
+      "to": "appliedbotanicalmachinery:item/reforging_ultimate_mana_infuser_base"
+    },
+    "bytes": 159,
+    "sha256": "e08e7c786b26ab680d212874a0753a2f3cfaf3c8c0857a436823f928f7dc8196"
+  },
+  "appliedbotanicalmachinery:items/upgraded_mana_infuser.json": {
+    "base": {
+      "from": "libx:item/base/special_block",
+      "path": [
+        "model",
+        "base"
+      ],
+      "to": "appliedbotanicalmachinery:item/reforging_upgraded_mana_infuser_base"
+    },
+    "bytes": 159,
+    "sha256": "e08e7c786b26ab680d212874a0753a2f3cfaf3c8c0857a436823f928f7dc8196"
+  },
+  "botania:models/block/alfsteel_backpack.json": {
+    "base": {
+      "from": "sophisticatedbackpacks:block/backpack",
+      "path": [
+        "parent"
+      ],
+      "to": "botania:block/reforging_alfsteel_backpack_parent"
+    },
+    "bytes": 167,
+    "sha256": "eb4a87b7daee479f525da94cb2f38737c4c09ab2d7ee6b85957eab9173878753"
+  },
+  "camera:models/item/image.json": {
+    "bytes": 959,
+    "sha256": "cf3e848f77347bf0060e09774df75b1b7f810a5155e87f4331ebe1f6c7d1285f",
+    "slots": {
+      "particle": "camera:item/image"
+    }
+  },
+  "colossal_reactors:guides/colossal_reactors/guide/_it_it/multiblock/getting_started.md": {
+    "bytes": 7353,
+    "lines": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "sha256": "fbc8bad389262ae152977639dac026ed532d83981e153ffb2d64de5d53f8e06d"
+  },
+  "colossal_reactors:guides/colossal_reactors/guide/_it_it/multiblock/reactor_structure.md": {
+    "bytes": 2944,
+    "lines": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "sha256": "8bfbb609b9a3883ac480c90a714cbfa3cf144456f3db8201a93a0fbc12498775"
+  },
+  "colossal_reactors:guides/colossal_reactors/guide/_it_it/turbine/getting_started.md": {
+    "bytes": 8975,
+    "lines": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "sha256": "88e75817205337e5877dc15ac76733c7a45f393d9b8d1cd7052a1a2249b60e13"
+  },
+  "colossal_reactors:guides/colossal_reactors/guide/_pt_br/multiblock/getting_started.md": {
+    "bytes": 7823,
+    "lines": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "sha256": "41af4223c423fd37b9339664bc5f9f4e988c90bb54ff87c22cf4152b4a4d8b90"
+  },
+  "colossal_reactors:guides/colossal_reactors/guide/_pt_br/multiblock/reactor_structure.md": {
+    "bytes": 3165,
+    "lines": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "sha256": "cdaf484eecaee124e3aed224ad59414cb21f2bf73bc0eabcd444a50cfc5a7a93"
+  },
+  "colossal_reactors:guides/colossal_reactors/guide/_pt_br/turbine/getting_started.md": {
+    "bytes": 9600,
+    "lines": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "sha256": "f5bba6e95b8510013415316b4fb1605fc2edd034717cea3be8a94a72f225065d"
+  },
+  "colossal_reactors:guides/colossal_reactors/guide/multiblock/getting_started.md": {
+    "bytes": 6831,
+    "lines": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "sha256": "d3250ab5b4aa122b891c1e0b812acf79af019a15d0372575d3ae41d0028819bf"
+  },
+  "colossal_reactors:guides/colossal_reactors/guide/multiblock/reactor_structure.md": {
+    "bytes": 2689,
+    "lines": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "sha256": "f79c84b48ef3cffe11811980692ed7cf698496f8e9a5a8800f47e112e7dc4d84"
+  },
+  "colossal_reactors:guides/colossal_reactors/guide/turbine/getting_started.md": {
+    "bytes": 8461,
+    "lines": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "sha256": "7db7f1e2c587c1d0735b8de6697dc6470d80bfac8f0602842b650aee6e046547"
+  },
+  "easy_villagers:models/item/auto_trader.json": {
+    "bytes": 975,
+    "sha256": "7116710c52ac93214e74f96c66b550ad7095cd78d56be7cc56d90d54154e19d8",
+    "slots": {
+      "particle": "minecraft:block/iron_block"
+    }
+  },
+  "easy_villagers:models/item/breeder.json": {
+    "bytes": 975,
+    "sha256": "7116710c52ac93214e74f96c66b550ad7095cd78d56be7cc56d90d54154e19d8",
+    "slots": {
+      "particle": "minecraft:block/iron_block"
+    }
+  },
+  "easy_villagers:models/item/converter.json": {
+    "bytes": 975,
+    "sha256": "7116710c52ac93214e74f96c66b550ad7095cd78d56be7cc56d90d54154e19d8",
+    "slots": {
+      "particle": "minecraft:block/iron_block"
+    }
+  },
+  "easy_villagers:models/item/farmer.json": {
+    "bytes": 975,
+    "sha256": "7116710c52ac93214e74f96c66b550ad7095cd78d56be7cc56d90d54154e19d8",
+    "slots": {
+      "particle": "minecraft:block/iron_block"
+    }
+  },
+  "easy_villagers:models/item/incubator.json": {
+    "bytes": 975,
+    "sha256": "7116710c52ac93214e74f96c66b550ad7095cd78d56be7cc56d90d54154e19d8",
+    "slots": {
+      "particle": "minecraft:block/iron_block"
+    }
+  },
+  "easy_villagers:models/item/inventory_viewer.json": {
+    "bytes": 975,
+    "sha256": "7116710c52ac93214e74f96c66b550ad7095cd78d56be7cc56d90d54154e19d8",
+    "slots": {
+      "particle": "minecraft:block/iron_block"
+    }
+  },
+  "easy_villagers:models/item/iron_farm.json": {
+    "bytes": 975,
+    "sha256": "7116710c52ac93214e74f96c66b550ad7095cd78d56be7cc56d90d54154e19d8",
+    "slots": {
+      "particle": "minecraft:block/iron_block"
+    }
+  },
+  "easy_villagers:models/item/trader.json": {
+    "bytes": 975,
+    "sha256": "7116710c52ac93214e74f96c66b550ad7095cd78d56be7cc56d90d54154e19d8",
+    "slots": {
+      "particle": "minecraft:block/iron_block"
+    }
+  },
+  "easy_villagers:models/item/villager.json": {
+    "bytes": 1085,
+    "sha256": "b80f0f4b6278807103c00f98f63d97664f59caf05a915963f2cccd1afe070695",
+    "slots": {
+      "particle": "minecraft:item/villager_spawn_egg"
+    }
+  },
+  "elevatorid:models/arrow.json": {
+    "bytes": 327,
+    "sha256": "37dd269029b7bc49521860d8fc559510c8adf8701b3d12c49a3e9dcd9b01d757",
+    "slots": {
+      "particle": "#arrow"
+    }
+  },
+  "energizedpower:models/block/creative_fluid_tank.json": {
+    "bytes": 393,
+    "sha256": "eeafe4ecf11599202cf81a512ca923af36e0f935c34f9abc9a23ca76670f47d2",
+    "slots": {
+      "top": "#up"
+    }
+  },
+  "energizedpower:models/block/fluid_tank_large.json": {
+    "bytes": 378,
+    "sha256": "0e05a8cec2784189703656b672b1a6c134b3bac2fc11c10f63723f0dd5e457b4",
+    "slots": {
+      "top": "#up"
+    }
+  },
+  "energizedpower:models/block/fluid_tank_medium.json": {
+    "bytes": 383,
+    "sha256": "f138abc75ad9d5cca03b1e5746545a3ae93803a0a7c782d55db3e8c7601c8fad",
+    "slots": {
+      "top": "#up"
+    }
+  },
+  "energizedpower:models/block/fluid_tank_small.json": {
+    "bytes": 378,
+    "sha256": "b8c42bba887069019de85904171cb7b051abd7802d35ef33f926ec21b5961956",
+    "slots": {
+      "top": "#up"
+    }
+  },
+  "essenceindustry:fieldguide/reactor_building.md": {
+    "bytes": 25182,
+    "lines": [
+      6,
+      8
+    ],
+    "sha256": "748767cb944d69bbe64bb69d8c760f8548c60dde0f5b4a23005688b2a8d5333a"
+  },
+  "exdeorum:models/item/oak_barrel_composting.json": {
+    "bytes": 56,
+    "sha256": "f7efa29d6809653ddd3676e6bb4eaef2f65a9707dfbcc3bd093478dd3c79fbd6",
+    "slots": {
+      "particle": "#barrel"
+    }
+  },
+  "extrastorage:models/item/advanced_exporter.json": {
+    "bytes": 180,
+    "sha256": "283e323efb124da95d581d1150d98fbdb742f9d3d91ac34220495cc6326965a9",
+    "slots": {
+      "particle": "#border"
+    }
+  },
+  "extrastorage:models/item/advanced_importer.json": {
+    "bytes": 180,
+    "sha256": "eadfb9c971fc3adfb8ec87dbcb6205d6052d54d49a984057255b5c8e433a6d25",
+    "slots": {
+      "particle": "#border"
+    }
+  },
+  "forbidden_arcanus:models/block/arcane_polished_darkstone_pillar.json": {
+    "bytes": 2913,
+    "sha256": "99c63105ca0d2870c8961dc416a1acb1a612cdf034c7619d64062d5c90fa1587",
+    "slots": {
+      "all": "#particle"
+    }
+  },
+  "forbidden_arcanus:models/block/arcane_polished_darkstone_pillar_bottom.json": {
+    "bytes": 2025,
+    "sha256": "aa42955aafd13a4a8ef7d082fe91411085929bda0fa00f785e79c0b9789a97ec",
+    "slots": {
+      "all": "#particle"
+    }
+  },
+  "forbidden_arcanus:models/block/arcane_polished_darkstone_pillar_middle.json": {
+    "bytes": 984,
+    "sha256": "39e2af197d7c5ce5d18416a59b40739827d4270c0dbbb3875dee6188360c0ad2",
+    "slots": {
+      "all": "#particle"
+    }
+  },
+  "forbidden_arcanus:models/block/arcane_polished_darkstone_pillar_top.json": {
+    "bytes": 2021,
+    "sha256": "6aaedc80e399dbf21af66047fd6fbed327eee09876f67064bee020077296a1d6",
+    "slots": {
+      "all": "#particle"
+    }
+  },
+  "fruitfulfun:models/block/lemon_roast_chicken.json": {
+    "bytes": 7360,
+    "sha256": "1783df82b35c93e3cfa5be3a53903d9c603b240451d96f68c285654ac2f1a506",
+    "slots": {
+      "missing": "#0"
+    }
+  },
+  "fruitfulfun:models/block/template_leaves_fruit_lg.json": {
+    "bytes": 1060,
+    "sha256": "d12ca50220fdd3ffbc70cbbe16477c903a36cd194140410c7143556024eb9af3",
+    "slots": {
+      "leaves": "fruitfulfun:block/lemon_leaves"
+    }
+  },
+  "fruitfulfun:models/block/template_leaves_fruit_md.json": {
+    "bytes": 2011,
+    "sha256": "7c3fb9a8e8da6ec835bbe201bb28bc96aca9bec0a8dabeef3add56dadbf94e26",
+    "slots": {
+      "leaves": "fruitfulfun:block/lemon_leaves"
+    }
+  },
+  "fruitfulfun:models/block/template_leaves_fruit_sm.json": {
+    "bytes": 2003,
+    "sha256": "8f6b3d963bb6e8d525db2960d272ee910afeea37fda490c5fbf409de802b4f4f",
+    "slots": {
+      "leaves": "fruitfulfun:block/lemon_leaves"
+    }
+  },
+  "ftbic:ftbic/machines/quarry.md": {
+    "bytes": 4039,
+    "lines": [
+      8
+    ],
+    "sha256": "aee1b22556cfb733e4c8534c87ac106599da1b1736f2851cdfa683233251cfb2"
+  },
+  "functionalstorage:models/block/lock.json": {
+    "bytes": 315,
+    "sha256": "fddba354eefb22a75d4db1de97baece37b8c03eca1acee9c36548a7ba42cfd22",
+    "slots": {
+      "particle": "#lock_icon"
+    }
+  },
+  "growable_ores_extension:models/block/growableores_block.json": {
+    "bytes": 554,
+    "sha256": "64328296c1fdbf84258c95cdb5703dcf59ef3a14e61f0d51374c21d44701b531",
+    "slots": {
+      "top": "#up"
+    }
+  },
+  "infinity_nexus_mod:models/block/compactor.json": {
+    "bytes": 4465,
+    "sha256": "7eea232c8039d6869505f822b23ead0e70b99bb0aad4925642eac762c22ac417",
+    "slots": {
+      "missing": "#0"
+    }
+  },
+  "infinity_nexus_mod:models/block/compactor_auto.json": {
+    "bytes": 4475,
+    "sha256": "07dfc6c423b3cdacd1b7584c944d898bebbdd42257035ef9a6f91c79aa3aace0",
+    "slots": {
+      "missing": "#0"
+    }
+  },
+  "infinity_nexus_mod:models/block/compactor_auto_on.json": {
+    "bytes": 4481,
+    "sha256": "cb44fa5c6360caedb1b4233cf8925304fa342215b6a8deb63cdc432548a3ee4c",
+    "slots": {
+      "missing": "#0"
+    }
+  },
+  "infinity_nexus_mod:models/block/compactor_on.json": {
+    "bytes": 4471,
+    "sha256": "83190292a7c9b7d8a151be62040a7b9e276a7d47c18f086e6349738645b0a74a",
+    "slots": {
+      "missing": "#0"
+    }
+  },
+  "infinity_nexus_mod:models/block/fermentation_barrel.json": {
+    "bytes": 11608,
+    "sha256": "bb71a9620d6f48cbf7d744e34c5241b5d0d6d66f397f5752464bce9ec3967823",
+    "slots": {
+      "missing": "#2"
+    }
+  },
+  "infinity_nexus_mod:models/block/infuser.json": {
+    "bytes": 38390,
+    "sha256": "97de205f450fbc11b210193f3f2f401d8608cb2e1ff325e3b381cc0e40cf4323",
+    "slots": {
+      "missing": "#0"
+    }
+  },
+  "infinity_nexus_mod:models/block/solar.json": {
+    "bytes": 3622,
+    "sha256": "17ae39089af99bef403b9b399b0c3ab75edc77533a858fe653abedae14a3cc90",
+    "slots": {
+      "missing": "#3"
+    }
+  },
+  "infinity_nexus_mod:models/item/solar_pane.json": {
+    "bytes": 1995,
+    "sha256": "8a752e388d84e49b7f8bc7ca2012a814221ffd39f56cd10404eb0d74df7f1879",
+    "slots": {
+      "missing": "#2"
+    }
+  },
+  "infinity_nexus_mod:models/item/solar_pane_advanced.json": {
+    "bytes": 1995,
+    "sha256": "1110f0526b817c80db2f24c705c043a86715604324395df6c02c67f9dcbe4f18",
+    "slots": {
+      "missing": "#2"
+    }
+  },
+  "infinity_nexus_mod:models/item/solar_pane_photonic.json": {
+    "bytes": 1995,
+    "sha256": "c7a91a3143761d9923c3bd5bc9d52e0829dfc2c972db8004f8172b2a52f3a762",
+    "slots": {
+      "missing": "#2"
+    }
+  },
+  "infinity_nexus_mod:models/item/solar_pane_quantum.json": {
+    "bytes": 1995,
+    "sha256": "395a8758eda40eb1614f44fe9914cd074e901cd8c6cee59379e637a4ff42963a",
+    "slots": {
+      "missing": "#2"
+    }
+  },
+  "infinity_nexus_mod:models/item/solar_pane_ultimate.json": {
+    "bytes": 1995,
+    "sha256": "c4ca0fdd1f82ad70dcd036ce102a5e0eddac2ce0c68e5c4bbb12a4ce420adf80",
+    "slots": {
+      "missing": "#2"
+    }
+  },
+  "infinity_nexus_mod:models/item/voxel_d.json": {
+    "bytes": 35476,
+    "sha256": "01402d65d013f46f8875ee1677c2aa6aeab9a4eeef22c175e3b2ccd32683c4b3",
+    "slots": {
+      "particle": "#0"
+    }
+  },
+  "infinity_nexus_mod:models/item/voxel_d_advanced.json": {
+    "bytes": 46933,
+    "sha256": "b1658d6efd3248af13fcd48d1b259d6b64c4f99390178168a777e5ec1e4fb57a",
+    "slots": {
+      "particle": "#0"
+    }
+  },
+  "infinity_nexus_mod:models/item/voxel_d_basic.json": {
+    "bytes": 39997,
+    "sha256": "965052e601936d3e8d24cecc8d796c5e616e529429235ddbe9dbe63770a9ca65",
+    "slots": {
+      "particle": "#0"
+    }
+  },
+  "infinity_nexus_mod:models/item/voxel_e.json": {
+    "bytes": 35476,
+    "sha256": "81ef292c166be1fba219019895ec1dedc7ca89bcf8c4ae969bd6bc950b334ac4",
+    "slots": {
+      "particle": "#0"
+    }
+  },
+  "infinity_nexus_mod:models/item/voxel_e_advanced.json": {
+    "bytes": 46933,
+    "sha256": "151e0c15cd1016821ac62fe3721b91fea721cb4cae6452d468ed36620806f0e0",
+    "slots": {
+      "particle": "#0"
+    }
+  },
+  "infinity_nexus_mod:models/item/voxel_e_basic.json": {
+    "bytes": 39997,
+    "sha256": "986a32550aa3267645df8bc0e0b9c54fe0b8d195ce3a8a3a3781d9606c0e8a20",
+    "slots": {
+      "particle": "#0"
+    }
+  },
+  "infinity_nexus_mod:models/item/voxel_n.json": {
+    "bytes": 35476,
+    "sha256": "eee649f1e7b7ad3cba45ebd967ba116e8dfac380e0612512b0e10ac484d1a834",
+    "slots": {
+      "particle": "#0"
+    }
+  },
+  "infinity_nexus_mod:models/item/voxel_n_advanced.json": {
+    "bytes": 46933,
+    "sha256": "53237deb13c26097ec5a078f6b0f1270ae664c66f25ee3392295eace9b00fb78",
+    "slots": {
+      "particle": "#0"
+    }
+  },
+  "infinity_nexus_mod:models/item/voxel_n_basic.json": {
+    "bytes": 39997,
+    "sha256": "3cb78df787c3225bf9a98efd9e5f6c838ba759b46ceaaaa8805d80b5d041c2e2",
+    "slots": {
+      "particle": "#0"
+    }
+  },
+  "infinity_nexus_mod:models/item/voxel_s.json": {
+    "bytes": 35476,
+    "sha256": "8a82e5432898896cd06285db6c061905aa51b81da34bd6e81d130316d4cfca2a",
+    "slots": {
+      "particle": "#0"
+    }
+  },
+  "infinity_nexus_mod:models/item/voxel_s_advanced.json": {
+    "bytes": 46933,
+    "sha256": "2d8a190a552b0089bdbc7714aa8b4623cb2101371e06dc57b6b21646c20ca1b1",
+    "slots": {
+      "particle": "#0"
+    }
+  },
+  "infinity_nexus_mod:models/item/voxel_s_basic.json": {
+    "bytes": 39997,
+    "sha256": "8cff8c2dfe712252c8d2db34c05bc704f6ae63ba1f133396beee17988b02d830",
+    "slots": {
+      "particle": "#0"
+    }
+  },
+  "infinity_nexus_mod:models/item/voxel_t.json": {
+    "bytes": 35476,
+    "sha256": "7a4d6e4090049a3ec25f5889eab25a4aa07338e275e0619d37b0da873f65ecb8",
+    "slots": {
+      "particle": "#0"
+    }
+  },
+  "infinity_nexus_mod:models/item/voxel_t_advanced.json": {
+    "bytes": 46933,
+    "sha256": "2c61604a6bbe524835486260d65997cfd6b31825370a3740ca50d5648242335d",
+    "slots": {
+      "particle": "#0"
+    }
+  },
+  "infinity_nexus_mod:models/item/voxel_t_basic.json": {
+    "bytes": 39997,
+    "sha256": "6bcc0d882dbec74a6acdef7c23eb88bf51c3bdca61af3d5351fd165841b48408",
+    "slots": {
+      "particle": "#0"
+    }
+  },
+  "infinity_nexus_mod:models/item/voxel_w.json": {
+    "bytes": 35476,
+    "sha256": "d37f0adda87f98ffcb43490c6a1a0314f772093e05bad4d79dd220d1a38d3de7",
+    "slots": {
+      "particle": "#0"
+    }
+  },
+  "infinity_nexus_mod:models/item/voxel_w_advanced.json": {
+    "bytes": 46933,
+    "sha256": "b3a14463b01991babff98b16baa9de8101393bd3785052b5c44478e9144b621b",
+    "slots": {
+      "particle": "#0"
+    }
+  },
+  "infinity_nexus_mod:models/item/voxel_w_basic.json": {
+    "bytes": 39997,
+    "sha256": "bb04f3bbee34bb0c7fecfc6c80583f529fc7532933bdd68b91f9a6d543ab7875",
+    "slots": {
+      "particle": "#0"
+    }
+  },
+  "justdirethings:models/block/energytransmitter.json": {
+    "bytes": 11521,
+    "sha256": "1fea58fbfdb8aa242395043f4ea4d939c221d4785b219abc51277596236d17dd",
+    "slots": {
+      "missing": "#0"
+    }
+  },
+  "justdirethings:models/block/experienceholder.json": {
+    "bytes": 12791,
+    "sha256": "5e0926b69fee176a202c1a75d8f94327eae14573b0fc287c8ed023d9d96671ad",
+    "slots": {
+      "missing": "#0"
+    }
+  },
+  "justdirethings:models/block/itemcollector.json": {
+    "bytes": 16662,
+    "sha256": "c54a779d309730463511c4e625ffb78d121e29205116129fb4b89275a6fcd3f4",
+    "slots": {
+      "missing": "#0"
+    }
+  },
+  "laserio:models/block/laser_connector.json": {
+    "bytes": 22222,
+    "sha256": "1e18973665c5af85be34f6fde44dd317ff44515a362ffddc3889c9bcd518e44c",
+    "slots": {
+      "missing": "#0"
+    }
+  },
+  "laserio:models/block/laser_connector_advanced.json": {
+    "bytes": 22240,
+    "sha256": "8614b2130ef14806f04d100ed23811ea9dfcb9fdbf66ae0e2dfc37537c67fc5e",
+    "slots": {
+      "missing": "#0"
+    }
+  },
+  "mekanism:models/item/personal_chest.json": {
+    "bytes": 1152,
+    "sha256": "a0f9a5819732d03edaff893a1567380855d073fd0710314506d0d46fc80d2b0f",
+    "slots": {
+      "particle": "#all"
+    }
+  },
+  "mekanism:models/item/seismic_vibrator.json": {
+    "bytes": 737,
+    "sha256": "fca3b8fb2ef9ae53e83adcb95da4f6338ea256a45c43ac339eba8ef552e59527",
+    "slots": {
+      "particle": "mekanism:block/models/seismic_vibrator_1"
+    }
+  },
+  "mekmm:models/block/author_doll.json": {
+    "bytes": 8673,
+    "sha256": "0f14c5ef54f399e017088ce9c8e149b02437291b114b23319db6cd194fe5381b",
+    "slots": {
+      "all": "#1"
+    }
+  },
+  "mekmm:models/block/large_machine/large_electrolytic_separator/off.json": {
+    "bytes": 59119,
+    "sha256": "3824164496f3f5a57950f6c0b37b06593aa41031b8038dacfe6d5ad19b497f80",
+    "slots": {
+      "all": "#1"
+    }
+  },
+  "mekmm:models/block/large_machine/large_electrolytic_separator/on.json": {
+    "bytes": 60528,
+    "sha256": "c6bca010c0e968270c0a58a85c7c05e5907e7cd3cb632dc795bedec65f122574",
+    "slots": {
+      "all": "#1"
+    }
+  },
+  "mekmm:models/block/large_machine/large_rotary_condensentrator/off.json": {
+    "bytes": 20737,
+    "sha256": "fa0d65668752e51c409f33e3fdafe344f65c8dcd625d52677dd72155e3420ad7",
+    "slots": {
+      "all": "#1"
+    }
+  },
+  "mekmm:models/block/large_machine/large_rotary_condensentrator/on.json": {
+    "bytes": 20929,
+    "sha256": "a3ccde85c7c1054799235062dd98fce2f1d582f914321ba284e4b5c77ee5b580",
+    "slots": {
+      "all": "#1"
+    }
+  },
+  "mekmm:models/block/modeler_doll.json": {
+    "bytes": 8675,
+    "sha256": "0db8ec4f83bd1dba7d3fbc686b45ab0dda7246b54137c42f44facd53972e37c3",
+    "slots": {
+      "all": "#1"
+    }
+  },
+  "mobflowutilities:models/block/collector.json": {
+    "bytes": 9013,
+    "sha256": "91acf10308d26aaeb2cef7dadf17c4c593dc05c2b8fad7e9495b519cb56f4014",
+    "slots": {
+      "missing": "#1"
+    }
+  },
+  "mobflowutilities:models/block/collector_on.json": {
+    "bytes": 9266,
+    "sha256": "f045e58190d3be6e5a592acbae67c4c612586b65ea066644357039c2d8beaa17",
+    "slots": {
+      "missing": "#1"
+    }
+  },
+  "mobflowutilities:models/block/controller.json": {
+    "bytes": 8180,
+    "sha256": "8d0b258cc58d3f7254941bce69be8d26e20fa79a5ee89ac84a6ed7c924bd30da",
+    "slots": {
+      "missing": "#1"
+    }
+  },
+  "mobflowutilities:models/block/fan.json": {
+    "bytes": 4700,
+    "sha256": "6a513f68ecdb4b2e9d7239f67e173832e985fcb06fe9a8145b009f0397d37752",
+    "slots": {
+      "missing": "#0"
+    }
+  },
+  "mobflowutilities:models/block/fan_prop.json": {
+    "bytes": 1783,
+    "sha256": "ecbd41b9e0fd8b69c372bae6002b5dbe971ae74f8a9c9180ac10aa159c32a8c3",
+    "slots": {
+      "missing": "#6"
+    }
+  },
+  "mobflowutilities:models/block/fan_reversed.json": {
+    "bytes": 4864,
+    "sha256": "7183796485404d96692ce030ab69f8d2a5158ab4dea696b6978b0c767f595813",
+    "slots": {
+      "missing": "#0"
+    }
+  },
+  "mobflowutilities:models/block/genesis_chamber.json": {
+    "bytes": 7573,
+    "sha256": "e991c21c0786e026ab9cb1a1266022e6ac7df40dec1988e5c6e9739df4ad2648",
+    "slots": {
+      "missing": "#1"
+    }
+  },
+  "mobflowutilities:models/block/genesis_infuser.json": {
+    "bytes": 8229,
+    "sha256": "1f50db00f0fbdcc0b8dfad31707d57c8c9cdff63a72aaec622139eae8e3f012f",
+    "slots": {
+      "missing": "#14"
+    }
+  },
+  "mobflowutilities:models/block/gigatank.json": {
+    "bytes": 6078,
+    "sha256": "dc75b2426c3722805f7478510b8d18be4ce2bfcbced4b219e4b92982bac493ae",
+    "slots": {
+      "missing": "#1"
+    }
+  },
+  "mysticalagriculture:models/item/supremium_staff.json": {
+    "bytes": 9197,
+    "sha256": "5afb96c9572e06dcdfe02fa613796ccc454ba62685a5fbfdec27e809c5e7e08c",
+    "slots": {
+      "particle": "#0"
+    }
+  },
+  "oritech:models/item/addon_splicer.json": {
+    "bytes": 1359,
+    "sha256": "0695bc76e100426ab681ec80413626843b244d99f0237c5fb3920db9a4b1d128",
+    "slots": {
+      "particle": "oritech:block/machine_particle_texture"
+    }
+  },
+  "oritech:models/item/arcane_catalyst.json": {
+    "bytes": 1343,
+    "sha256": "dff267f8b5db6ae22d9bd00bdc4ba635832e748b5f483577aeb6bc2ee80ff81b",
+    "slots": {
+      "particle": "oritech:block/machine_particle_texture"
+    }
+  },
+  "oritech:models/item/assembler.json": {
+    "bytes": 1355,
+    "sha256": "2025b163c396cc84e382c963a1c880da0ef08f7476a91d4fac5ff73e70449c52",
+    "slots": {
+      "particle": "oritech:block/machine_particle_texture"
+    }
+  },
+  "oritech:models/item/atomic_forge.json": {
+    "bytes": 1341,
+    "sha256": "34c399709e67caa8d06df5100a03f05bef4b59e695a688cd76daffa4f45f572b",
+    "slots": {
+      "particle": "oritech:block/machine_particle_texture"
+    }
+  },
+  "oritech:models/item/basic_generator.json": {
+    "bytes": 1343,
+    "sha256": "dff267f8b5db6ae22d9bd00bdc4ba635832e748b5f483577aeb6bc2ee80ff81b",
+    "slots": {
+      "particle": "oritech:block/machine_particle_texture"
+    }
+  },
+  "oritech:models/item/bedrock_extractor.json": {
+    "bytes": 1341,
+    "sha256": "b7dba002c04685c09bb1c66799546795c2c8966ce73f447f8620a9e18a48624f",
+    "slots": {
+      "particle": "oritech:block/machine_particle_texture"
+    }
+  },
+  "oritech:models/item/big_solar_panel.json": {
+    "bytes": 1351,
+    "sha256": "3ba363edc8a1ca3119df8f1070fe82a0aab3da3580a91fe28f8688399c1b164d",
+    "slots": {
+      "particle": "oritech:block/machine_particle_texture"
+    }
+  },
+  "oritech:models/item/bio_generator.json": {
+    "bytes": 1351,
+    "sha256": "4ff6315ff35049707c62bb8f245fd435e0b21497142b9665dd91b700e6c80569",
+    "slots": {
+      "particle": "oritech:block/machine_particle_texture"
+    }
+  },
+  "oritech:models/item/centrifuge.json": {
+    "bytes": 1351,
+    "sha256": "4ff6315ff35049707c62bb8f245fd435e0b21497142b9665dd91b700e6c80569",
+    "slots": {
+      "particle": "oritech:block/machine_particle_texture"
+    }
+  },
+  "oritech:models/item/cybernetic_augmentation_center.json": {
+    "bytes": 1346,
+    "sha256": "7d57f9634eef70e7dc9b3fa2d19ff40d2ff39b7476edc26befb7122b00303cf8",
+    "slots": {
+      "particle": "oritech:block/machine_particle_texture"
+    }
+  },
+  "oritech:models/item/drone_port.json": {
+    "bytes": 1342,
+    "sha256": "af53e9844801b967a6ea66a1ddd25d4dbee41888b172a1e6ec73c32620fcdf5d",
+    "slots": {
+      "particle": "oritech:block/machine_particle_texture"
+    }
+  },
+  "oritech:models/item/enderic_laser.json": {
+    "bytes": 1351,
+    "sha256": "4ff6315ff35049707c62bb8f245fd435e0b21497142b9665dd91b700e6c80569",
+    "slots": {
+      "particle": "oritech:block/machine_particle_texture"
+    }
+  },
+  "oritech:models/item/foundry.json": {
+    "bytes": 1355,
+    "sha256": "2025b163c396cc84e382c963a1c880da0ef08f7476a91d4fac5ff73e70449c52",
+    "slots": {
+      "particle": "oritech:block/machine_particle_texture"
+    }
+  },
+  "oritech:models/item/fragment_forge.json": {
+    "bytes": 1352,
+    "sha256": "de9003e71335e9026aa6cea0d3db7526c804b80f965efeccf417ff1172d762be",
+    "slots": {
+      "particle": "oritech:block/machine_particle_texture"
+    }
+  },
+  "oritech:models/item/fuel_generator.json": {
+    "bytes": 1341,
+    "sha256": "24819d8765b27a3f13f374145c20c84e0f73315b2b037ca3683a1412b91c77cd",
+    "slots": {
+      "particle": "oritech:block/machine_particle_texture"
+    }
+  },
+  "oritech:models/item/hangar_door.json": {
+    "bytes": 1354,
+    "sha256": "73603f88d74babeadc613730e9dc528dd28b294c5c208c53845027838a3a2ad6",
+    "slots": {
+      "particle": "oritech:block/machine_particle_texture"
+    }
+  },
+  "oritech:models/item/industrial_chiller.json": {
+    "bytes": 1355,
+    "sha256": "56b697d9651c696d1af00fba65ff7c07a7dc266acac3b87310ea083a90ad5969",
+    "slots": {
+      "particle": "oritech:block/machine_particle_texture"
+    }
+  },
+  "oritech:models/item/industrial_door.json": {
+    "bytes": 1355,
+    "sha256": "3149e46d6b6498c175eeaafca28c804cf5a20589837becb5bc6fbc94c1b325a9",
+    "slots": {
+      "particle": "oritech:block/machine_particle_texture"
+    }
+  },
+  "oritech:models/item/lava_generator.json": {
+    "bytes": 1351,
+    "sha256": "4ff6315ff35049707c62bb8f245fd435e0b21497142b9665dd91b700e6c80569",
+    "slots": {
+      "particle": "oritech:block/machine_particle_texture"
+    }
+  },
+  "oritech:models/item/pipe_booster.json": {
+    "bytes": 1344,
+    "sha256": "0e6529d372ae6a0597b5c2f36b6dc3b7517aeb09f06eebfbdd4e6f83bcaaa210",
+    "slots": {
+      "particle": "oritech:block/machine_particle_texture"
+    }
+  },
+  "oritech:models/item/powered_furnace.json": {
+    "bytes": 1351,
+    "sha256": "4ff6315ff35049707c62bb8f245fd435e0b21497142b9665dd91b700e6c80569",
+    "slots": {
+      "particle": "oritech:block/machine_particle_texture"
+    }
+  },
+  "oritech:models/item/promethium_axe.json": {
+    "bytes": 1124,
+    "sha256": "8ab4ad272447d22c6dc17e6037a7884cf1ff20ecd5bfa7c8b5d56f821d4ff1a2",
+    "slots": {
+      "particle": "oritech:item/models/promethium_axe"
+    }
+  },
+  "oritech:models/item/promethium_pickaxe.json": {
+    "bytes": 1124,
+    "sha256": "7c9ccf1860ccbec3492a8e84794131c17390bbbf4a47818eb42d053c3660a83a",
+    "slots": {
+      "particle": "oritech:item/models/promethium_pickaxe"
+    }
+  },
+  "oritech:models/item/pulverizer.json": {
+    "bytes": 1343,
+    "sha256": "dff267f8b5db6ae22d9bd00bdc4ba635832e748b5f483577aeb6bc2ee80ff81b",
+    "slots": {
+      "particle": "oritech:block/machine_particle_texture"
+    }
+  },
+  "oritech:models/item/pump.json": {
+    "bytes": 1343,
+    "sha256": "dff267f8b5db6ae22d9bd00bdc4ba635832e748b5f483577aeb6bc2ee80ff81b",
+    "slots": {
+      "particle": "oritech:block/machine_particle_texture"
+    }
+  },
+  "oritech:models/item/refinery.json": {
+    "bytes": 1342,
+    "sha256": "f7d22a7a42d62e61ce687fbea72cc9beb5d81824e92cf1629104b5a136a4338b",
+    "slots": {
+      "particle": "oritech:block/machine_particle_texture"
+    }
+  },
+  "oritech:models/item/refinery_chamber_module.json": {
+    "bytes": 1342,
+    "sha256": "b706686c36d2fc65a0fa0ef989db038e0d766a5fe14ceea1cdb0b522861ee0f5",
+    "slots": {
+      "particle": "oritech:block/machine_particle_texture"
+    }
+  },
+  "oritech:models/item/schrodingers_safe.json": {
+    "bytes": 1341,
+    "sha256": "704ae77ea3db22716ea0686775fd9950a91a3ab96c31893cfad2180562087968",
+    "slots": {
+      "particle": "oritech:block/machine_particle_texture"
+    }
+  },
+  "oritech:models/item/stabilized_enchanter.json": {
+    "bytes": 1343,
+    "sha256": "dff267f8b5db6ae22d9bd00bdc4ba635832e748b5f483577aeb6bc2ee80ff81b",
+    "slots": {
+      "particle": "oritech:block/machine_particle_texture"
+    }
+  },
+  "oritech:models/item/steam_engine.json": {
+    "bytes": 1352,
+    "sha256": "01b91aaa5e7e3757ce0bb77fb9cfd31785309eda85bdcdbc743bae7cf2a0101f",
+    "slots": {
+      "particle": "oritech:block/machine_particle_texture"
+    }
+  },
+  "oritech:models/item/tainted_refinery.json": {
+    "bytes": 1342,
+    "sha256": "f7d22a7a42d62e61ce687fbea72cc9beb5d81824e92cf1629104b5a136a4338b",
+    "slots": {
+      "particle": "oritech:block/machine_particle_texture"
+    }
+  },
+  "oritech:models/item/tree_cutter.json": {
+    "bytes": 1343,
+    "sha256": "dff267f8b5db6ae22d9bd00bdc4ba635832e748b5f483577aeb6bc2ee80ff81b",
+    "slots": {
+      "particle": "oritech:block/machine_particle_texture"
+    }
+  },
+  "oritechthings:models/block/addon_block_cross_dimensional.json": {
+    "bytes": 9795,
+    "sha256": "6ea27b9b9561445464cdb82781aafeefc4e2f3ecdceb21fc5f345e72f942b8c6",
+    "slots": {
+      "1": "#0"
+    }
+  },
+  "oritechthings:models/block/addon_block_efficient_speed_tier_2.json": {
+    "bytes": 5084,
+    "sha256": "3b1663a24aabc24d1b9672859ed573d865a6df378f8d864de81eb7b493cac8df",
+    "slots": {
+      "1": "#0"
+    }
+  },
+  "oritechthings:models/block/addon_block_efficient_speed_tier_3.json": {
+    "bytes": 5570,
+    "sha256": "62c79a586318818ab51b92fa097307c98ac0b67ea65bc25fc3049c0979c34163",
+    "slots": {
+      "1": "#0"
+    }
+  },
+  "oritechthings:models/block/addon_block_efficient_speed_tier_4.json": {
+    "bytes": 6062,
+    "sha256": "da8e428a74ba01c7f2a97da61c17b7c6312418cde069a3e14e05a3bb2e1e0056",
+    "slots": {
+      "1": "#0"
+    }
+  },
+  "oritechthings:models/block/addon_block_efficient_speed_tier_5.json": {
+    "bytes": 6549,
+    "sha256": "c61167120d95ec8f1d0dd5ae4c2fd33eb40cfb8651768b32decc4ea850a7f004",
+    "slots": {
+      "1": "#0"
+    }
+  },
+  "oritechthings:models/block/addon_block_efficient_speed_tier_6.json": {
+    "bytes": 7043,
+    "sha256": "433a1e1e284666d304a15b2346c1e50bf5211815235f1527a26f415ca657614c",
+    "slots": {
+      "1": "#0"
+    }
+  },
+  "oritechthings:models/block/addon_block_efficient_speed_tier_7.json": {
+    "bytes": 7530,
+    "sha256": "fe00b23b56a4bb0be6b1d9e18c27414b8f5acb4a704e9f822a288ec7d5e8f8a0",
+    "slots": {
+      "1": "#0"
+    }
+  },
+  "oritechthings:models/block/addon_block_efficient_speed_tier_8.json": {
+    "bytes": 8022,
+    "sha256": "6e7037cfed504836ae418ea4ccc9760654356e3c92ca7aef8879a79243a6dfe5",
+    "slots": {
+      "1": "#0"
+    }
+  },
+  "oritechthings:models/block/addon_block_efficient_speed_tier_9.json": {
+    "bytes": 8509,
+    "sha256": "9267cb0690e7714fb94e461cb9d9e8a7294c0bca678f3d88aff78ae58f0498a5",
+    "slots": {
+      "1": "#0"
+    }
+  },
+  "oritechthings:models/block/addon_block_speed_tier_2.json": {
+    "bytes": 5058,
+    "sha256": "2a6c56bfb62e1f31f8bc3881c362346d189190ba8225a7e0ed6b5c638179e638",
+    "slots": {
+      "1": "#0"
+    }
+  },
+  "oritechthings:models/block/addon_block_speed_tier_3.json": {
+    "bytes": 5544,
+    "sha256": "8f3393549659a0ad152b61d0aba6d2b1d8aaa672e88aff8fbb195ba7dc2e3496",
+    "slots": {
+      "1": "#0"
+    }
+  },
+  "oritechthings:models/block/addon_block_speed_tier_4.json": {
+    "bytes": 6030,
+    "sha256": "1041c17f82c9ccb5190746d4e821582c07f9f5d55cd840e795ce279675e02cc6",
+    "slots": {
+      "1": "#0"
+    }
+  },
+  "oritechthings:models/block/addon_block_speed_tier_5.json": {
+    "bytes": 6517,
+    "sha256": "b2751d314807e5a8331f7b2cbac64eee0471baf155b39851a97e134cfe1877ea",
+    "slots": {
+      "1": "#0"
+    }
+  },
+  "oritechthings:models/block/addon_block_speed_tier_6.json": {
+    "bytes": 7005,
+    "sha256": "1811002ce9b4c41c4c6423f3918aecc43140c09a81d1fc38a9202078edd9302a",
+    "slots": {
+      "1": "#0"
+    }
+  },
+  "oritechthings:models/block/addon_block_speed_tier_7.json": {
+    "bytes": 7492,
+    "sha256": "345b8df60f157f6c5b09f69bfeee3472e55318f8487c382ece21ae865e2861d6",
+    "slots": {
+      "1": "#0"
+    }
+  },
+  "oritechthings:models/block/addon_block_speed_tier_8.json": {
+    "bytes": 7978,
+    "sha256": "5529ff3a02927d9395583a1755476d13ad18ee29b79805f5cc662ee2f6186fa6",
+    "slots": {
+      "1": "#0"
+    }
+  },
+  "oritechthings:models/block/addon_block_speed_tier_9.json": {
+    "bytes": 8465,
+    "sha256": "278cdf750e383ca9c02562ec96fbdab2c2851b60ab4321343d420a78c2d2e3b2",
+    "slots": {
+      "1": "#0"
+    }
+  },
+  "productivefarming:models/block/feeding_trough/full.json": {
+    "bytes": 501,
+    "sha256": "7dd3c7bab48e550a6140812a907f754cd2a3658e8b1e889286fedec3a418099e",
+    "slots": {
+      "particle": "#inside"
+    }
+  },
+  "productivefarming:models/block/feeding_trough/half.json": {
+    "bytes": 496,
+    "sha256": "811f10f7a223c86389cd5d85241a5e52015fb4f28df3ef7ec1b65650dc10564f",
+    "slots": {
+      "particle": "#inside"
+    }
+  },
+  "productivefarming:models/block/watering_trough/full.json": {
+    "bytes": 252,
+    "sha256": "8b4bdbff0541803ceef933466ce6aec3720ae0bb602d517da535434a8a60bad3",
+    "slots": {
+      "particle": "#inside"
+    }
+  },
+  "productivefarming:models/block/watering_trough/half.json": {
+    "bytes": 251,
+    "sha256": "a4065268ea115131dcaac106ed667bddf5ba9d4a7cabdee206fc114283756a0d",
+    "slots": {
+      "particle": "#inside"
+    }
+  },
+  "refinedstorage:models/block/disk_drive/base.json": {
+    "bytes": 1669,
+    "sha256": "414b16ec1919351a2e731fe24cb9484df7558e9c7aafaf960bdf4276d863efb8",
+    "slots": {
+      "base": "refinedstorage:block/disk/leds"
+    }
+  },
+  "refinedstorage:models/block/disk_interface/black.json": {
+    "bytes": 532,
+    "sha256": "0f10fb3ae0c896a9fa40ce2963423ec2d6c45ab173f2ef6a55e8cade78292858",
+    "slots": {
+      "base": "refinedstorage:block/disk/leds"
+    }
+  },
+  "refinedstorage:models/block/disk_interface/blue.json": {
+    "bytes": 531,
+    "sha256": "b391d9939242191f34822665ff5ae03419a8976c4aca8c7338d1a2fb8d414973",
+    "slots": {
+      "base": "refinedstorage:block/disk/leds"
+    }
+  },
+  "refinedstorage:models/block/disk_interface/brown.json": {
+    "bytes": 532,
+    "sha256": "80b26f3c2975d5194edd508c106112586328ad9390b300ffeac78c13b66b75e0",
+    "slots": {
+      "base": "refinedstorage:block/disk/leds"
+    }
+  },
+  "refinedstorage:models/block/disk_interface/cyan.json": {
+    "bytes": 531,
+    "sha256": "f4411d7d5529569ca4a660fd9a60a1f589f810d8cd46c04fa93cb718e2ed048d",
+    "slots": {
+      "base": "refinedstorage:block/disk/leds"
+    }
+  },
+  "refinedstorage:models/block/disk_interface/gray.json": {
+    "bytes": 531,
+    "sha256": "cfacb31ae3023a6aa4fb21f88e9bfecf3fecd181460b836db170a8d1cf974133",
+    "slots": {
+      "base": "refinedstorage:block/disk/leds"
+    }
+  },
+  "refinedstorage:models/block/disk_interface/green.json": {
+    "bytes": 532,
+    "sha256": "a9d2f89b7720eb63ea9108f91f1727c6703b87ee4f4df8b431b65e7c099e501c",
+    "slots": {
+      "base": "refinedstorage:block/disk/leds"
+    }
+  },
+  "refinedstorage:models/block/disk_interface/light_blue.json": {
+    "bytes": 537,
+    "sha256": "3b058c1c5d9805eacb1e82fdb624c8949d73277b2426b4b7de079c1d76f0da8c",
+    "slots": {
+      "base": "refinedstorage:block/disk/leds"
+    }
+  },
+  "refinedstorage:models/block/disk_interface/light_gray.json": {
+    "bytes": 537,
+    "sha256": "87a75e6d1c720088412df72cd4a98046748ccca6f59e67e2c9c7afabfc26dbbc",
+    "slots": {
+      "base": "refinedstorage:block/disk/leds"
+    }
+  },
+  "refinedstorage:models/block/disk_interface/lime.json": {
+    "bytes": 531,
+    "sha256": "998658c657a1926c3e9b7e43eb0ef6d794d1078507ae943f6561caae6b8a1c05",
+    "slots": {
+      "base": "refinedstorage:block/disk/leds"
+    }
+  },
+  "refinedstorage:models/block/disk_interface/magenta.json": {
+    "bytes": 534,
+    "sha256": "7a3f5c3f145172a56d4892fe22b5cb7df371bfb55b52063ecee5837308caa18e",
+    "slots": {
+      "base": "refinedstorage:block/disk/leds"
+    }
+  },
+  "refinedstorage:models/block/disk_interface/orange.json": {
+    "bytes": 533,
+    "sha256": "f94388f5c5057a0761eed59556bcf85c6c140edd05263595c80ffde50265dbda",
+    "slots": {
+      "base": "refinedstorage:block/disk/leds"
+    }
+  },
+  "refinedstorage:models/block/disk_interface/pink.json": {
+    "bytes": 531,
+    "sha256": "e12cd436337d7bcb8b985a3d2a089bc3219c8790732d93762f2d2a735563e017",
+    "slots": {
+      "base": "refinedstorage:block/disk/leds"
+    }
+  },
+  "refinedstorage:models/block/disk_interface/purple.json": {
+    "bytes": 533,
+    "sha256": "72ffb9e69312050ba6653de62321bf452c4d8311ffee697e55bd100c74cf6eb1",
+    "slots": {
+      "base": "refinedstorage:block/disk/leds"
+    }
+  },
+  "refinedstorage:models/block/disk_interface/red.json": {
+    "bytes": 530,
+    "sha256": "44ab14d79d7dbd4c66f49e696fc1affd6d62e10b2f7b239facaa1a67c0bcb473",
+    "slots": {
+      "base": "refinedstorage:block/disk/leds"
+    }
+  },
+  "refinedstorage:models/block/disk_interface/white.json": {
+    "bytes": 532,
+    "sha256": "27d8f79e9541f09dba5a1952ad056e8f48ff0fbd3fb23c0234a072d8f3036f9a",
+    "slots": {
+      "base": "refinedstorage:block/disk/leds"
+    }
+  },
+  "refinedstorage:models/block/disk_interface/yellow.json": {
+    "bytes": 533,
+    "sha256": "6c7c550fa49981bd76c9a6f3c1e9cf4463ef4fc208fc2c94842dc579adab221a",
+    "slots": {
+      "base": "refinedstorage:block/disk/leds"
+    }
+  },
+  "sawmill:models/block/saw.json": {
+    "bytes": 2059,
+    "sha256": "7ce80d5989e0d8eff1115cd98e59d66293a1dca4ac693bb5cebdab9db5c95e83",
+    "slots": {
+      "all": "#2"
+    }
+  },
+  "sophisticated_wolves:models/item/pet_carrier.json": {
+    "bytes": 6093,
+    "sha256": "d570296db6dfc39eae574a5c23f9e579634622f373f4331ccd23f7f19197b231",
+    "slots": {
+      "particle": "#img"
+    }
+  },
+  "sophisticatedbackpacks:models/item/sleeping_bag_preview.json": {
+    "bytes": 1952,
+    "sha256": "34839d85f6033fc1aeb452d4214e8164d4db5ae048a7939f7962a3cfcfb0e694",
+    "slots": {
+      "particle": "#bag"
+    }
+  },
+  "storagedrawers:models/block/full_drawers_hopper.json": {
+    "bytes": 331,
+    "sha256": "c7edf9fa2b4e82ffde075ac0388f7ad593d4b715e95753bbad7667f0cb047138",
+    "slots": {
+      "particle": "#top"
+    }
+  },
+  "supplementaries:models/block/goblet_liquid.json": {
+    "bytes": 198,
+    "sha256": "421f2d6df72d738f10e78789e0695abd02c85dd932dfc6273f201a6d0224dd37",
+    "slots": {
+      "liquid": "minecraft:block/water_still",
+      "particle": "#liquid"
+    }
+  },
+  "supplementaries:models/block/timber_frame_overlay.json": {
+    "bytes": 673,
+    "sha256": "c9da43abfef2dc6838bf5c497f5414521b67df817fe5399a424f815eaf0c4125",
+    "slots": {
+      "particle": "#1"
+    }
+  },
+  "supplementaries:models/special_models/block/books/book_dyeable.json": {
+    "bytes": 6746,
+    "sha256": "d968c088eeb85c78e34ff1058fc6651cb203e3cac482637f7f16a3e97b92f698",
+    "slots": {
+      "cover": "supplementaries:block/books/book_written_cover",
+      "details": "supplementaries:block/books/book_written_details"
+    }
+  },
+  "supplementaries:models/special_models/block/jar_boat_ship.json": {
+    "bytes": 5217,
+    "sha256": "b096bb76ab06ed603cdfff67438119ef5e261f68994350245c2d51ed7e20b4d4",
+    "slots": {
+      "particle": "#5"
+    }
+  },
+  "supplementaries:models/special_models/plants/cross_template.json": {
+    "bytes": 715,
+    "sha256": "cfbd2fc36989bb27e791c42da3b2d8539faf3f5fa5e2d7225df7c3f733c204ab",
+    "slots": {
+      "plant": "supplementaries:block/plants/simple/potted_rose_bush"
+    }
+  },
+  "supplementaries:models/special_models/plants/simple/bush.json": {
+    "bytes": 680,
+    "sha256": "abc7654400e59559944f14ac9621570666f4a61c52be419d132526484ae5acd3",
+    "slots": {
+      "particle": "#flower"
+    }
+  },
+  "supplementaries:models/special_models/plants/simple/bush_with_vines.json": {
+    "bytes": 1190,
+    "sha256": "29f8c697ae3d690af745d3b4dec55397691945164e0a8acf860215e1f7f71988",
+    "slots": {
+      "particle": "#flower"
+    }
+  },
+  "supplementaries:models/special_models/plants/template_potted_azalea_bush.json": {
+    "bytes": 4729,
+    "sha256": "82eea349418a6201a3b76e0a7f70c42d232a59c6f32d2a2296bcfe853a20dabb",
+    "slots": {
+      "side": "minecraft:block/potted_azalea_bush_side",
+      "top": "minecraft:block/potted_azalea_bush_top"
+    }
+  },
+  "supplementaries:models/special_models/plants/tinted_cross_template.json": {
+    "bytes": 789,
+    "sha256": "9b7d3ddbba59c8469872a8bbe20abdc875207389ea77280d48cff3908646f538",
+    "slots": {
+      "plant": "supplementaries:block/plants/simple/potted_rose_bush"
+    }
+  },
+  "thaumaturge:items/nitor_black.json": {
+    "base": {
+      "from": "minecraft:block/block",
+      "path": [
+        "model",
+        "cases",
+        0,
+        "model",
+        "base"
+      ],
+      "to": "thaumaturge:item/reforging_nitor_base"
+    },
+    "bytes": 727,
+    "sha256": "e853700a7b9798fb4222d1532f95d626f201d759dd50e5c00a875354a3b4eb35"
+  },
+  "thaumaturge:items/nitor_blue.json": {
+    "base": {
+      "from": "minecraft:block/block",
+      "path": [
+        "model",
+        "cases",
+        0,
+        "model",
+        "base"
+      ],
+      "to": "thaumaturge:item/reforging_nitor_base"
+    },
+    "bytes": 727,
+    "sha256": "c90240c0596083b6a9f4fe540b615a72dc7f2e19b389b89f1226e208213758b8"
+  },
+  "thaumaturge:items/nitor_brown.json": {
+    "base": {
+      "from": "minecraft:block/block",
+      "path": [
+        "model",
+        "cases",
+        0,
+        "model",
+        "base"
+      ],
+      "to": "thaumaturge:item/reforging_nitor_base"
+    },
+    "bytes": 726,
+    "sha256": "35baad9ec5da27ea13c0e41a6f554acdfd1c30950a92abfeff515e3d16aad992"
+  },
+  "thaumaturge:items/nitor_cyan.json": {
+    "base": {
+      "from": "minecraft:block/block",
+      "path": [
+        "model",
+        "cases",
+        0,
+        "model",
+        "base"
+      ],
+      "to": "thaumaturge:item/reforging_nitor_base"
+    },
+    "bytes": 727,
+    "sha256": "e3789f870f73faf238161205cae97ad5013b75e074fd5d0ad2bad5e8c1058408"
+  },
+  "thaumaturge:items/nitor_gray.json": {
+    "base": {
+      "from": "minecraft:block/block",
+      "path": [
+        "model",
+        "cases",
+        0,
+        "model",
+        "base"
+      ],
+      "to": "thaumaturge:item/reforging_nitor_base"
+    },
+    "bytes": 727,
+    "sha256": "30a9a72f8f345aaab7b03c666cc073f3e14bec3db34865ef697c2426f2a07f9c"
+  },
+  "thaumaturge:items/nitor_green.json": {
+    "base": {
+      "from": "minecraft:block/block",
+      "path": [
+        "model",
+        "cases",
+        0,
+        "model",
+        "base"
+      ],
+      "to": "thaumaturge:item/reforging_nitor_base"
+    },
+    "bytes": 727,
+    "sha256": "bbf9d7d037d0b57267f408ac56411a59f24e1421e913c2c8361a74d02e65a66b"
+  },
+  "thaumaturge:items/nitor_light_blue.json": {
+    "base": {
+      "from": "minecraft:block/block",
+      "path": [
+        "model",
+        "cases",
+        0,
+        "model",
+        "base"
+      ],
+      "to": "thaumaturge:item/reforging_nitor_base"
+    },
+    "bytes": 727,
+    "sha256": "8b4f841ea7d6ee937f117aeccd23e10faaf06c9170b26f4a1f9e002091d4ab19"
+  },
+  "thaumaturge:items/nitor_light_gray.json": {
+    "base": {
+      "from": "minecraft:block/block",
+      "path": [
+        "model",
+        "cases",
+        0,
+        "model",
+        "base"
+      ],
+      "to": "thaumaturge:item/reforging_nitor_base"
+    },
+    "bytes": 727,
+    "sha256": "acf4d128dc3a6cc48a051cb3b8169e0759d3784f1085803894a45aa8d25260cb"
+  },
+  "thaumaturge:items/nitor_lime.json": {
+    "base": {
+      "from": "minecraft:block/block",
+      "path": [
+        "model",
+        "cases",
+        0,
+        "model",
+        "base"
+      ],
+      "to": "thaumaturge:item/reforging_nitor_base"
+    },
+    "bytes": 726,
+    "sha256": "0c64570d5b1e3729bf3896241e278c14ecdbab246bf6f4b6fdd6e529ef1ede21"
+  },
+  "thaumaturge:items/nitor_magenta.json": {
+    "base": {
+      "from": "minecraft:block/block",
+      "path": [
+        "model",
+        "cases",
+        0,
+        "model",
+        "base"
+      ],
+      "to": "thaumaturge:item/reforging_nitor_base"
+    },
+    "bytes": 727,
+    "sha256": "b1137ee3159300b1517350c33d1d15aba72cd7ae7b2e6e03047d5b4fc3c6bd00"
+  },
+  "thaumaturge:items/nitor_orange.json": {
+    "base": {
+      "from": "minecraft:block/block",
+      "path": [
+        "model",
+        "cases",
+        0,
+        "model",
+        "base"
+      ],
+      "to": "thaumaturge:item/reforging_nitor_base"
+    },
+    "bytes": 726,
+    "sha256": "634e1d7c49ef9f18d4cbe66fe3e67dd9964986f2392a20aeb650c3fafd4865da"
+  },
+  "thaumaturge:items/nitor_pink.json": {
+    "base": {
+      "from": "minecraft:block/block",
+      "path": [
+        "model",
+        "cases",
+        0,
+        "model",
+        "base"
+      ],
+      "to": "thaumaturge:item/reforging_nitor_base"
+    },
+    "bytes": 726,
+    "sha256": "92326426593d25b5d7df44fa1445a436a232ae3386c6634d680f377d059c9a4e"
+  },
+  "thaumaturge:items/nitor_purple.json": {
+    "base": {
+      "from": "minecraft:block/block",
+      "path": [
+        "model",
+        "cases",
+        0,
+        "model",
+        "base"
+      ],
+      "to": "thaumaturge:item/reforging_nitor_base"
+    },
+    "bytes": 726,
+    "sha256": "88568674ffcb411b1c4d141ba3b1800f40fd223fad2f72ed4f92ba762a74bc47"
+  },
+  "thaumaturge:items/nitor_red.json": {
+    "base": {
+      "from": "minecraft:block/block",
+      "path": [
+        "model",
+        "cases",
+        0,
+        "model",
+        "base"
+      ],
+      "to": "thaumaturge:item/reforging_nitor_base"
+    },
+    "bytes": 727,
+    "sha256": "016d41c1d2ccc43e66eed0c77a7eddf0c016dd8caac950e9352072db7ef64b45"
+  },
+  "thaumaturge:items/nitor_white.json": {
+    "base": {
+      "from": "minecraft:block/block",
+      "path": [
+        "model",
+        "cases",
+        0,
+        "model",
+        "base"
+      ],
+      "to": "thaumaturge:item/reforging_nitor_base"
+    },
+    "bytes": 726,
+    "sha256": "b30122fc02f97e861999e76f909569e391d4a6684429072f7540ed3db7dbff6d"
+  },
+  "thaumaturge:items/nitor_yellow.json": {
+    "base": {
+      "from": "minecraft:block/block",
+      "path": [
+        "model",
+        "cases",
+        0,
+        "model",
+        "base"
+      ],
+      "to": "thaumaturge:item/reforging_nitor_base"
+    },
+    "bytes": 725,
+    "sha256": "dd991b1db0dbaeb382af5a1fbdf0cd1ce255d87b9f0ce79699ece3e884042b10"
+  },
+  "wcwt:ae2guide/_zh_cn/wcwt/extended_ui.md": {
+    "bytes": 1393,
+    "lines": [
+      6,
+      7
+    ],
+    "sha256": "b1c8b292a5c5d3860c5b804e1eff4aa61d0528665f9b669228db7517ac1ff5ea"
+  },
+  "wcwt:ae2guide/wcwt/extended_ui.md": {
+    "bytes": 1599,
+    "lines": [
+      6,
+      7
+    ],
+    "sha256": "df192ee6aa5b82b45a4d76bfda122af5a22ae5f6745239aa9ab23384d225d1cf"
+  }
+}

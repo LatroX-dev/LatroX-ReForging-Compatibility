@@ -1,0 +1,15 @@
+{
+  "entity.reforging_resource_compat.alien_armorer": "Alien Armorer",
+  "entity.reforging_resource_compat.alien_butcher": "Alien Butcher",
+  "entity.reforging_resource_compat.alien_cartographer": "Alien Cartographer",
+  "entity.reforging_resource_compat.alien_cleric": "Alien Cleric",
+  "entity.reforging_resource_compat.alien_farmer": "Alien Farmer",
+  "entity.reforging_resource_compat.alien_fisherman": "Alien Fisherman",
+  "entity.reforging_resource_compat.alien_fletcher": "Alien Fletcher",
+  "entity.reforging_resource_compat.alien_leatherworker": "Alien Leatherworker",
+  "entity.reforging_resource_compat.alien_librarian": "Alien Librarian",
+  "entity.reforging_resource_compat.alien_mason": "Alien Mason",
+  "entity.reforging_resource_compat.alien_shepherd": "Alien Shepherd",
+  "entity.reforging_resource_compat.alien_toolsmith": "Alien Toolsmith",
+  "entity.reforging_resource_compat.alien_weaponsmith": "Alien Weaponsmith"
+}

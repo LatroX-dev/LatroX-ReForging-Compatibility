@@ -1,0 +1,17 @@
+Clumps update checks on NeoForge
+
+When NeoForge version checks are enabled, the Companion uses the author's
+NeoForge-only Modrinth feed for the verified Clumps 26.1.2.1 release on
+Minecraft 26.1.2. The original feed returned plain text for this release.
+The in-memory metadata change sends this check to api.modrinth.com instead
+of updates.blamejared.com. NeoForge still performs the check and reports
+the actual version status. The original JAR and local settings are unchanged.
+
+Original feed
+https://updates.blamejared.com/get?n=clumps&gv=26.1.2&ml=neoforge
+Replacement feed
+https://api.modrinth.com/updates/Wnxd13zP/forge_updates.json?neoforge=only
+Project ID as published by the author
+https://github.com/jaredlll08/Clumps/blob/26.1.2/gradle.properties
+Verified release
+https://modrinth.com/mod/clumps/version/MYKeTBJr

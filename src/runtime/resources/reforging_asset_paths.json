@@ -1,0 +1,177 @@
+{
+  "assets/beyonddimensions/textures/gui/sprites/widget/漏斗允许.png": {
+    "alias": "assets/beyonddimensions/textures/gui/sprites/widget/hopper_allowed.png",
+    "bytes": 4712,
+    "crc": 406391836,
+    "pack": "mod/beyonddimensions",
+    "sha256": "6dcf7116c3e4f109d9ec3968f458620a88a2cc2630023bb8e84f544eb9794dc5"
+  },
+  "assets/beyonddimensions/textures/gui/sprites/widget/漏斗图.png": {
+    "alias": "assets/beyonddimensions/textures/gui/sprites/widget/hopper_icon.png",
+    "bytes": 2650,
+    "crc": 4010878513,
+    "pack": "mod/beyonddimensions",
+    "sha256": "8defcd77fa29f6a0c5f4bbf91ed6e0f1de6c9c7935a4d0bfe746aa43ca185451"
+  },
+  "assets/beyonddimensions/textures/gui/sprites/widget/漏斗禁止.png": {
+    "alias": "assets/beyonddimensions/textures/gui/sprites/widget/hopper_blocked.png",
+    "bytes": 4580,
+    "crc": 4286686436,
+    "pack": "mod/beyonddimensions",
+    "sha256": "da622b4629a971a7b4b14ef61c6a4f1b46ef7faddb16fa91733207c21daca011"
+  },
+  "assets/infinity_nexus_miner/textures/block/base_machines - old/base_front.png": {
+    "alias": "assets/infinity_nexus_miner/textures/block/base_machines_legacy/base_front.png",
+    "bytes": 353,
+    "crc": 1589118872,
+    "pack": "mod/infinity_nexus_miner",
+    "sha256": "564fbc998e4f800feaa0b0c648630ebea5d2a97718f0a4cdb845c2808fd0fa04"
+  },
+  "assets/infinity_nexus_miner/textures/block/base_machines - old/machine_bottom_0.png": {
+    "alias": "assets/infinity_nexus_miner/textures/block/base_machines_legacy/machine_bottom_0.png",
+    "bytes": 256,
+    "crc": 1201903764,
+    "pack": "mod/infinity_nexus_miner",
+    "sha256": "8275d52c25a883bc40c5f6387f81184a71e8fbf9824b43830db743ef2d9b43b5"
+  },
+  "assets/infinity_nexus_miner/textures/block/base_machines - old/machine_bottom_8.png": {
+    "alias": "assets/infinity_nexus_miner/textures/block/base_machines_legacy/machine_bottom_8.png",
+    "bytes": 311,
+    "crc": 1236845735,
+    "pack": "mod/infinity_nexus_miner",
+    "sha256": "23dbb114b0c37c0f78b4e21f6a1e8d25dcd47940dacb47335e14693c52b2d9ea"
+  },
+  "assets/infinity_nexus_miner/textures/block/base_machines - old/machine_side_0.png": {
+    "alias": "assets/infinity_nexus_miner/textures/block/base_machines_legacy/machine_side_0.png",
+    "bytes": 540,
+    "crc": 4196509053,
+    "pack": "mod/infinity_nexus_miner",
+    "sha256": "c25f8125542e54aa073da6d211c0f88c6fbdb8cf56e8971e024fdb9f369f956f"
+  },
+  "assets/infinity_nexus_miner/textures/block/base_machines - old/machine_side_1.png": {
+    "alias": "assets/infinity_nexus_miner/textures/block/base_machines_legacy/machine_side_1.png",
+    "bytes": 473,
+    "crc": 3028703201,
+    "pack": "mod/infinity_nexus_miner",
+    "sha256": "5fc169f5b25766a65eadb5a0e9eb3ef5bda3c996fe4979fa2badae99c62773eb"
+  },
+  "assets/infinity_nexus_miner/textures/block/base_machines - old/machine_side_2.png": {
+    "alias": "assets/infinity_nexus_miner/textures/block/base_machines_legacy/machine_side_2.png",
+    "bytes": 483,
+    "crc": 1062307000,
+    "pack": "mod/infinity_nexus_miner",
+    "sha256": "e1f24bcfbb59c37ed42102f91a4db47a0481513fbe2f6c2ce288155a424f3adc"
+  },
+  "assets/infinity_nexus_miner/textures/block/base_machines - old/machine_side_3.png": {
+    "alias": "assets/infinity_nexus_miner/textures/block/base_machines_legacy/machine_side_3.png",
+    "bytes": 458,
+    "crc": 333779786,
+    "pack": "mod/infinity_nexus_miner",
+    "sha256": "8f8e2d20b6620cad12cb19d264f30aa164589a94b1e2c203cd521ef4fc791074"
+  },
+  "assets/infinity_nexus_miner/textures/block/base_machines - old/machine_side_4.png": {
+    "alias": "assets/infinity_nexus_miner/textures/block/base_machines_legacy/machine_side_4.png",
+    "bytes": 457,
+    "crc": 111397826,
+    "pack": "mod/infinity_nexus_miner",
+    "sha256": "20162c9cb5c97c4d3c06b28b617b5e9500c08ac31265de415c05bae52a9a5527"
+  },
+  "assets/infinity_nexus_miner/textures/block/base_machines - old/machine_side_5.png": {
+    "alias": "assets/infinity_nexus_miner/textures/block/base_machines_legacy/machine_side_5.png",
+    "bytes": 489,
+    "crc": 2750026683,
+    "pack": "mod/infinity_nexus_miner",
+    "sha256": "2f595c3b57d423ae029e0e31ad3c5c30a20bc9984a58c47ac0458b28ad8596e4"
+  },
+  "assets/infinity_nexus_miner/textures/block/base_machines - old/machine_side_6.png": {
+    "alias": "assets/infinity_nexus_miner/textures/block/base_machines_legacy/machine_side_6.png",
+    "bytes": 471,
+    "crc": 3460890641,
+    "pack": "mod/infinity_nexus_miner",
+    "sha256": "522fd448d87e59296f21d0cef236e9c998cce69ce906ba2135b8b20278b772dc"
+  },
+  "assets/infinity_nexus_miner/textures/block/base_machines - old/machine_side_7.png": {
+    "alias": "assets/infinity_nexus_miner/textures/block/base_machines_legacy/machine_side_7.png",
+    "bytes": 472,
+    "crc": 533150214,
+    "pack": "mod/infinity_nexus_miner",
+    "sha256": "17678999b3391236e269681938c659b484ea08c0185ca14ac213babdb696c34e"
+  },
+  "assets/infinity_nexus_miner/textures/block/base_machines - old/machine_side_8.png": {
+    "alias": "assets/infinity_nexus_miner/textures/block/base_machines_legacy/machine_side_8.png",
+    "bytes": 522,
+    "crc": 2193574074,
+    "pack": "mod/infinity_nexus_miner",
+    "sha256": "48439bbe0cf8ca3e431b5eb338974c185d461f6386b0c82b30b1835bf93c8cb3"
+  },
+  "assets/infinity_nexus_miner/textures/block/base_machines/machine_side_0 - Copia.png": {
+    "alias": "assets/infinity_nexus_miner/textures/block/base_machines/machine_side_0_copy.png",
+    "bytes": 267,
+    "crc": 3208658383,
+    "pack": "mod/infinity_nexus_miner",
+    "sha256": "c0f3f6860a8fa4a9cf6ae2312ccf645c1464d7889abc0938f51645b1906e4889"
+  },
+  "assets/infinity_nexus_miner/textures/block/miner - old/miner_bottom_0.png": {
+    "alias": "assets/infinity_nexus_miner/textures/block/miner_legacy/miner_bottom_0.png",
+    "bytes": 193,
+    "crc": 792220303,
+    "pack": "mod/infinity_nexus_miner",
+    "sha256": "a649ac8e2130f1dd5c67b709bed05a1e0f2c147377b26c36bbc9a3026fac5607"
+  },
+  "assets/infinity_nexus_miner/textures/block/miner - old/miner_bottom_8.png": {
+    "alias": "assets/infinity_nexus_miner/textures/block/miner_legacy/miner_bottom_8.png",
+    "bytes": 375,
+    "crc": 3435233246,
+    "pack": "mod/infinity_nexus_miner",
+    "sha256": "1f8fcb1dec7ed5a4b96818c1d2c2178563455c5554453dfa75d9a45b148ca54d"
+  },
+  "assets/infinity_nexus_miner/textures/block/miner - old/miner_top_0.png": {
+    "alias": "assets/infinity_nexus_miner/textures/block/miner_legacy/miner_top_0.png",
+    "bytes": 261,
+    "crc": 2185772945,
+    "pack": "mod/infinity_nexus_miner",
+    "sha256": "16cc557f07653b24c8a0cbffe6a15744ccba843b84516e8da24faf3768a43b2f"
+  },
+  "assets/infinity_nexus_miner/textures/block/miner - old/miner_top_8.png": {
+    "alias": "assets/infinity_nexus_miner/textures/block/miner_legacy/miner_top_8.png",
+    "bytes": 395,
+    "crc": 1124738781,
+    "pack": "mod/infinity_nexus_miner",
+    "sha256": "5ff5f004a29f0e84341effed86344fe57b52c1291e6b7ef810910374932d6230"
+  },
+  "assets/infinity_nexus_miner/textures/block/miner - old/miner_top_on_0.png": {
+    "alias": "assets/infinity_nexus_miner/textures/block/miner_legacy/miner_top_on_0.png",
+    "bytes": 679,
+    "crc": 3220521068,
+    "pack": "mod/infinity_nexus_miner",
+    "sha256": "f20c23a36070d6d1870c8d98e1642b3f335acb3ac2312b08cf8d8143577dde20"
+  },
+  "assets/infinity_nexus_miner/textures/block/miner - old/miner_top_on_0.png.mcmeta": {
+    "alias": "assets/infinity_nexus_miner/textures/block/miner_legacy/miner_top_on_0.png.mcmeta",
+    "bytes": 277,
+    "crc": 1155995990,
+    "pack": "mod/infinity_nexus_miner",
+    "sha256": "f82e2edcdfc1cfde0d83b6679522d3a35f458c6700a593750c61f62706dec6c3"
+  },
+  "assets/infinity_nexus_miner/textures/block/miner - old/miner_top_on_8.png": {
+    "alias": "assets/infinity_nexus_miner/textures/block/miner_legacy/miner_top_on_8.png",
+    "bytes": 927,
+    "crc": 2130177311,
+    "pack": "mod/infinity_nexus_miner",
+    "sha256": "258a2306ac30ceb8757d40cee2a180abb87af0abe004e9349efd2b94169526f7"
+  },
+  "assets/infinity_nexus_miner/textures/block/miner - old/miner_top_on_8.png.mcmeta": {
+    "alias": "assets/infinity_nexus_miner/textures/block/miner_legacy/miner_top_on_8.png.mcmeta",
+    "bytes": 277,
+    "crc": 1155995990,
+    "pack": "mod/infinity_nexus_miner",
+    "sha256": "f82e2edcdfc1cfde0d83b6679522d3a35f458c6700a593750c61f62706dec6c3"
+  },
+  "assets/starcatcher/textures/gui/fish_radar/radar animation.ase": {
+    "alias": "assets/starcatcher/textures/gui/fish_radar/radar_animation_legacy.ase",
+    "bytes": 89184,
+    "crc": 2196728587,
+    "pack": "mod/starcatcher",
+    "sha256": "661c87c1747c7d811fe117bc416bd430ec4667b5dc1ea3364af53e94118649a4"
+  }
+}

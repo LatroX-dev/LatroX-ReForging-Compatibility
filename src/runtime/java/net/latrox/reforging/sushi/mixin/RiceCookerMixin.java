@@ -51,18 +51,36 @@ public abstract class RiceCookerMixin {
     }
     @Unique
     private boolean reforging$canStart() {
-        if (burnTime < 1 && !this.fuel.getStackInSlot(0).isEmpty()) {
-            this.burnTime += this.fuel.getStackInSlot(0).getBurnTime(RecipeType.SMELTING, ((RiceCookerTile)(Object)this).getLevel().fuelValues()) / 200D;
-            var stack = this.fuel.getStackInSlot(0);
-            var remainder = stack.getCraftingRemainder();
-            if (remainder != null) {
-                this.fuel.setStackInSlot(0, remainder.create());
-            } else {
-                stack.shrink(1);
-                this.fuel.setStackInSlot(0, stack);
-            }
-            ((RiceCookerTile)(Object)this).setChanged();
+        RiceCookerTile cooker = (RiceCookerTile)(Object)this;
+        var level = cooker.getLevel();
+        if (level == null || level.isClientSide() || water.getFluidAmount() < 1000
+                || !output.getStackInSlot(0).isEmpty() || getSlotsFilled() == 0) return false;
+        for (int i = 0; i < input.getSlots(); i++) {
+            ItemStack rice = input.getStackInSlot(i);
+            if (!rice.isEmpty() && !input.isItemValid(i, rice)) return false;
         }
-        return burnTime > 0 && getSlotsFilled() > 0 && this.output.getStackInSlot(0).isEmpty() && this.water.getFluidAmount() >= 1000;
+
+        // Completion spends one unit. Keep partial credit in the existing saved field.
+        if (burnTime >= 1) return true;
+        ItemStack stack = fuel.getStackInSlot(0).copy();
+        if (stack.isEmpty()) return false;
+        int ticks = stack.getBurnTime(RecipeType.SMELTING, level.fuelValues());
+        if (ticks <= 0) return false;
+        int available = (int)Math.round(Math.max(0, burnTime) * 200);
+        int needed = (199 - available) / ticks + 1;
+        if (stack.getCount() < needed) return false;
+
+        var remainder = stack.getCraftingRemainder();
+        if (remainder != null) {
+            // A single fuel slot cannot hold both leftover fuel and an empty container.
+            if (stack.getCount() != 1 || needed != 1) return false;
+            stack = remainder.create();
+        } else {
+            stack.shrink(needed);
+        }
+        fuel.setStackInSlot(0, stack);
+        burnTime = (available + (long)needed * ticks) / 200D;
+        cooker.setChanged();
+        return true;
     }
 }
