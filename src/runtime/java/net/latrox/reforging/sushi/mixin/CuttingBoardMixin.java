@@ -28,7 +28,6 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.RecipeType;
 import net.minecraft.world.level.block.state.BlockState;
-import net.neoforged.neoforge.items.ItemHandlerHelper;
 import com.buuz135.sushigocrafting.tile.machinery.CuttingBoardTile;
 
 @Mixin(value = CuttingBoardTile.class, remap = false)
@@ -77,9 +76,9 @@ public abstract class CuttingBoardMixin {
                         if (recipe.getInput().test(this.input.getStackInSlot(0))) {
                             Item item = FoodAPI.get().getIngredientFromName(recipe.getIngredient()).getItem();
                             if (item instanceof AmountItem) {
-                                ItemHandlerHelper.giveItemToPlayer(player, FoodCompat.preserve(((AmountItem) item).random(player, ((CuttingBoardTile)(Object)this).getLevel()), this.input.getStackInSlot(0)));
+                                FoodCompat.giveItemToPlayer(player, FoodCompat.preserve(((AmountItem) item).random(player, ((CuttingBoardTile)(Object)this).getLevel()), this.input.getStackInSlot(0)));
                             } else {
-                                ItemHandlerHelper.giveItemToPlayer(player, FoodCompat.preserve(new ItemStack(item), this.input.getStackInSlot(0)));
+                                FoodCompat.giveItemToPlayer(player, FoodCompat.preserve(new ItemStack(item), this.input.getStackInSlot(0)));
                             }
                             ItemStack remaining = this.input.getStackInSlot(0);
                             remaining.shrink(1);
@@ -101,7 +100,7 @@ public abstract class CuttingBoardMixin {
         } else if (player.isShiftKeyDown()) {
             ItemStack inserted = this.input.getStackInSlot(0).copy();
             this.input.setStackInSlot(0, ItemStack.EMPTY);
-            ItemHandlerHelper.giveItemToPlayer(player, inserted);
+            FoodCompat.giveItemToPlayer(player, inserted);
             return InteractionResult.SUCCESS;
         }
         return InteractionResult.FAIL;

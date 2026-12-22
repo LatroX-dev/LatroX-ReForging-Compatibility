@@ -1,0 +1,14 @@
+[
+  {
+    "name": "netty-codec-base-4.2.7.Final.jar",
+    "sha256": "6360415b7c87160afcde5e7d4946c35539b9f043e8166c91a7fff95cc6067d9f"
+  },
+  {
+    "name": "authlib-7.0.63.jar",
+    "sha256": "44de93d9df077fa1d4829ada260efe9d126476b9b7abdfba30cfbb5db145cb2f"
+  },
+  {
+    "name": "commons-lang3-3.19.0.jar",
+    "sha256": "32733ab4bc90b45b63eb72677d886961003fd4ed113e07b1028f9877cb2ac735"
+  }
+]

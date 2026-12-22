@@ -107,7 +107,7 @@ public final class CurrencyVisualProvider implements ClassProcessorProvider, Opc
         try(var stream=CurrencyVisualProvider.class.getResourceAsStream("/reforging/templates/CurrencyFontTemplate.class")){
             if(stream==null)throw new IllegalStateException("Missing reviewed font selection template");
             var source=new ClassNode();new ClassReader(stream).accept(source,0);
-            var mapped=new ClassNode();source.accept(new ClassRemapper(mapped,new SimpleRemapper(source.name,node.name)));
+            var mapped=new ClassNode();source.accept(new ClassRemapper(mapped,new SimpleRemapper(Opcodes.ASM9, source.name,node.name)));
             for(var method:mapped.methods)if(!method.name.equals("<init>")){
                 if(node.methods.stream().anyMatch(m->m.name.equals(method.name)))throw new IllegalStateException("Template method collision");
                 node.methods.add(method);

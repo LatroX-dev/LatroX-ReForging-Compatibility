@@ -1,9 +1,10 @@
-"""Check repository navigation and the historical source ZIP layout."""
+"""Check repository navigation and the standalone source ZIP layout."""
 import json
 import re
 import unittest
 
 import build
+from tests import java
 
 
 class LayoutTests(unittest.TestCase):
@@ -29,12 +30,12 @@ class LayoutTests(unittest.TestCase):
         self.assertFalse((build.ROOT / 'README.txt').exists())
         names = json.loads((build.SUPPORT / 'sources.json').read_text())
         for name in names:
-            if name.startswith('BUILD-'):
-                self.assertEqual(build.source_path(name), build.ROOT / 'archive/builds' / name)
-            elif name.startswith('REVISION-'):
-                self.assertEqual(build.source_path(name), build.ROOT / 'archive/revisions' / name)
-            elif name.startswith('src/'):
-                self.assertEqual(build.source_path(name), build.ROOT / name)
-            else:
-                self.assertIn(name, build.SOURCE_PATHS)
-        self.assertTrue(build.SOURCE_PATHS.keys() <= set(names))
+            self.assertEqual(build.source_path(name), build.ROOT / name)
+        self.assertTrue(build.SOURCE_PATHS <= set(names))
+        for version, name in (*java.CASES, java.CONDITIONS):
+            fixture = name.rsplit('.', 1)[-1] + '.java'
+            self.assertIn(f'archive/builds/BUILD-{version}/tests/{fixture}', names)
+        self.assertNotIn('SHA256SUMS', names)
+        for item in ('build-support/sources.json', 'build-support/release.json',
+                     'build-support/source-manifest.json', 'build-support/libraries.json'):
+            self.assertIn(item, names)

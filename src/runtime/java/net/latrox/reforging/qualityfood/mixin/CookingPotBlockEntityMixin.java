@@ -14,13 +14,7 @@ import net.minecraft.world.level.Level;
 
 import net.minecraft.world.level.block.state.BlockState;
 
-import net.neoforged.neoforge.items.ItemStackHandler;
-
-import org.spongepowered.asm.mixin.Final;
-
 import org.spongepowered.asm.mixin.Mixin;
-
-import org.spongepowered.asm.mixin.Shadow;
 
 import org.spongepowered.asm.mixin.injection.At;
 
@@ -37,8 +31,6 @@ import vectorwing.farmersdelight.common.crafting.CookingPotRecipe;
 @Mixin(value = CookingPotBlockEntity.class, remap = false)
 
 public abstract class CookingPotBlockEntityMixin {
-
-    @Shadow @Final private ItemStackHandler inventory;
 
     /** Display particles to show how much quality the block has stored */
 
@@ -64,6 +56,7 @@ public abstract class CookingPotBlockEntityMixin {
 
             // Quality Food 2.4.7 removed its public inventory collector. Read only
             // the six ingredient slots; bowls and finished meals are excluded.
+            final var inventory = cookingPot.getInventory();
             final java.util.List<ItemStack> ingredients = new java.util.ArrayList<>(6);
             for (int slot = 0; slot < 6; slot++) {
                 final ItemStack ingredient = inventory.getStackInSlot(slot);

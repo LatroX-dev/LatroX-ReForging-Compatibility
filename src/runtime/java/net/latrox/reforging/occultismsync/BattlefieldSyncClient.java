@@ -6,6 +6,7 @@ import java.security.MessageDigest;
 import java.util.*;
 import net.minecraft.client.Minecraft;
 import net.minecraft.network.RegistryFriendlyByteBuf;
+import net.neoforged.neoforge.network.connection.ConnectionType;
 import net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.network.handling.IPayloadContext;
@@ -23,7 +24,7 @@ public final class BattlefieldSyncClient {
   if(packet.part()==0)sha=BattlefieldSync.digest();
   if(sha==null)throw new IllegalStateException("Battlefield snapshot starts without first part");
   sha.update(packet.data());
-  var buffer=new RegistryFriendlyByteBuf(Unpooled.wrappedBuffer(packet.data()),connection.registryAccess());
+  var buffer=new RegistryFriendlyByteBuf(Unpooled.wrappedBuffer(packet.data()),connection.registryAccess(), ConnectionType.OTHER);
   var recipes=new ArrayList<BattlefieldRecipeJEI>(packet.entries());
   try{
    for(int i=0;i<packet.entries();i++)recipes.add(BattlefieldRecipeJEI.decode(buffer));

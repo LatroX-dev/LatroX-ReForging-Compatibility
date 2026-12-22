@@ -8,6 +8,8 @@ Compatibility fixes for [LatroX's Xtreme - Tech ReForging](https://www.curseforg
 
 Install the matching ReForging client or server pack. It selects the Companion and mod versions tested together. Keep the client and server on the same pack release. Installing the latest Companion on an older pack can break integrations.
 
+[Companion 1.0.34](CHANGELOG.md) speeds up natural growth for GrowableOres canes. Check your pack's manifest for the version it includes.
+
 | Companion | ReForging | Release notes |
 | --- | --- | --- |
 | [1.0.33](https://github.com/LatroX-dev/LatroX-ReForging-Compatibility/releases/tag/v1.0.33) | 0.85.0 | [Changes](https://github.com/LatroX-dev/LatroX-ReForging-Compatibility/blob/v1.0.33/CHANGELOG.md) |
@@ -17,7 +19,7 @@ See [compatibility notes](docs/COMPATIBILITY.md) for what the fixes cover and ho
 
 ## For developers
 
-[Build the Companion from source](docs/BUILDING.md) with JDK 25, Python and the listed game and mod libraries. A clean checkout contains all 337 implementation sources across 83 components. The full build does not use a previous Companion binary.
+[Build the Companion from source](docs/BUILDING.md) with JDK 25, Python and the listed game and mod libraries. Both the checkout and the 1.0.34 sources ZIP include the full builder and all 341 implementation sources across 83 components. Neither requires a previous Companion binary.
 
 | Path | Purpose |
 | --- | --- |

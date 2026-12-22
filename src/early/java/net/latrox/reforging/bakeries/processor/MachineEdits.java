@@ -50,7 +50,10 @@ public class MachineEdits implements Opcodes {
                     m.instructions.set(n,helper("replaceKeepingQuality","("+L+B+"Lnet/minecraft/world/level/block/state/BlockState;I)Z"));edits++;
                 }
                 if(name.equals(P+"blocks/blander/BlenderBlockEntity.class") && m.name.equals("craftItem") && call(n,"net/minecraft/world/item/ItemStackTemplate","create") && call(n.getPrevious(),P+"recipe/blender/BlenderRecipe","result")) {
-                    m.instructions.insert(n,list(a(0),new FieldInsnNode(GETFIELD,c.name,"inventory","L"+I+";"),new IntInsnNode(BIPUSH,9),helper("fromHandler","("+S+"Lnet/neoforged/neoforge/items/IItemHandler;I)"+S)));edits++;
+                    // The blender is a Container. Slots 0 through 8 are ingredients, 9 and 10 hold the container and result.
+                    m.instructions.insert(n, list(a(0), new IntInsnNode(BIPUSH, 9),
+                            helper("fromContainer", "(" + S + "Lnet/minecraft/world/Container;I)" + S)));
+                    edits++;
                 }
                 if(name.equals(P+"blocks/oven/OvenBlockEntity.class") && m.name.equals("craftItem") && call(n,I,"setStackInSlot")) {
                     // Existing stack is [handler, slot, output]; append original ingredient.

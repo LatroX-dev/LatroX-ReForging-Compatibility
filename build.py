@@ -31,11 +31,30 @@ def checksums(text):
     return sums
 
 
-SHA = checksums((ROOT / 'SHA256SUMS').read_text(encoding='ascii'))
-
-
 def digest(data):
     return hashlib.sha256(data).hexdigest()
+
+
+def jar_digest():
+    manifest = json.loads((SUPPORT / 'source-manifest.json').read_text())
+    if manifest['version'] != PLAN['version']:
+        raise ValueError('Wrong source version')
+    return manifest[manifest['buildContract']['revision']]['sha256']
+
+
+def release_checksums(source_zip=None):
+    """Use the detached checksum list, or the original ZIP when rebuilding from an extraction."""
+    checksum_file = ROOT / 'SHA256SUMS'
+    if checksum_file.exists():
+        expected = checksums(checksum_file.read_text(encoding='ascii'))
+        if expected[NAME + '.jar'] != jar_digest():
+            raise ValueError('Binary checksum differs from the source manifest')
+        if source_zip is not None and digest(source_zip.read_bytes()) != expected[NAME + '-sources.zip']:
+            raise ValueError('Source ZIP differs from SHA256SUMS')
+        return expected
+    if source_zip is None:
+        raise ValueError('Supply SHA256SUMS or pass the original archive with --source-zip')
+    return {NAME + '.jar': jar_digest(), NAME + '-sources.zip': digest(source_zip.read_bytes())}
 
 
 def archive(files):
@@ -64,12 +83,10 @@ def read_tree(root, pattern):
     return {f.relative_to(root).as_posix(): f.read_bytes() for f in tree_files(root, pattern)}
 
 
-# The distribution keeps the paths used by its original build instructions.
-SOURCE_PATHS = {
-    'README.txt': 'archive/distribution-readme.txt',
-    'NOTICE-Clumps-updates.txt': 'docs/notices/NOTICE-Clumps-updates.txt',
-    'source-manifest.json': 'build-support/source-manifest.json',
-}
+# The source distribution mirrors the repository. SHA256SUMS stays detached.
+SOURCE_PATHS = {'README.md', 'CHANGELOG.md', 'LICENSE', 'build.py', 'archive/README.md',
+                'archive/builds/BUILD-1.0.32/integration.json'}
+SOURCE_DIRS = {'src', 'build-support', 'docs', 'tests'}
 
 
 def source_path(name):
@@ -77,17 +94,12 @@ def source_path(name):
     if (not member.parts or member.as_posix() != name or member.is_absolute()
             or '..' in member.parts or '\\' in name or ':' in name):
         raise ValueError(f'Unsafe source path: {name}')
-    first = member.parts[0]
-    if name in SOURCE_PATHS:
-        path = ROOT / SOURCE_PATHS[name]
-    elif first == 'src':
-        path = ROOT / member
-    elif first.startswith('BUILD-') and len(member.parts) > 1:
-        path = ROOT / 'archive/builds' / member
-    elif len(member.parts) == 1 and name.startswith('REVISION-') and name.endswith('.txt'):
-        path = ROOT / 'archive/revisions' / member
-    else:
+    fixture = re.fullmatch(r'archive/builds/BUILD-[0-9.]+/tests/\w+\.java', name)
+    if (name not in SOURCE_PATHS and member.parts[0] not in SOURCE_DIRS and not fixture
+            or any(part.startswith('.') or part == '__pycache__' for part in member.parts)
+            or member.suffix.lower() in {'.class', '.jar', '.zip', '.pyc'}):
         raise ValueError(f'Unknown source path: {name}')
+    path = ROOT / member
     if path.resolve() != path or not path.is_file():
         raise ValueError(f'Missing or redirected source: {name}')
     return path
@@ -98,15 +110,20 @@ def source_files(names):
     for name in names:
         if name in files:
             raise ValueError(f'Repeated source path: {name}')
-        files[name] = source_path(name).read_bytes()
+        data = source_path(name).read_bytes()
+        if data.startswith((b'\xca\xfe\xba\xbe', b'PK\x03\x04')):
+            raise ValueError(f'Compiled class or embedded archive in sources: {name}')
+        files[name] = data
     return files
 
 
 def source_archive():
     files = source_files(json.loads((SUPPORT / 'sources.json').read_text()))
-    manifest = json.loads(files['source-manifest.json'])
+    manifest = json.loads(files['build-support/source-manifest.json'])
     if manifest['version'] != PLAN['version']:
         raise ValueError('Wrong source version')
+    if digest(files['LICENSE']) != manifest['licenseSha256']:
+        raise ValueError('License or notice mismatch: LICENSE')
     expected = {item['archivePath']: item['sha256'] for item in manifest['sources']}
     actual = {name: digest(data) for name, data in files.items()
               if name.startswith('src/') and name.endswith('.java')}
@@ -114,6 +131,10 @@ def source_archive():
     if (expected != actual or sources != expected.keys()
             or len(expected) != len(manifest['sources']) or len(expected) != manifest['sourceCount']):
         raise ValueError('Implementation sources differ from source-manifest.json')
+    for entry in manifest['licenses']:
+        filename = 'src/' + entry['layer'] + '/resources/' + entry['path']
+        if filename not in files or digest(files[filename]) != entry['sha256']:
+            raise ValueError(f'License or notice mismatch: {filename}')
     return archive(files)
 
 
@@ -128,8 +149,8 @@ NESTED = {
 }
 
 
-def libraries(roots, temp):
-    entries = json.loads((SUPPORT / 'libraries.json').read_text())
+def libraries(roots, temp, inventory=SUPPORT / 'libraries.json'):
+    entries = json.loads(inventory.read_text())
     names = {item['name'] for item in entries}
     resolved = {}
     containers = []
@@ -168,7 +189,7 @@ def libraries(roots, temp):
 
 def compile_java(javac, out, cp, files, debug):
     out.mkdir()
-    args = ['--release', '25', '-encoding', 'UTF-8', '-proc:none', debug,
+    args = ['--release', '25', '-encoding', 'UTF-8', '-proc:none', '-Xlint:deprecation,removal', '-Werror', debug,
             '-cp', os.pathsep.join(map(str, cp)), '-d', str(out), *map(str, files)]
     # A response file also works with a long Windows classpath.
     argfile = out / 'javac.args'
@@ -221,13 +242,15 @@ def main():
     parser.add_argument('--libs', type=Path, action='append', help='Library directory, repeatable')
     parser.add_argument('--javac', default='javac')
     parser.add_argument('--output', type=Path)
+    parser.add_argument('--source-zip', type=Path, help='Original ZIP for a rebuild from extracted sources')
     args = parser.parse_args()
     dev = args.action == 'dev'
+    expected = {} if dev else release_checksums(args.source_zip)
     out = args.output or ROOT / 'build' / ('release' if args.action == 'verify' else args.action)
     if args.action == 'verify':
-        if checksums((out / 'SHA256SUMS').read_text(encoding='ascii')) != SHA:
+        if checksums((out / 'SHA256SUMS').read_text(encoding='ascii')) != expected:
             raise ValueError('Published checksum list differs from this tag')
-        results = {name: (out / name).read_bytes() for name in SHA}
+        results = {name: (out / name).read_bytes() for name in expected}
     else:
         results = {}
         if not dev:
@@ -237,14 +260,15 @@ def main():
     for name, data in results.items():
         actual = digest(data)
         print(actual, name)
-        if not dev and actual != SHA[name]:
+        if not dev and actual != expected[name]:
             raise ValueError(f'Unexpected SHA-256 for {name}. Check the toolchain and source tree.')
     if args.action != 'verify':
         out.mkdir(parents=True, exist_ok=True)
         for name, data in results.items():
             (out / name).write_bytes(data)
         if args.action == 'release':
-            (out / 'SHA256SUMS').write_bytes((ROOT / 'SHA256SUMS').read_bytes())
+            text = ''.join(f'{sha}  {name}\n' for name, sha in expected.items())
+            (out / 'SHA256SUMS').write_bytes(text.encode('ascii'))
 
 
 if __name__ == '__main__':

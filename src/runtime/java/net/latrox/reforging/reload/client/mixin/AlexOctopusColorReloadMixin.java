@@ -36,7 +36,7 @@ public abstract class AlexOctopusColorReloadMixin {
         Minecraft minecraft = Minecraft.getInstance();
         BlockStateModelSet models = minecraft.getModelManager().getBlockStateModelSet();
         int color = reforging$colors.get(models, state.toString(), TEXTURES_TO_COLOR, () -> {
-            TextureAtlasSprite modelSprite = models.get(state).particleMaterial().sprite();
+            TextureAtlasSprite modelSprite = models.getParticleMaterial(state).sprite();
             // Atlas upload is synchronous on this render thread: its new map is already
             // installed when rendering resumes. Only the models can still be old here.
             // A removed sprite gets a transient neutral tint, never a cached missing color.

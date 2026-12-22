@@ -3,10 +3,7 @@ package net.latrox.reforging.qualityfood.mixin;
 import com.llamalad7.mixinextras.injector.ModifyReturnValue;
 import de.cadentem.quality_food.util.Utils;
 import net.minecraft.world.item.ItemStack;
-import net.neoforged.neoforge.items.ItemStackHandler;
-import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
-import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.ModifyArg;
@@ -15,7 +12,7 @@ import vectorwing.farmersdelight.common.block.entity.CookingPotBlockEntity;
 
 /**
  * Materialize cooking quality before a serving becomes an inventory resource.
- * The26.1.2 transfer API observes components before extract(), which only returns
+ * The 26.1.2 transfer API observes components before extract(), which only returns
  * a count. Applying quality after extraction would lose it and break rollback.
  *
  * This replaces the old menu/result-slot hooks. Queue entries are consumed once,
@@ -23,13 +20,12 @@ import vectorwing.farmersdelight.common.block.entity.CookingPotBlockEntity;
  */
 @Mixin(value = CookingPotBlockEntity.class, remap = false)
 public abstract class CookingPotPortionMixin {
-    @Shadow @Final private ItemStackHandler inventory;
-
     /** Keep each completed output batch separate from later ingredient quality. */
     @Inject(method = {"moveMealToOutput()V", "useStoredContainersOnMeal()V"},
             at = @At("HEAD"), cancellable = true)
     private void quality_food$keepCompletedBatch(final CallbackInfo callback) {
-        if (!inventory.getStackInSlot(CookingPotBlockEntity.OUTPUT_SLOT).isEmpty()) {
+        final CookingPotBlockEntity pot = (CookingPotBlockEntity) (Object) this;
+        if (!pot.getInventory().getStackInSlot(CookingPotBlockEntity.OUTPUT_SLOT).isEmpty()) {
             callback.cancel();
         }
     }

@@ -5,9 +5,9 @@ import mekanism.api.chemical.Chemical;
 import mekanism.api.chemical.ChemicalResource;
 import mekanism.api.chemical.ChemicalStack;
 import mekanism.api.chemical.IChemicalHandler;
+import mekanism.common.lib.transaction.TransactionHelper;
 import net.neoforged.neoforge.transfer.ResourceHandler;
 import net.neoforged.neoforge.transfer.ResourceHandlerUtil;
-import net.neoforged.neoforge.transfer.transaction.Transaction;
 
 public record ChemicalView(ResourceHandler<ChemicalResource> nativeHandler) implements IChemicalHandler {
     static ChemicalView of(ResourceHandler<ChemicalResource> handler) {
@@ -39,7 +39,7 @@ public record ChemicalView(ResourceHandler<ChemicalResource> nativeHandler) impl
     public void setChemicalInTank(int tank, ChemicalStack stack) {
         var previous = nativeHandler.getResource(tank);
         long amount = nativeHandler.getAmountAsLong(tank);
-        try (var tx = Transaction.open(Transaction.getCurrentOpenedTransaction())) {
+        try (var tx = TransactionHelper.openTransactionSafe()) {
             // The native API exposes sided insertion and extraction permissions, including for replacement.
             while (amount > 0) {
                 int chunk = bounded(amount);
@@ -54,7 +54,7 @@ public record ChemicalView(ResourceHandler<ChemicalResource> nativeHandler) impl
     public ChemicalStack insertChemical(int tank, ChemicalStack stack, Action action) {
         if (stack.isEmpty()) return ChemicalStack.EMPTY;
         var resource = ChemicalResource.of(stack);
-        try (var tx = Transaction.open(Transaction.getCurrentOpenedTransaction())) {
+        try (var tx = TransactionHelper.openTransactionSafe()) {
             int stored = nativeHandler.insert(tank, resource, stack.amount(), tx);
             if (action.execute()) tx.commit();
             return resource.toStack(stack.amount() - stored);
@@ -64,7 +64,7 @@ public record ChemicalView(ResourceHandler<ChemicalResource> nativeHandler) impl
     public ChemicalStack extractChemical(int tank, long limit, Action action) {
         var resource = nativeHandler.getResource(tank);
         if (limit <= 0 || resource.isEmpty()) return ChemicalStack.EMPTY;
-        try (var tx = Transaction.open(Transaction.getCurrentOpenedTransaction())) {
+        try (var tx = TransactionHelper.openTransactionSafe()) {
             int extracted = nativeHandler.extract(tank, resource, bounded(limit), tx);
             if (action.execute()) tx.commit();
             return resource.toStack(extracted);
@@ -74,7 +74,7 @@ public record ChemicalView(ResourceHandler<ChemicalResource> nativeHandler) impl
     public static ChemicalStack move(ChemicalView from, ChemicalView to, ChemicalStack request) {
         if (request.isEmpty() || from.nativeHandler == to.nativeHandler) return ChemicalStack.EMPTY;
         var resource = ChemicalResource.of(request);
-        try (var tx = Transaction.open(Transaction.getCurrentOpenedTransaction())) {
+        try (var tx = TransactionHelper.openTransactionSafe()) {
             int moved = ResourceHandlerUtil.move(from.nativeHandler, to.nativeHandler, resource::equals, request.amount(), tx);
             tx.commit();
             return resource.toStack(moved);

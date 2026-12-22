@@ -1,4 +1,6 @@
 # Preserve archive bytes, including historical CRLF sources.
 * -text
+src/**/*.java whitespace=trailing-space,space-before-tab,cr-at-eol
+src/early/resources/META-INF/MANIFEST.MF whitespace=trailing-space,space-before-tab,cr-at-eol
 *.bin binary
 *.nbt binary

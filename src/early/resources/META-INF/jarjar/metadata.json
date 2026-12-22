@@ -6,10 +6,10 @@
         "artifact": "compatibility-runtime"
       },
       "version": {
-        "range": "[1.0.33]",
-        "artifactVersion": "1.0.33"
+        "range": "[1.0.34]",
+        "artifactVersion": "1.0.34"
       },
-      "path": "META-INF/jarjar/reforging-compatibility-runtime-1.0.33.jar",
+      "path": "META-INF/jarjar/reforging-compatibility-runtime-1.0.34.jar",
       "isObfuscated": false
     }
   ]

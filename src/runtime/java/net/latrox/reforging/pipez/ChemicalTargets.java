@@ -6,8 +6,9 @@ import de.maxhenkel.pipez.utils.ChemicalTag;
 import java.util.List;
 import mekanism.api.MekanismAPI;
 import mekanism.api.chemical.Chemical;
+import mekanism.api.chemical.ChemicalResource;
 import mekanism.api.chemical.ChemicalStack;
-import net.minecraft.core.HolderSet;
+import net.minecraft.core.Holder;
 import net.minecraft.resources.Identifier;
 import net.minecraft.tags.TagKey;
 
@@ -18,8 +19,23 @@ public final class ChemicalTargets {
         var registry = MekanismAPI.CHEMICAL_REGISTRY;
         if (!single) {
             var key = TagKey.create(registry.key(), id);
-            var holders = registry.get(key).orElseGet(() -> HolderSet.emptyNamed(registry, key));
-            return new ChemicalTag(holders, id);
+            var holders = registry.get(key);
+            if (holders.isPresent()) return new ChemicalTag(holders.get(), id);
+
+            // Pipez encodes named filters only for ChemicalTag instances. In the reviewed
+            // build its constructor just stores the holder set. Override both readers
+            // for a missing set and resolve the key again after a data pack reload.
+            return new ChemicalTag(null, id) {
+                @Override public boolean contains(Chemical value) {
+                    return registry.get(key).map(set -> set.contains(ChemicalResource.of(value).typeHolder()))
+                            .orElse(false);
+                }
+
+                @Override public List<Chemical> getAll() {
+                    return registry.get(key).map(set -> set.stream().map(Holder::value).toList())
+                            .orElseGet(List::of);
+                }
+            };
         }
         // The defaulted registry would resolve an unknown ID to the empty chemical.
         if (registry.containsKey(id)) return new SingleElementTag<>(id, registry.getValue(id));

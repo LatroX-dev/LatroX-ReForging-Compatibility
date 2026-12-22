@@ -143,7 +143,7 @@ public final class HeatEnergyRemainderProvider implements ClassProcessorProvider
             new ClassReader(stream).accept(template, 0);
             require(TEMPLATE.equals(template.name) && "java/lang/Object".equals(template.superName), "Unexpected heat template hierarchy");
             var mapped = new ClassNode();
-            template.accept(new ClassRemapper(mapped, new SimpleRemapper(TEMPLATE, TARGET)));
+            template.accept(new ClassRemapper(mapped, new SimpleRemapper(Opcodes.ASM9, TEMPLATE, TARGET)));
             require(mapped.fields.size() == 1
                 && mapped.fields.getFirst().name.equals("reforging$heatEnergyRemainder")
                 && mapped.fields.getFirst().desc.equals("L" + JOURNAL + ";")

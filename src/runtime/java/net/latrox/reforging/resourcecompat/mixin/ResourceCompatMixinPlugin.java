@@ -22,6 +22,8 @@ public final class ResourceCompatMixinPlugin implements IMixinConfigPlugin {
         return switch (simple) {
             case "SawmillSawdustOutput" -> classPresent(targetClassName);
             case "BattlefieldLootDrops" -> classPresent(targetClassName);
+            case "ServerOreCaneMixin", "OreCaneAgeMixin" -> hasMod("growable_ores");
+            case "LithiumOreCaneMixin" -> hasMod("growable_ores") && classPresent(targetClassName);
             case "RefiningPickupMixin" ->
                 hasMod("ftbic") && hasMod("resourceunified") && classPresent(targetClassName);
             case "JeiAlembicSilver" ->

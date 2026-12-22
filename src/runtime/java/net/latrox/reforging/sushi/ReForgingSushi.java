@@ -36,7 +36,7 @@ public final class ReForgingSushi {
         for (var item : BuiltInRegistries.ITEM) {
             if (item instanceof FoodItem food) {
                 var value = baseFood(food.getIngredientList());
-                event.modify(food, builder -> builder.set(DataComponents.FOOD, value));
+                event.modify(food, (builder, registries, itemType) -> builder.set(DataComponents.FOOD, value));
             }
         }
     }

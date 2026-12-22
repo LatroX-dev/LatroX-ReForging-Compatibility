@@ -8,6 +8,7 @@ import java.security.*;
 import java.util.*;
 import java.util.concurrent.atomic.AtomicLong;
 import net.minecraft.network.RegistryFriendlyByteBuf;
+import net.neoforged.neoforge.network.connection.ConnectionType;
 import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
 import net.minecraft.resources.Identifier;
@@ -99,7 +100,7 @@ public final class BattlefieldSync {
   var chunks=new ArrayList<byte[]>();var counts=new ArrayList<Integer>();
   var bytes=new ByteArrayOutputStream();int count=0;var sha=digest();
   for(var recipe:recipes){
-   var encoded=new RegistryFriendlyByteBuf(Unpooled.buffer(),access);
+   var encoded=new RegistryFriendlyByteBuf(Unpooled.buffer(),access, ConnectionType.OTHER);
    byte[] row;
    try{BattlefieldRecipeJEI.encode(recipe,encoded);row=new byte[encoded.readableBytes()];encoded.readBytes(row);}
    finally{encoded.release();}

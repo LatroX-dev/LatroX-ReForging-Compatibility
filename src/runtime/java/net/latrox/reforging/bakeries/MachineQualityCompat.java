@@ -6,7 +6,7 @@ import net.minecraft.core.NonNullList;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.ItemStackTemplate;
 import net.minecraft.world.item.crafting.RecipeInput;
-import net.neoforged.neoforge.items.IItemHandler;
+import net.minecraft.world.Container;
 import de.cadentem.quality_food.util.QualityUtils;
 import de.cadentem.quality_food.util.Utils;
 import de.cadentem.quality_food.core.codecs.Quality;
@@ -48,9 +48,10 @@ public final class MachineQualityCompat {
         return fromIngredients(result, ingredients);
     }
 
-    public static ItemStack fromHandler(ItemStack result, IItemHandler input, int slots) {
+    public static ItemStack fromContainer(ItemStack result, Container input, int slots) {
         List<ItemStack> ingredients = new ArrayList<>();
-        for (int i = 0; i < Math.min(slots, input.getSlots()); i++) ingredients.add(input.getStackInSlot(i));
+        int count = Math.min(slots, input.getContainerSize());
+        for (int i = 0; i < count; i++) ingredients.add(input.getItem(i));
         return fromIngredients(result, ingredients);
     }
 
